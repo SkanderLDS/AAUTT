@@ -1,0 +1,13 @@
+# The built page (dist/index.html) is committed, so there is no build step.
+[build]
+  publish = "dist"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "DENY"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+    # Preview only: keeps search engines away until the owner approves. Delete this line at launch.
+    X-Robots-Tag = "noindex, nofollow"

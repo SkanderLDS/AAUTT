@@ -19,7 +19,7 @@ capital:'Capital',lang:'Languages',cur:'Currency',pop:'Population',area:'Area',u
 tabs:['Overview','History','Places','Culture','Film'],next:['Read the history','Explore the places','Taste the culture','Watch the films','Next: '],
 step:(a,b)=>`Section ${a} of ${b}`,empty:'Your route is empty. Open a country and tap “Add to my journey”.',cleared:'List cleared',added:'Added to your journey',removed:'Removed from your journey',
 noRes:'No match. Try “Sahara”, “Cairo” or “Djerba”.',watch:'Watch on YouTube',unesco:'UNESCO World Heritage',noPhoto:'Photo to come',
-photos:'Photographs from Wikimedia Commons: ',banners:'Country banners, from Wikimedia Commons: ',sending:'Building…',eName:'Please name your route.',ready:'Ready',route:'Route',film:'Film',by:'By',open:'Open',close:'Close',orbitAria:n=>`Open ${n}`},
+credTitle:'Credits and sources',photos:'Photographs from Wikimedia Commons: ',banners:'Country banners, from Wikimedia Commons: ',sending:'Building…',eName:'Please name your route.',ready:'Ready',route:'Route',film:'Film',by:'By',open:'Open',close:'Close',orbitAria:n=>`Open ${n}`},
 ar:{brand:'AAUTT',brandSub:'الاتحاد الأفريقي العربي للسياحة والأسفار',navCountries:'الدول',navThemes:'المحاور',navFilms:'الأفلام',navJourney:'رحلتي',
 searchLabel:'ابحث عن دولة أو مكان',searchPh:'ابحث عن دولة أو مكان',
 heroTitle:'اثنتان وعشرون دولة عربية، عالم واحد.',heroSub:'من الأطلسي إلى الخليج، المس علماً لتدخل الدولة.',
@@ -35,7 +35,7 @@ capital:'العاصمة',lang:'اللغات',cur:'العملة',pop:'السكا�
 tabs:['نظرة عامة','التاريخ','الأماكن','الثقافة','الفيلم'],next:['اقرأ التاريخ','اكتشف الأماكن','تذوّق الثقافة','شاهد الأفلام','التالي: '],
 step:(a,b)=>`القسم ${a} من ${b}`,empty:'مسارك فارغ. افتح دولة واضغط «أضف إلى رحلتي».',cleared:'تم مسح القائمة',added:'أُضيفت إلى رحلتك',removed:'أُزيلت من رحلتك',
 noRes:'لا نتائج. جرّب «الصحراء» أو «القاهرة» أو «جربة».',watch:'شاهد على يوتيوب',unesco:'تراث عالمي لليونسكو',noPhoto:'الصورة قريباً',
-photos:'الصور من ويكيميديا كومنز: ',banners:'صور أغلفة الدول من ويكيميديا كومنز: ',sending:'جارٍ الإنشاء…',eName:'يرجى تسمية مسارك.',ready:'جاهز',route:'المسار',film:'فيلم',by:'من',open:'افتح',close:'إغلاق',orbitAria:n=>`افتح ${n}`}
+credTitle:'الحقوق والمصادر',photos:'الصور من ويكيميديا كومنز: ',banners:'صور أغلفة الدول من ويكيميديا كومنز: ',sending:'جارٍ الإنشاء…',eName:'يرجى تسمية مسارك.',ready:'جاهز',route:'المسار',film:'فيلم',by:'من',open:'افتح',close:'إغلاق',orbitAria:n=>`افتح ${n}`}
 };
 
 /* ---------- helpers ---------- */
