@@ -89,7 +89,14 @@ addEventListener('resize',()=>$$('.pills').forEach(p=>p._move?.()));
 const orbit=$('#orbit'),ring=$('#ring');
 function renderOrbit(){
   ring.innerHTML=COUNTRIES.map((c,i)=>`<button class="fl" data-id="${c.id}" style="--a:${i*360/COUNTRIES.length-90}deg" aria-label="${esc(S().orbitAria(tx(c.name)))}"><span class="in"><img src="${flagSrc(c.code)}" alt=""><span class="tip">${esc(tx(c.name))}</span></span></button>`).join('');
-  sizeOrbit();
+  sizeOrbit();syncOrbit();
+}
+// Each flag counter-spins against the ring so it stays upright. A rebuilt flag must start in phase with the ring,
+// otherwise it is tilted by however far the ring has turned (upside down after a language swap).
+function syncOrbit(){
+  const ra=ring.getAnimations()[0];if(!ra)return;
+  const t=ra.currentTime;
+  ring.querySelectorAll('.in').forEach(el=>el.getAnimations().forEach(a=>{a.currentTime=t}));
 }
 function sizeOrbit(){orbit.style.setProperty('--rad',(orbit.clientWidth*0.43)+'px')}
 new ResizeObserver(sizeOrbit).observe(orbit);

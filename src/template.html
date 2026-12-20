@@ -62,9 +62,9 @@ button,input,textarea,select{font:inherit;color:inherit}
 .links a:hover,.menu-btn:hover,.menu-btn[aria-expanded=true]{background:var(--k1)}
 @media(max-width:900px){.links{display:none}}
 /* Search expand */
-.search{position:relative;height:44px;width:44px;flex:none}
-.search.open{width:min(320px,52vw)}
-.search .field{position:absolute;inset-block:0;inset-inline-end:0;width:min(320px,52vw);height:44px;border-radius:22px;background:var(--paper);color:var(--ink);display:flex;align-items:center;clip-path:inset(0 0 0 calc(100% - 44px) round 22px);transition:clip-path .45s var(--ease)}
+.search{--sw:min(320px,52vw);position:relative;height:44px;width:44px;flex:none}
+.search.open{width:var(--sw)}
+.search .field{position:absolute;inset-block:0;inset-inline-end:0;width:var(--sw);height:44px;border-radius:22px;background:var(--paper);color:var(--ink);display:flex;align-items:center;clip-path:inset(0 0 0 calc(100% - 44px) round 22px);transition:clip-path .45s var(--ease)}
 [dir=rtl] .search .field{clip-path:inset(0 calc(100% - 44px) 0 0 round 22px)}
 .search.open .field{clip-path:inset(0 0 0 0 round 22px)}
 .search input{flex:1;border:0;background:none;height:44px;padding-inline:18px 4px;font-size:16px;outline:none;opacity:0;transition:opacity .2s}
@@ -87,15 +87,41 @@ button,input,textarea,select{font:inherit;color:inherit}
 .pop span small{display:block;color:var(--ink-2);font-size:13px}
 /* Toggle squash */
 .lang{display:flex;align-items:center;gap:8px;font-size:14px;flex:none}
-.tgl{position:relative;width:58px;height:32px;border-radius:999px;border:0;background:var(--k4);cursor:pointer;padding:0}
+.tgl{--tr:26px;position:relative;width:58px;height:32px;border-radius:999px;border:0;background:var(--k4);cursor:pointer;padding:0}
 .tgl .knob{position:absolute;top:4px;inset-inline-start:4px;width:24px;height:24px;border-radius:999px;background:var(--sun);transition:transform .4s var(--spring)}
-.tgl[aria-checked=true] .knob{transform:translateX(26px)}
-[dir=rtl] .tgl[aria-checked=true] .knob{transform:translateX(-26px)}
+.tgl[aria-checked=true] .knob{transform:translateX(var(--tr))}
+[dir=rtl] .tgl[aria-checked=true] .knob{transform:translateX(calc(var(--tr) * -1))}
 .tgl:active .knob{transform:scale(1.35,.78)}
-.tgl[aria-checked=true]:active .knob{transform:translateX(26px) scale(1.35,.78)}
-[dir=rtl] .tgl[aria-checked=true]:active .knob{transform:translateX(-26px) scale(1.35,.78)}
-.lang b{font-weight:500;opacity:.55;transition:opacity .2s}.lang b.on{opacity:1}
-@media(max-width:520px){.brand small{display:none}.lang b{display:none}}
+.tgl[aria-checked=true]:active .knob{transform:translateX(var(--tr)) scale(1.35,.78)}
+[dir=rtl] .tgl[aria-checked=true]:active .knob{transform:translateX(calc(var(--tr) * -1)) scale(1.35,.78)}
+.lang b{font-weight:500;letter-spacing:.04em;opacity:.55;transition:opacity .2s}.lang b.on{opacity:1}
+/* phones: keep the full name under AAUTT and the EN / AR labels, in a tighter row */
+@media(max-width:520px){
+  .nav .wrap{gap:8px;height:auto;min-height:68px;padding-block:8px}
+  .brand{gap:8px;min-width:0;white-space:normal}
+  .brand .logo{width:40px;height:40px}
+  .brand>span{display:grid;gap:3px;min-width:0}
+  .brand>span>span{font-size:18px;line-height:1}
+  .brand small{max-width:none;font-size:11px;line-height:1.25;text-wrap:balance}
+  .lang{gap:6px;font-size:12px}
+  .tgl{--tr:20px;width:48px;height:28px}
+  .tgl::before{content:"";position:absolute;inset:-8px}
+  .tgl .knob{width:20px;height:20px}
+  .search{--sw:calc(100vw - 144px)}
+  .nav:has(.search.open) .brand{display:none}
+  .nav:has(.search.open) .search{margin-inline-start:auto}
+}
+@media(max-width:360px){
+  .nav .wrap{gap:6px}
+  .brand{gap:6px}
+  .brand .logo{width:36px;height:36px}
+  .brand>span>span{font-size:17px}
+  .brand small{font-size:11px}
+  .lang{gap:4px;font-size:11px}
+  .tgl{--tr:18px;width:44px;height:26px}
+  .tgl .knob{width:18px;height:18px}
+  .search{--sw:calc(100vw - 128px)}
+}
 </style>
 <header class="nav" id="top">
   <div class="wrap">
@@ -116,7 +142,7 @@ button,input,textarea,select{font:inherit;color:inherit}
       </div>
       <div class="results" id="results" role="listbox" aria-label="Search results"></div>
     </div>
-    <div class="lang"><b class="on" id="lEn">EN</b><button class="tgl" id="langTgl" role="switch" aria-checked="false" aria-label="Arabic language"><span class="knob"></span></button><b id="lAr">ع</b></div>
+    <div class="lang"><b class="on" id="lEn">EN</b><button class="tgl" id="langTgl" role="switch" aria-checked="false" aria-label="Arabic language"><span class="knob"></span></button><b id="lAr">AR</b></div>
   </div>
 </header>
 <div class="pop" id="pop" role="menu" aria-label="Countries"></div>
@@ -142,7 +168,7 @@ button,input,textarea,select{font:inherit;color:inherit}
 .orbit .core{position:absolute;inset:17%;border-radius:50%;background:radial-gradient(circle at 35% 30%,var(--nile),var(--nile-2));box-shadow:0 0 0 8px var(--k6),0 0 60px 6px var(--k6),0 40px 80px -30px var(--k7);cursor:pointer}
 .orbit .core canvas{position:absolute;inset:0;width:100%;height:100%;border-radius:50%}
 .orbit .core .cf{position:absolute;right:2%;bottom:4%;width:20%;height:20%;border-radius:50%;box-shadow:0 0 0 4px var(--k9),0 10px 20px -6px var(--k7);transition:opacity .4s}
-.orbit .core span{position:absolute;inset:auto 0 -34px;text-align:center;font:500 16px var(--f-body);color:var(--on-nile)}
+.orbit .core span{position:absolute;inset:auto 0 7%;margin-inline:auto;width:max-content;max-width:74%;padding:3px 12px;border-radius:999px;background:var(--k2);text-align:center;font:500 15px/1.4 var(--f-body);color:var(--on-nile);pointer-events:none}
 .orbit .ring{position:absolute;inset:0;border-radius:50%;border:1.5px dashed var(--k8);animation:spin 80s linear infinite}
 .orbit:hover .ring,.orbit:focus-within .ring{animation-play-state:paused}
 .orbit .fl{position:absolute;left:50%;top:50%;width:clamp(34px,7.6%,46px);aspect-ratio:1;margin:calc(clamp(34px,7.6%,46px)/-2);border-radius:50%;border:0;padding:0;background:none;cursor:pointer;
