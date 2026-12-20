@@ -4,12 +4,13 @@ const STORE = 'aaj-v1';
 
 /* ---------- strings ---------- */
 const STR = {
-en:{brand:'AAUTT',brandSub:'Afro-Arab Union for Tourism and Travel',navCountries:'Countries',navThemes:'Themes',navFilms:'Films',navJourney:'My journey',
+en:{brand:'AAUTT',brandSub:'Afro-Arab Union for Tourism and Travel',navCountries:'Countries',navThemes:'Tourism types',navMemory:'Archive',navFilms:'Films',navJourney:'My journey',
 searchLabel:'Search countries and places',searchPh:'Search a country or place',
 heroTitle:'Twenty-two Arab nations. One world.',heroSub:'From the Atlantic to the Gulf, tap a flag to step inside.',
 heroCta:'Explore the countries',heroCta2:'Watch the films',heroHint:'Hover to pause the ring, tap a flag to open.',
 cTitle:'Choose a country',cSub:'The 22 members of the Arab League, from the Atlantic to the Gulf. Each opens onto its own landmarks, history, food, crafts and music.',
-tTitle:'Themes',tSub:'Five journeys that cross borders. Tap a flag to open that country.',
+tTitle:'Tourism types',tSub:'Eight ways to travel across the Arab world. Pick one to see its places and the countries that offer it.',tPlaces:'Featured places',tCountries:'Countries',tClip:'Footage',tTabs:'Tourism types',heroPause:'Pause the background video',heroPlay:'Play the background video',tPause:'Pause this video',tPlay:'Play this video',
+mTitle:'Memory of civilisations',mSub:'Rare film from the first decades of cinema, when cameras first reached Jerusalem, Cairo, Makkah, Algiers and Beirut. The footage is shown as it survives: grainy, silent and unrestored.',mNote:'Short excerpts, shown without sound. Dates and places follow the archive records; where a record gives no date, the year is approximate. The clips are in the public domain or released under CC0.',mPlay:'Play',mSrc:'Source',mBy:'Filmmaker',mLic:'Licence',mFull:'Full film',footage:'Footage: ',footHero:'hero montage',footTypes:'tourism-type clips',footMem:'archive films',unknown:'unknown',
 fTitle:'22 countries on film',fSub:'Short travel films from each country. Videos play from YouTube.',
 jTitle:'My journey',jSub:'Save countries from any panel, then turn them into a route card you can copy and share.',
 hold:'Hold to clear the list',fName:'Route name',fFrom:'Travelling from',fWhen:'Trip length',w1:'3 days',w2:'5 days',w3:'7 days',w4:'10 days',w5:'14 days',
@@ -20,12 +21,13 @@ tabs:['Overview','History','Places','Culture','Film'],next:['Read the history','
 step:(a,b)=>`Section ${a} of ${b}`,empty:'Your route is empty. Open a country and tap “Add to my journey”.',cleared:'List cleared',added:'Added to your journey',removed:'Removed from your journey',
 noRes:'No match. Try “Sahara”, “Cairo” or “Djerba”.',watch:'Watch on YouTube',unesco:'UNESCO World Heritage',noPhoto:'Photo to come',
 credTitle:'Credits and sources',photos:'Photographs from Wikimedia Commons: ',banners:'Country banners, from Wikimedia Commons: ',sending:'Building…',eName:'Please name your route.',ready:'Ready',route:'Route',film:'Film',by:'By',open:'Open',close:'Close',orbitAria:n=>`Open ${n}`},
-ar:{brand:'AAUTT',brandSub:'الاتحاد الأفريقي العربي للسياحة والأسفار',navCountries:'الدول',navThemes:'المحاور',navFilms:'الأفلام',navJourney:'رحلتي',
+ar:{brand:'AAUTT',brandSub:'الاتحاد الأفريقي العربي للسياحة والأسفار',navCountries:'الدول',navThemes:'أنواع السياحة',navMemory:'الأرشيف',navFilms:'الأفلام',navJourney:'رحلتي',
 searchLabel:'ابحث عن دولة أو مكان',searchPh:'ابحث عن دولة أو مكان',
 heroTitle:'اثنتان وعشرون دولة عربية، عالم واحد.',heroSub:'من الأطلسي إلى الخليج، المس علماً لتدخل الدولة.',
 heroCta:'استكشف الدول',heroCta2:'شاهد الأفلام',heroHint:'مرّر المؤشر لإيقاف الدائرة، والمس علماً للفتح.',
 cTitle:'اختر دولة',cSub:'الدول الاثنتان والعشرون الأعضاء في جامعة الدول العربية، من الأطلسي إلى الخليج. كل واحدة تفتح على معالمها وتاريخها ومطبخها وحرفها وموسيقاها.',
-tTitle:'المحاور',tSub:'خمس رحلات تعبر الحدود. المس علماً لفتح الدولة.',
+tTitle:'أنواع السياحة',tSub:'ثماني طرق للسفر في العالم العربي. اختر واحدة لتتعرف على أماكنها والدول التي تقدمها.',tPlaces:'أماكن مميزة',tCountries:'الدول',tClip:'اللقطات',tTabs:'أنواع السياحة',heroPause:'إيقاف فيديو الخلفية',heroPlay:'تشغيل فيديو الخلفية',tPause:'إيقاف هذا الفيديو',tPlay:'تشغيل هذا الفيديو',
+mTitle:'ذاكرة الحضارات',mSub:'مشاهد نادرة من العقود الأولى للسينما، حين وصلت الكاميرات إلى القدس والقاهرة ومكة المكرمة والجزائر وبيروت. تُعرض اللقطات كما وصلتنا: بحبيباتها وصمتها ودون ترميم.',mNote:'مقتطفات قصيرة تُعرض بلا صوت. التواريخ والأماكن مأخوذة من سجلات الأرشيف، وحيث لا يذكر السجل تاريخاً فالسنة تقريبية. المقاطع ملك عام أو مُتاحة بترخيص CC0.',mPlay:'تشغيل',mSrc:'المصدر',mBy:'المصوّر',mLic:'الترخيص',mFull:'الفيلم كاملاً',footage:'اللقطات: ',footHero:'مونتاج الواجهة',footTypes:'مقاطع أنواع السياحة',footMem:'أفلام الأرشيف',unknown:'غير معروف',
 fTitle:'22 دولة في أفلام',fSub:'أفلام سفر قصيرة من كل دولة. تُعرض الفيديوهات من يوتيوب.',
 jTitle:'رحلتي',jSub:'احفظ الدول من أي لوحة، ثم حوّلها إلى بطاقة مسار تنسخها وتشاركها.',
 hold:'اضغط مطولاً لمسح القائمة',fName:'اسم المسار',fFrom:'السفر من',fWhen:'مدة الرحلة',w1:'3 أيام',w2:'5 أيام',w3:'7 أيام',w4:'10 أيام',w5:'14 يوماً',
@@ -168,11 +170,63 @@ if(!reduce&&matchMedia('(pointer:fine)').matches){
     const cl=v=>Math.max(-12,Math.min(12,v));s.ty=cl(s.ty+vx*7);s.tx=cl(s.tx-vy*7);if(!s.raf)s.raf=requestAnimationFrame(()=>tick(card))});
 }
 
-/* ---------- themes ---------- */
-function renderThemes(){
-  $('#themeList').innerHTML=THEMES.map(t=>`<div class="trow"><h3>${esc(tx(t.en))}</h3><p>${esc(tx(t.d))}</p><div class="flags">${t.list.map(id=>{const c=byId(id);return`<button data-id="${id}" aria-label="${esc(S().orbitAria(tx(c.name)))}" title="${esc(tx(c.name))}"><img src="${flagSrc(c.code)}" alt=""></button>`}).join('')}</div></div>`).join('');
+/* ---------- media: hero montage, tourism types, archive ---------- */
+const MED='media/';
+const saveData=!!(navigator.connection&&navigator.connection.saveData);
+const motionOk=!reduce&&!saveData;   // otherwise the posters stay and nothing autoplays
+
+/* hero montage: muted loop behind the headline, with a pause control (WCAG 2.2.2) */
+const hv=$('#heroVid'),hp=$('#heroPlay');
+let hUser=true,hView=true;
+function syncHero(){if(!motionOk)return;if(hUser&&hView&&!document.hidden)hv.play().catch(()=>{});else hv.pause();hp.setAttribute('aria-pressed',!hUser);hp.setAttribute('aria-label',hUser?S().heroPause:S().heroPlay)}
+if(motionOk){
+  hv.src=MED+(matchMedia('(max-width:700px)').matches?'hero-360.mp4':'hero-720.mp4');hp.hidden=false;
+  hp.onclick=()=>{hUser=!hUser;syncHero()};
+  new IntersectionObserver(es=>{hView=es[0].isIntersecting;syncHero()},{threshold:.15}).observe($('.hero'));
 }
-$('#themeList').addEventListener('click',e=>{const b=e.target.closest('button[data-id]');if(b)openCountry(b.dataset.id,b)});
+
+/* tourism types */
+const tVid=$('#tVid'),tPlay=$('#tPlay');
+let typeId=TYPES[0].id,clipI=0,curClip='',tUser=true,tView=false;
+const typeClips=t=>Object.keys(MEDIA_CREDITS.loops).filter(k=>k.startsWith(t.id+'-'));
+const placeOf=(c,en)=>c.places.find(p=>p.n[0]===en);
+const extA=(u,t)=>`<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(t)}</a>`;
+function syncType(){if(!motionOk)return;if(tUser&&tView&&!document.hidden)tVid.play().catch(()=>{});else tVid.pause();tPlay.setAttribute('aria-pressed',!tUser);tPlay.setAttribute('aria-label',tUser?S().tPause:S().tPlay)}
+function setClip(){
+  const t=TYPES.find(x=>x.id===typeId),ks=typeClips(t),k=ks[clipI%ks.length],m=MEDIA_CREDITS.loops[k];
+  $('#tCap').innerHTML=esc(S().tClip)+': '+esc(tx(m.w))+' · '+extA(m.u,m.s+' / '+m.a);
+  if(k===curClip)return;curClip=k;
+  tVid.poster=MED+'types/'+k+'.jpg';
+  if(motionOk){tVid.src=MED+'types/'+k+'.mp4';tVid.loop=ks.length===1;tPlay.hidden=false;syncType()}
+}
+function paintType(){
+  const t=TYPES.find(x=>x.id===typeId);
+  $('#tName').textContent=tx(t.en);$('#tDesc').textContent=tx(t.d);
+  $('#tPlaces').innerHTML=t.picks.map(pk=>{const c=byId(pk.c),p=c&&placeOf(c,pk.p);if(!p)return'';return`<li><button type="button" data-id="${c.id}"><img src="${flagSrc(c.code)}" alt=""><span><b>${esc(tx(p.n))}</b><small>${esc(tx(c.name))}</small></span></button></li>`}).join('');
+  $('#tFlags').innerHTML=t.list.map(id=>{const c=byId(id);return`<button type="button" data-id="${id}" aria-label="${esc(S().orbitAria(tx(c.name)))}" title="${esc(tx(c.name))}"><img src="${flagSrc(c.code)}" alt=""></button>`}).join('');
+  setClip();
+}
+function renderTypes(){
+  $('#typePills').setAttribute('aria-label',S().tTabs);
+  pills($('#typePills'),TYPES.map(t=>({v:t.id,t:tx(t.s)})),typeId,v=>{typeId=v;clipI=0;paintType();$('#typePills [aria-selected=true]')?.scrollIntoView({inline:'center',block:'nearest',behavior:reduce?'auto':'smooth'})});
+  paintType();
+}
+tVid.addEventListener('ended',()=>{clipI++;setClip();syncType()});
+tPlay.onclick=()=>{tUser=!tUser;syncType()};
+new IntersectionObserver(es=>{tView=es[0].isIntersecting;syncType()},{threshold:.25}).observe($('#tStage'));
+document.addEventListener('visibilitychange',()=>{syncHero();syncType()});
+$('#tStage').addEventListener('click',e=>{const b=e.target.closest('button[data-id]');if(b)openCountry(b.dataset.id,b,b.closest('#tPlaces')?'places':'overview')});
+
+/* memory of civilisations: archive excerpts, loaded only when played */
+function renderMemory(){
+  const s=S();
+  $('#mGrid').innerHTML=ARCHIVE.map(a=>`<article class="mcard"><div class="mmedia" data-k="${esc(a.k)}"><img src="${MED}archive/${esc(a.k)}.jpg" alt="" loading="lazy"><span class="myr">${esc(a.y)}</span><button class="mopen" type="button" aria-label="${esc(s.mPlay+': '+tx(a.t))}"><span class="play"><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span></button></div><div class="mbody"><h3>${esc(tx(a.t))}</h3><p>${esc(tx(a.d))}</p><p class="src">${esc(s.mBy)}: ${esc(a.by||s.unknown)}<br>${esc(s.mLic)}: ${esc(tx(a.lic))}<br>${esc(s.mSrc)}: ${extA(a.u,a.src)}</p></div></article>`).join('');
+}
+$('#mGrid').addEventListener('click',e=>{
+  const b=e.target.closest('.mopen');if(!b)return;const m=b.closest('.mmedia'),k=m.dataset.k;
+  const v=document.createElement('video');v.controls=true;v.muted=true;v.playsInline=true;v.preload='auto';v.poster=MED+'archive/'+k+'.jpg';v.src=MED+'archive/'+k+'.mp4';v.setAttribute('aria-label',m.closest('.mcard').querySelector('h3').textContent);
+  m.querySelector('img')?.remove();b.remove();m.append(v);v.play().catch(()=>{});
+});
 
 /* ---------- films ---------- */
 let film='egypt';
@@ -345,13 +399,16 @@ function renderFooter(){
   // hero banners: CC BY / CC BY-SA need author + licence (linked) + a link to the source file
   $('#credits2').innerHTML=esc(S().banners)+COUNTRIES.filter(c=>bannerCredit(c)).map(c=>{const k=bannerCredit(c);
     return `<a href="${esc(commonsUrl(k.f))}" target="_blank" rel="noopener noreferrer">${esc(tx(c.name))}</a> (${esc(k.a)}, ${k.u?`<a href="${esc(k.u)}" target="_blank" rel="noopener noreferrer">${esc(k.l)}</a>`:esc(k.l)})`}).join('; ')+'.';
+  // footage: hero montage, tourism-type loops, archive films (creator and source linked; licence where it needs naming)
+  const cr=m=>`${esc(tx(m.w))} (${m.u?extA(m.u,m.a):esc(m.a)}, ${esc(m.s)}${m.l?', '+(m.lu?extA(m.lu,m.l):esc(m.l)):''})`,s=S();
+  $('#credits3').innerHTML=esc(s.footage)+esc(s.footHero)+': '+MEDIA_CREDITS.hero.map(cr).join('; ')+'. '+esc(s.footTypes)+': '+Object.values(MEDIA_CREDITS.loops).map(cr).join('; ')+'. '+esc(s.footMem)+': '+ARCHIVE.map(a=>`${esc(tx(a.t))} (${esc(a.by||s.unknown)}, ${esc(tx(a.lic))}, ${extA(a.u,a.src)})`).join('; ')+'.';
 }
 $('footer').addEventListener('click',e=>{const b=e.target.closest('button[data-id]');if(b)openCountry(b.dataset.id,b)});
 
 /* ---------- language toggle (toggle squash) ---------- */
 $('#langTgl').onclick=()=>{lang=lang==='en'?'ar':'en';persist();applyLang()};
 
-function renderAll(){renderOrbit();renderRegions();renderGrid();renderThemes();renderStrip();renderChips();renderFooter();coreCap.textContent=tx(coreC.name)}
+function renderAll(){renderOrbit();renderRegions();renderGrid();renderTypes();renderMemory();renderStrip();renderChips();renderFooter();syncHero();syncType();coreCap.textContent=tx(coreC.name)}
 
 
 /* ---------- photo resolver: lead image of each landmark's Wikipedia article (Commons files only) ---------- */
