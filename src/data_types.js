@@ -39,17 +39,11 @@ const TYPES = [
    list:['morocco','lebanon','jordan','oman','comoros','djibouti','tunisia','mauritania','iraq','algeria','saudi','yemen','somalia'],
    picks:[{c:'lebanon',p:'Qadisha Valley and the Cedars of God'},{c:'lebanon',p:'Jeita Grotto'},{c:'morocco',p:'Toubkal'},{c:'morocco',p:'Ouzoud Falls'},{c:'jordan',p:'The Dead Sea'},{c:'oman',p:'Wadi Shab'},{c:'comoros',p:'Mount Karthala'},{c:'djibouti',p:'Lake Assal'},{c:'iraq',p:'The Ahwar marshes'},{c:'mauritania',p:'Banc d’Arguin National Park'}]},
   {id:'urban', clip:'urban-1',
-   s:['Cities','المدن'],
-   en:['Modern cities and architecture','المدن الحديثة والعمارة'],
-   d:['Skylines, museums and waterfronts built in a generation, beside the old quarters that came first.','أفق المدن ومتاحفها وواجهاتها البحرية التي بُنيت في جيل واحد، إلى جانب الأحياء القديمة التي سبقتها.'],
-   list:['uae','qatar','saudi','kuwait','bahrain','oman','egypt','morocco','lebanon','jordan'],
-   picks:[{c:'uae',p:'Burj Khalifa'},{c:'uae',p:'Louvre Abu Dhabi'},{c:'uae',p:'Qasr Al Watan'},{c:'qatar',p:'The Pearl and West Bay'},{c:'qatar',p:'Katara Cultural Village'},{c:'saudi',p:'Riyadh skyline'},{c:'kuwait',p:'Kuwait Towers'},{c:'egypt',p:'Grand Egyptian Museum'}]},
-  {id:'souq', clip:'souq-2',
-   s:['Souqs','الأسواق'],
-   en:['Souqs, crafts and gastronomy','الأسواق والحرف والمطبخ'],
-   d:['Spice stalls, copper lanes, perfume and sweets: the oldest shopping streets in the world.','أكشاك التوابل وأزقة النحاس والعطور والحلويات: أقدم شوارع التسوق في العالم.'],
-   list:['morocco','tunisia','egypt','algeria','syria','lebanon','iraq','qatar','kuwait','bahrain','oman','yemen','comoros','libya'],
-   picks:[{c:'morocco',p:'Jemaa el-Fnaa'},{c:'egypt',p:'Khan el-Khalili'},{c:'tunisia',p:'Medina of Tunis'},{c:'syria',p:'Citadel of Aleppo and the souqs'},{c:'lebanon',p:'Tripoli and its Mamluk souqs'},{c:'qatar',p:'Souq Waqif'},{c:'kuwait',p:'Souq Al-Mubarakiya'},{c:'oman',p:'Nizwa Fort and souq'},{c:'bahrain',p:'Bab Al Bahrain and Manama souq'},{c:'comoros',p:'Ylang-ylang fields'}]}
+   s:['Cities & souqs','المدن والأسواق'],
+   en:['Cities, souqs and gastronomy','المدن والأسواق والمطبخ'],
+   d:['New skylines and museums beside the oldest shopping streets in the world: spice stalls, copper lanes, perfume and sweets.','أفق المدن ومتاحفها الحديثة إلى جانب أقدم شوارع التسوق في العالم: أكشاك التوابل وأزقة النحاس والعطور والحلويات.'],
+   list:['uae','qatar','saudi','kuwait','bahrain','oman','egypt','morocco','tunisia','algeria','syria','lebanon','jordan','iraq','yemen','comoros','libya'],
+   picks:[{c:'uae',p:'Burj Khalifa'},{c:'uae',p:'Louvre Abu Dhabi'},{c:'qatar',p:'The Pearl and West Bay'},{c:'kuwait',p:'Kuwait Towers'},{c:'morocco',p:'Jemaa el-Fnaa'},{c:'egypt',p:'Khan el-Khalili'},{c:'tunisia',p:'Medina of Tunis'},{c:'syria',p:'Citadel of Aleppo and the souqs'},{c:'lebanon',p:'Tripoli and its Mamluk souqs'},{c:'qatar',p:'Souq Waqif'}]}
 ];
 
 /* Clip credits (loops + hero). s = source site, a = creator, u = creator or source page, k = file name stem, w = what it shows. */
@@ -76,30 +70,8 @@ const MEDIA_CREDITS = {
     'nature-2':{w:['Dead Sea, Jordan','البحر الميت، الأردن'],s:'Pixabay',a:'tayseeralfalah1',u:'https://pixabay.com/videos/dead-sea-jordan-vacation-water-35785/'},
     'urban-1':{w:['Dubai skyline at dusk','أفق دبي عند الغسق'],s:'Pixabay',a:'RicardoVallejos',u:'https://pixabay.com/videos/dubai-skyline-cityscape-skyscraper-31956/'},
     'urban-2':{w:['Sheikh Zayed Road, Dubai','شارع الشيخ زايد، دبي'],s:'Pixabay',a:'winzerep',u:'https://pixabay.com/videos/dubai-sheikh-zayed-road-highway-48504/'},
-    'souq-1':{w:['Essaouira souk, Morocco','سوق الصويرة، المغرب'],s:'Pixabay',a:'Natures_Embrace',u:'https://pixabay.com/videos/morocco-essaouira-souk-medina-137604/'},
-    'souq-2':{w:['Spice market, Marrakech','سوق التوابل، مراكش'],s:'Pixabay',a:'Natures_Embrace',u:'https://pixabay.com/videos/spice-spice-market-morocco-137528/'}
+    'urban-3':{w:['Essaouira souk, Morocco','سوق الصويرة، المغرب'],s:'Pixabay',a:'Natures_Embrace',u:'https://pixabay.com/videos/morocco-essaouira-souk-medina-137604/'},
+    'urban-4':{w:['Spice market, Marrakech','سوق التوابل، مراكش'],s:'Pixabay',a:'Natures_Embrace',u:'https://pixabay.com/videos/spice-spice-market-morocco-137528/'}
   }
 };
 
-/* Memory of civilisations: excerpts (silent, 480p, original look kept) of public-domain / CC0 films.
-   k = file stem in assets/media/archive, y = year chip, by = filmmaker if the record names one, u = source record. */
-const ARCHIVE = [
-  {k:'jaffa-1897', y:'1897', t:['Jaffa Gate, Jerusalem','باب الخليل (باب يافا)، القدس'],
-   d:['A Lumière cameraman films the crowd at the western gate of the Old City.','مصوّر من شركة لوميير يصوّر الزحام عند البوابة الغربية للمدينة القديمة.'],
-   by:'Alexandre Promio', lic:['Public domain (Public Domain Mark)','ملك عام (علامة الملك العام)'], src:'Internet Archive', u:'https://archive.org/details/JaffaGateJerusalem1897'},
-  {k:'algiers-1909', y:'1909', t:['Algiers and Tunisia','الجزائر العاصمة وتونس'],
-   d:['The harbour, a street under a minaret and a mosque courtyard, in a travel film from 1909.','الميناء وشارع تحت مئذنة وصحن مسجد، في فيلم رحلات من عام 1909.'],
-   by:'Jules Gervais-Courtellemont', lic:['CC0 (public domain dedication)','CC0 (تنازل عن الحقوق إلى الملك العام)'], src:'Wikimedia Commons', u:'https://commons.wikimedia.org/wiki/File:Sc%C3%A8nes_de_rues,_Port_d%27Alger,_et_des_scenes_en_tunisie_1909.webm'},
-  {k:'beirut-1919', y:'1919', t:['Beirut, 1919','بيروت، 1919'],
-   d:['The bay from the hill, the quayside among the masts, and a market crowd.','الخليج من التلة، والرصيف بين الصواري، وزحام السوق.'],
-   by:'', lic:['Public domain','ملك عام'], src:'Wikimedia Commons', u:'https://commons.wikimedia.org/wiki/File:Beirut-in-1919.webm'},
-  {k:'egypt-1927', y:'1927', t:['Egypt, 1927','مصر، 1927'],
-   d:['The Nile under palms, a camel rider and a Cairo street, from a journey in February and March 1927.','النيل تحت النخيل، وراكب جمل، وشارع في القاهرة، من رحلة في شباط/فبراير وآذار/مارس 1927.'],
-   by:'F. W. Bruegelmann', lic:['Public domain (as recorded by the Internet Archive)','ملك عام (بحسب سجل أرشيف الإنترنت)'], src:'Internet Archive', u:'https://archive.org/details/old-egypt-1920s-in-hd-agypten-1927-1927'},
-  {k:'makkah-1941', y:'c. 1941', t:['The Sacred Mosque, Makkah','المسجد الحرام، مكة المكرمة'],
-   d:['The Kaaba and the arcades around it, filmed during the Hajj of 1360 to 1361 AH.','الكعبة المشرفة والأروقة المحيطة بها، صُوّرت خلال حج عامي 1360 و1361 هـ.'],
-   by:'', lic:['Public domain','ملك عام'], src:'Wikimedia Commons', u:'https://commons.wikimedia.org/wiki/File:Hajj_in1360-1361H.webm'},
-  {k:'beirut-1960', y:'1960', t:['Beirut, 1960','بيروت، 1960'],
-   d:['The harbour from the air, then the squares and streets of the city centre.','الميناء من الجو، ثم ساحات وشوارع وسط المدينة.'],
-   by:'', lic:['Public domain','ملك عام'], src:'Wikimedia Commons', u:'https://commons.wikimedia.org/wiki/File:Beirut_1960.webm'}
-];

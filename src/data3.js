@@ -63,6 +63,7 @@
     ]
   },
   videos:[
+    {id:'FYvE92sQM-I', t:['Somalia’s landscapes in 4K','مناظر الصومال بدقة 4K'], by:'Scenic Relaxation'},
     {id:'yHjWx3XvdTo', t:['Discover Somalia','اكتشف الصومال'], by:''},
     {id:'JAMha3zG1nk', t:['Somalia explained: history, geography, culture','الصومال شرح: التاريخ والجغرافيا والثقافة'], by:''},
     {id:'dI_lNFMpgzQ', t:['This is Somalia: a rich heritage','هذا هو الصومال: تراث غني'], by:''},
@@ -194,6 +195,7 @@
     ]
   },
   videos:[
+    {id:'MCKBkI6Zb48', t:['The Comoros islands in 4K','جزر القمر بدقة 4K'], by:'Scenic Relaxation'},
     {id:'hxs1UT9ECmc', t:['Virtual walking tour of Moroni','جولة افتراضية سيراً في موروني'], by:''},
     {id:'0ZNuSCL4aMM', t:['Comoros travel vlog: Mohéli','جزر القمر: موهيلي'], by:''},
     {id:'Wdv0UejiGDs', t:['Top 10 things to do in the Comoros','أفضل 10 أشياء في جزر القمر'], by:''},

@@ -75,6 +75,7 @@ const COUNTRIES = [
     ]
   },
   videos:[
+    {id:'Dtw2vfKihXA', t:['Egypt’s ancient monuments in 4K','آثار مصر القديمة بدقة 4K'], by:'Amazing Places on Our Planet'},
     {id:'aSamnnLGFAI', t:['Egypt, unmatched diversity','مصر، تنوّع لا مثيل له'], by:'Experience Egypt'},
     {id:'d-nx3D-DSYQ', t:['Egypt: the colours of the Red Sea, Aswan, Luxor, Abu Simbel and Cairo','مصر: ألوان البحر الأحمر وأسوان والأقصر وأبو سمبل والقاهرة'], by:'Egyptian Tourism Authority'},
     {id:'IgQc6SoTErU', t:['Luxor and Aswan: a dialogue with time','الأقصر وأسوان: حوار مع الزمن'], by:''},
@@ -152,6 +153,7 @@ const COUNTRIES = [
     ]
   },
   videos:[
+    {id:'5jxzeMW_T00', t:['Tunisia from the air in 4K','تونس من السماء بدقة 4K'], by:'Relaxation Corner'},
     {id:'cR8mH08xNVw', t:['Discover Tunisia','اكتشف تونس'], by:'Discover Tunisia'},
     {id:'JrBObQvJuoI', t:['Journey through Tunisia: Djerba, El Jem and Carthage','رحلة عبر تونس: جربة والجم وقرطاج'], by:''},
     {id:'WxOdnf7Cl4s', t:['Tunisia: ancient cultures between the Sahara and the Mediterranean','تونس: حضارات قديمة بين الصحراء والمتوسط'], by:''},
@@ -230,6 +232,7 @@ const COUNTRIES = [
     ]
   },
   videos:[
+    {id:'hVvEISFw9w0', t:['Morocco in 8K','المغرب بدقة 8K'], by:'Jacob + Katie Schwarz'},
     {id:'lZOyFJX0iIc', t:['Discover Morocco','اكتشف المغرب'], by:'Visit Morocco'},
     {id:'GN6BzQvd5kg', t:['Chefchaouen, Morocco’s Blue Pearl','شفشاون، اللؤلؤة الزرقاء في المغرب'], by:'Explore Tayo!'},
     {id:'SY_Vx2zUDVw', t:['Morocco itinerary: Marrakech, Sahara and Fes','رحلة في المغرب: مراكش والصحراء وفاس'], by:''},

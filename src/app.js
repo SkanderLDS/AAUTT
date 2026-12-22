@@ -4,37 +4,35 @@ const STORE = 'aaj-v1';
 
 /* ---------- strings ---------- */
 const STR = {
-en:{brand:'AAUTT',brandSub:'Afro-Arab Union for Tourism and Travel',navCountries:'Countries',navThemes:'Tourism types',navMemory:'Archive',navFilms:'Films',navJourney:'My journey',
+en:{brand:'AAUTT',brandSub:'Afro-Arab Union for Tourism and Travel',navCountries:'Countries',navThemes:'Tourism types',navFilms:'Films',navJourney:'My journey',
 searchLabel:'Search countries and places',searchPh:'Search a country or place',
 heroTitle:'Twenty-two Arab nations. One world.',heroSub:'From the Atlantic to the Gulf, tap a flag to step inside.',
 heroCta:'Explore the countries',heroCta2:'Watch the films',heroHint:'Hover to pause the ring, tap a flag to open.',
 cTitle:'Choose a country',cSub:'The 22 members of the Arab League, from the Atlantic to the Gulf. Each opens onto its own landmarks, history, food, crafts and music.',
-tTitle:'Tourism types',tSub:'Eight ways to travel across the Arab world. Pick one to see its places and the countries that offer it.',tPlaces:'Featured places',tCountries:'Countries',tClip:'Footage',tTabs:'Tourism types',heroPause:'Pause the background video',heroPlay:'Play the background video',tPause:'Pause this video',tPlay:'Play this video',
-mTitle:'Memory of civilisations',mSub:'Rare film from the first decades of cinema, when cameras first reached Jerusalem, Cairo, Makkah, Algiers and Beirut. The footage is shown as it survives: grainy, silent and unrestored.',mNote:'Short excerpts, shown without sound. Dates and places follow the archive records; where a record gives no date, the year is approximate. The clips are in the public domain or released under CC0.',mPlay:'Play',mSrc:'Source',mBy:'Filmmaker',mLic:'Licence',mFull:'Full film',footage:'Footage: ',footHero:'hero montage',footTypes:'tourism-type clips',footMem:'archive films',unknown:'unknown',
+tTitle:'Tourism types',tSub:'Seven ways to travel across the Arab world. Pick one to see its places and the countries that offer it.',tPlaces:'Featured places',tCountries:'Countries',tClip:'Footage',tTabs:'Tourism types',heroPause:'Pause the background video',tourTypes:{cul:'Cultural tourism',rel:'Religious tourism',arc:'Archaeological tourism',des:'Desert tourism',sea:'Coastal tourism',nat:'Nature tourism',urb:'Cities and souqs'},photoBy:'Photo',zoom:'View the full-size photo',tourPhotos:'Tourism photos: Wikimedia Commons, with author and licence shown under each photo.',heroPlay:'Play the background video',tPause:'Pause this video',tPlay:'Play this video',
 fTitle:'22 countries on film',fSub:'Short travel films from each country. Videos play from YouTube.',
 jTitle:'My journey',jSub:'Save countries from any panel, then turn them into a route card you can copy and share.',
 hold:'Hold to clear the list',fName:'Route name',fFrom:'Travelling from',fWhen:'Trip length',w1:'3 days',w2:'5 days',w3:'7 days',w4:'10 days',w5:'14 days',
 send:'Build my route card',fBig:'From the Atlantic to the Indian Ocean.',fAbout:'A showcase of the Arab countries of Africa, for travellers from across the Arab world and beyond.',
 fC1:'Maghreb & Nile',fC2:'Horn & islands',fC3:'Arabian Peninsula',fC4:'Levant & Mesopotamia',src:'Country information compiled from public sources including UNESCO, national statistics offices, the World Bank, UN Tourism and Wikipedia. Videos belong to their creators on YouTube.',save:'Add to my journey',saved:'In my journey',
 capital:'Capital',lang:'Languages',cur:'Currency',pop:'Population',area:'Area',unesco:'UNESCO sites',arrivals:'Visitors per year',best:'Best time to visit',climate:'Climate',secFood:'Food and drink',secCraft:'Crafts and dress',secMusic:'Music, festivals and traditions',secNature:'Nature and activities',tip:'Tip',moreFilms:'More films',rCopy:'Copy as text',rCopied:'Copied to clipboard',rEmpty:'Save at least one country first.',rFrom:'From',rDays:'days',rBuilt:'Route card ready',rDay:'day',rDaysN:'days',rSee:'See',
-tabs:['Overview','History','Places','Culture','Film'],next:['Read the history','Explore the places','Taste the culture','Watch the films','Next: '],
+tabs:['Overview','Tourism','History','Places','Culture','Film'],next:['See the tourism types','Read the history','Explore the places','Taste the culture','Watch the films','Next: '],
 step:(a,b)=>`Section ${a} of ${b}`,empty:'Your route is empty. Open a country and tap “Add to my journey”.',cleared:'List cleared',added:'Added to your journey',removed:'Removed from your journey',
 noRes:'No match. Try “Sahara”, “Cairo” or “Djerba”.',watch:'Watch on YouTube',unesco:'UNESCO World Heritage',noPhoto:'Photo to come',
 credTitle:'Credits and sources',photos:'Photographs from Wikimedia Commons: ',banners:'Country banners, from Wikimedia Commons: ',sending:'Building…',eName:'Please name your route.',ready:'Ready',route:'Route',film:'Film',by:'By',open:'Open',close:'Close',orbitAria:n=>`Open ${n}`},
-ar:{brand:'AAUTT',brandSub:'الاتحاد الأفريقي العربي للسياحة والأسفار',navCountries:'الدول',navThemes:'أنواع السياحة',navMemory:'الأرشيف',navFilms:'الأفلام',navJourney:'رحلتي',
+ar:{brand:'AAUTT',brandSub:'الاتحاد الأفريقي العربي للسياحة والأسفار',navCountries:'الدول',navThemes:'أنواع السياحة',navFilms:'الأفلام',navJourney:'رحلتي',
 searchLabel:'ابحث عن دولة أو مكان',searchPh:'ابحث عن دولة أو مكان',
 heroTitle:'اثنتان وعشرون دولة عربية، عالم واحد.',heroSub:'من الأطلسي إلى الخليج، المس علماً لتدخل الدولة.',
 heroCta:'استكشف الدول',heroCta2:'شاهد الأفلام',heroHint:'مرّر المؤشر لإيقاف الدائرة، والمس علماً للفتح.',
 cTitle:'اختر دولة',cSub:'الدول الاثنتان والعشرون الأعضاء في جامعة الدول العربية، من الأطلسي إلى الخليج. كل واحدة تفتح على معالمها وتاريخها ومطبخها وحرفها وموسيقاها.',
-tTitle:'أنواع السياحة',tSub:'ثماني طرق للسفر في العالم العربي. اختر واحدة لتتعرف على أماكنها والدول التي تقدمها.',tPlaces:'أماكن مميزة',tCountries:'الدول',tClip:'اللقطات',tTabs:'أنواع السياحة',heroPause:'إيقاف فيديو الخلفية',heroPlay:'تشغيل فيديو الخلفية',tPause:'إيقاف هذا الفيديو',tPlay:'تشغيل هذا الفيديو',
-mTitle:'ذاكرة الحضارات',mSub:'مشاهد نادرة من العقود الأولى للسينما، حين وصلت الكاميرات إلى القدس والقاهرة ومكة المكرمة والجزائر وبيروت. تُعرض اللقطات كما وصلتنا: بحبيباتها وصمتها ودون ترميم.',mNote:'مقتطفات قصيرة تُعرض بلا صوت. التواريخ والأماكن مأخوذة من سجلات الأرشيف، وحيث لا يذكر السجل تاريخاً فالسنة تقريبية. المقاطع ملك عام أو مُتاحة بترخيص CC0.',mPlay:'تشغيل',mSrc:'المصدر',mBy:'المصوّر',mLic:'الترخيص',mFull:'الفيلم كاملاً',footage:'اللقطات: ',footHero:'مونتاج الواجهة',footTypes:'مقاطع أنواع السياحة',footMem:'أفلام الأرشيف',unknown:'غير معروف',
+tTitle:'أنواع السياحة',tSub:'سبع طرق للسفر في العالم العربي. اختر واحدة لتتعرف على أماكنها والدول التي تقدمها.',tPlaces:'أماكن مميزة',tCountries:'الدول',tClip:'اللقطات',tTabs:'أنواع السياحة',heroPause:'إيقاف فيديو الخلفية',tourTypes:{cul:'السياحة الثقافية',rel:'السياحة الدينية',arc:'السياحة الأثرية',des:'السياحة الصحراوية',sea:'السياحة الشاطئية',nat:'السياحة الطبيعية',urb:'سياحة المدن والأسواق'},photoBy:'الصورة',zoom:'عرض الصورة بالحجم الكامل',tourPhotos:'صور السياحة من ويكيميديا كومنز، مع اسم المصوّر والرخصة تحت كل صورة.',heroPlay:'تشغيل فيديو الخلفية',tPause:'إيقاف هذا الفيديو',tPlay:'تشغيل هذا الفيديو',
 fTitle:'22 دولة في أفلام',fSub:'أفلام سفر قصيرة من كل دولة. تُعرض الفيديوهات من يوتيوب.',
 jTitle:'رحلتي',jSub:'احفظ الدول من أي لوحة، ثم حوّلها إلى بطاقة مسار تنسخها وتشاركها.',
 hold:'اضغط مطولاً لمسح القائمة',fName:'اسم المسار',fFrom:'السفر من',fWhen:'مدة الرحلة',w1:'3 أيام',w2:'5 أيام',w3:'7 أيام',w4:'10 أيام',w5:'14 يوماً',
 send:'أنشئ بطاقة مساري',fBig:'من الأطلسي إلى المحيط الهندي.',fAbout:'نافذة على الدول العربية في أفريقيا، للمسافرين من أنحاء العالم العربي وخارجه.',
 fC1:'المغرب العربي والنيل',fC2:'القرن الأفريقي والجزر',fC3:'شبه الجزيرة العربية',fC4:'بلاد الشام والرافدين',src:'جُمعت معلومات الدول من مصادر عامة منها اليونسكو ومكاتب الإحصاء الوطنية والبنك الدولي ومنظمة السياحة التابعة للأمم المتحدة وويكيبيديا. الفيديوهات ملك لأصحابها على يوتيوب.',save:'أضف إلى رحلتي',saved:'في رحلتي',
 capital:'العاصمة',lang:'اللغات',cur:'العملة',pop:'السكان',area:'المساحة',unesco:'مواقع اليونسكو',arrivals:'الزوار سنوياً',best:'أفضل وقت للزيارة',climate:'المناخ',secFood:'الطعام والشراب',secCraft:'الحرف واللباس',secMusic:'الموسيقى والمهرجانات والتقاليد',secNature:'الطبيعة والأنشطة',tip:'نصيحة',moreFilms:'مزيد من الأفلام',rCopy:'انسخ كنص',rCopied:'تم النسخ',rEmpty:'احفظ دولة واحدة على الأقل أولاً.',rFrom:'من',rDays:'أيام',rBuilt:'بطاقة المسار جاهزة',rDay:'يوم',rDaysN:'أيام',rSee:'شاهد',
-tabs:['نظرة عامة','التاريخ','الأماكن','الثقافة','الفيلم'],next:['اقرأ التاريخ','اكتشف الأماكن','تذوّق الثقافة','شاهد الأفلام','التالي: '],
+tabs:['نظرة عامة','السياحة','التاريخ','الأماكن','الثقافة','الفيلم'],next:['اكتشف أنواع السياحة','اقرأ التاريخ','اكتشف الأماكن','تذوّق الثقافة','شاهد الأفلام','التالي: '],
 step:(a,b)=>`القسم ${a} من ${b}`,empty:'مسارك فارغ. افتح دولة واضغط «أضف إلى رحلتي».',cleared:'تم مسح القائمة',added:'أُضيفت إلى رحلتك',removed:'أُزيلت من رحلتك',
 noRes:'لا نتائج. جرّب «الصحراء» أو «القاهرة» أو «جربة».',watch:'شاهد على يوتيوب',unesco:'تراث عالمي لليونسكو',noPhoto:'الصورة قريباً',
 credTitle:'الحقوق والمصادر',photos:'الصور من ويكيميديا كومنز: ',banners:'صور أغلفة الدول من ويكيميديا كومنز: ',sending:'جارٍ الإنشاء…',eName:'يرجى تسمية مسارك.',ready:'جاهز',route:'المسار',film:'فيلم',by:'من',open:'افتح',close:'إغلاق',orbitAria:n=>`افتح ${n}`}
@@ -170,7 +168,7 @@ if(!reduce&&matchMedia('(pointer:fine)').matches){
     const cl=v=>Math.max(-12,Math.min(12,v));s.ty=cl(s.ty+vx*7);s.tx=cl(s.tx-vy*7);if(!s.raf)s.raf=requestAnimationFrame(()=>tick(card))});
 }
 
-/* ---------- media: hero montage, tourism types, archive ---------- */
+/* ---------- media: hero montage, tourism types ---------- */
 const MED='media/';
 const saveData=!!(navigator.connection&&navigator.connection.saveData);
 const motionOk=!reduce&&!saveData;   // otherwise the posters stay and nothing autoplays
@@ -215,18 +213,7 @@ tVid.addEventListener('ended',()=>{clipI++;setClip();syncType()});
 tPlay.onclick=()=>{tUser=!tUser;syncType()};
 new IntersectionObserver(es=>{tView=es[0].isIntersecting;syncType()},{threshold:.25}).observe($('#tStage'));
 document.addEventListener('visibilitychange',()=>{syncHero();syncType()});
-$('#tStage').addEventListener('click',e=>{const b=e.target.closest('button[data-id]');if(b)openCountry(b.dataset.id,b,b.closest('#tPlaces')?'places':'overview')});
-
-/* memory of civilisations: archive excerpts, loaded only when played */
-function renderMemory(){
-  const s=S();
-  $('#mGrid').innerHTML=ARCHIVE.map(a=>`<article class="mcard"><div class="mmedia" data-k="${esc(a.k)}"><img src="${MED}archive/${esc(a.k)}.jpg" alt="" loading="lazy"><span class="myr">${esc(a.y)}</span><button class="mopen" type="button" aria-label="${esc(s.mPlay+': '+tx(a.t))}"><span class="play"><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span></button></div><div class="mbody"><h3>${esc(tx(a.t))}</h3><p>${esc(tx(a.d))}</p><p class="src">${esc(s.mBy)}: ${esc(a.by||s.unknown)}<br>${esc(s.mLic)}: ${esc(tx(a.lic))}<br>${esc(s.mSrc)}: ${extA(a.u,a.src)}</p></div></article>`).join('');
-}
-$('#mGrid').addEventListener('click',e=>{
-  const b=e.target.closest('.mopen');if(!b)return;const m=b.closest('.mmedia'),k=m.dataset.k;
-  const v=document.createElement('video');v.controls=true;v.muted=true;v.playsInline=true;v.preload='auto';v.poster=MED+'archive/'+k+'.jpg';v.src=MED+'archive/'+k+'.mp4';v.setAttribute('aria-label',m.closest('.mcard').querySelector('h3').textContent);
-  m.querySelector('img')?.remove();b.remove();m.append(v);v.play().catch(()=>{});
-});
+$('#tStage').addEventListener('click',e=>{const b=e.target.closest('button[data-id]');if(b)openCountry(b.dataset.id,b,b.closest('#tPlaces')?'places':'tourism')});
 
 /* ---------- films ---------- */
 let film='egypt';
@@ -322,7 +309,7 @@ $('#chips').addEventListener('click',e=>{const o=e.target.closest('[data-open]')
 }
 
 /* ---------- country drawer: magic opening from origin ---------- */
-const dr=$('#drawer'),TABS=['overview','history','places','culture','film'];
+const dr=$('#drawer'),TABS=['overview','tourism','history','places','culture','film'];
 let cur=null,tab='overview',lastFocus=null,skTimer=0;
 function openCountry(id,originEl,startTab='overview'){
   const c=byId(id);if(!c)return;
@@ -343,9 +330,10 @@ function closeCountry(){if(!cur)return;dr.classList.remove('open');document.body
 function renderDrawer(withSkeleton){
   const c=cur,s=S();
   $('#dName').textContent=tx(c.name);$('#dAr').textContent=lang==='ar'?c.name.en:c.name.ar;$('#dAr').lang=lang==='ar'?'en':'ar';$('#dTag').textContent=tx(c.tag);
-  const di=$('#dImg');if(di.dataset.src!==c.img){di.classList.remove('ok');di.dataset.src=c.img;di.src=c.img;di.alt=tx(c.name)}
+  const di=$('#dImg');if(di.dataset.src!==c.img){di.classList.remove('ok');di.dataset.src=c.img;const k=bannerCredit(c);di.sizes='100vw';di.srcset=k&&k.w?srcsetOf(c.img,k.w,[1280,1920,3840]):'';di.src=c.img;di.alt=tx(c.name)}
   const dc=$('#dCredit'),bc=bannerCredit(c);
   if(bc){dc.hidden=false;dc.href=commonsUrl(bc.f);dc.textContent=`${bc.a} · ${bc.l}`}else{dc.hidden=true;dc.removeAttribute('href');dc.textContent=''}
+  const dz=$('#dZoom');dz.hidden=!(bc&&bc.w>=1920);if(bc){dz.textContent=resTag(bc.w);dz.setAttribute('aria-label',s.zoom)}
   $('#dFlag').src=flagSrc(c.code);$('#dFlag').alt='';
   $('#dClose').setAttribute('aria-label',s.close);
   pills($('#dTabs'),TABS.map((t,i)=>({v:t,t:s.tabs[i]})),tab,v=>{tab=v;paint(true);$('.dtabs').scrollIntoView({behavior:reduce?'auto':'smooth'})});
@@ -363,9 +351,34 @@ function paint(withSkeleton){
   if(withSkeleton&&!reduce){body.innerHTML=`<div class="sk" aria-hidden="true"><i class="big"></i><i></i><i></i><i></i></div>`;skTimer=setTimeout(()=>{body.innerHTML=html;settle(body)},380)}
   else{body.innerHTML=html;settle(body)}
 }
+/* Wikimedia serves fixed thumbnail widths; only ask for sizes the original can fill */
+const atW=(u,w)=>u.replace(/\/\d+px-/,'/'+w+'px-');
+const srcsetOf=(u,max,list)=>/\/\d+px-/.test(u)?list.filter(w=>w<max).map(w=>atW(u,w)+' '+w+'w').join(', '):'';
+const resTag=w=>w>=3840?'4K':w>=1280?'HD':'';
+const licLink=(l,u)=>u?extA(u,l):esc(l);
+function tourHTML(c){
+  const s=S(),items=TOUR[c.id]||[];
+  const card=p=>{const i=items.indexOf(p);return`<article class="place tcard"><button class="shot" type="button" data-zoom="${i}" aria-label="${esc(s.zoom+': '+tx({en:p.n[0],ar:p.n[1]}))}"><img src="${esc(atW(p.u,p.w>960?960:500))}" srcset="${esc(srcsetOf(p.u,p.w,[500,960,1920]))}" sizes="(max-width:700px) 100vw, 420px" alt="" loading="lazy" referrerpolicy="no-referrer">${resTag(p.w)?`<span class="res">${resTag(p.w)}</span>`:''}</button><div class="b"><h3>${esc(p.n[lang==='ar'?1:0])}</h3><p>${esc(p.d[lang==='ar'?1:0])}</p><p class="pc">${esc(s.photoBy)}: ${extA(commonsUrl(p.f),p.a||'Wikimedia Commons')} · ${licLink(p.l,p.lu)}</p></div></article>`};
+  return`<div class="panel">${[...new Set(items.map(p=>p.k))].map(k=>`<section class="tsec"><h3 class="tkind">${esc(s.tourTypes[k])}</h3><div class="places">${items.filter(p=>p.k===k).map(card).join('')}</div></section>`).join('')}</div>`;
+}
+/* full-size viewer (up to 3840 px wide) */
+const origOf=u=>u.replace(/^https:\/\/thumb\.wikimedia\.org/,'https://upload.wikimedia.org').replace(/\/thumb(\/.+)\/[^/]+$/,'$1');
+const zoom=$('#zoom'),zImg=$('#zImg');
+function openZoom(o){
+  // wider than 3840: the 3840 thumbnail; otherwise the original file (no upscaled sizes). Data saver: a smaller thumbnail.
+  zImg.src=saveData?atW(o.u,o.w>1920?1920:960):o.w>3840?atW(o.u,3840):origOf(o.u);zImg.alt=o.title;
+  $('#zCap').innerHTML=esc(o.title)+' · '+extA(commonsUrl(o.f),o.a||'Wikimedia Commons')+' · '+licLink(o.l,o.lu);
+  $('#zClose').setAttribute('aria-label',S().close);zoom.showModal();
+}
+$('#zClose').onclick=()=>zoom.close();
+zoom.addEventListener('click',e=>{if(e.target===zoom)zoom.close()});
+zoom.addEventListener('close',()=>{zImg.removeAttribute('srcset');zImg.removeAttribute('src')});
+$('#dBody').addEventListener('click',e=>{const b=e.target.closest('.shot');if(!b||!cur)return;const p=TOUR[cur.id][+b.dataset.zoom];openZoom({...p,title:p.n[lang==='ar'?1:0]})});
+$('#dZoom').onclick=()=>{const k=cur&&bannerCredit(cur);if(k)openZoom({u:cur.img,w:k.w,f:k.f,a:k.a,l:k.l,lu:k.u,title:tx(cur.name)})};
 const ICON={food:'<path d="M4 11h16a8 8 0 0 1-16 0zM8 4v3M12 3v4M16 4v3"/>',craft:'<path d="M12 3l2.6 5.6L20 9.5l-4 4 1 5.5-5-2.8-5 2.8 1-5.5-4-4 5.4-.9z"/>',music:'<path d="M9 18V6l11-2v12"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/>',nature:'<path d="M3 20h18M5 20l5-9 3 5 2-3 4 7M16 6a2 2 0 1 0 .01 0"/>'};
 function panelHTML(c,t){
   const s=S();
+  if(t==='tourism')return tourHTML(c);
   if(t==='overview')return`<div class="panel"><div class="stats">${['pop','area','unesco','arrivals'].map(k=>`<div style="--c1:${c.c1}"><b>${esc(tx(c.facts[k]))}</b><span>${esc(s[k])}</span></div>`).join('')}</div><div class="ov"><div><p class="intro">${esc(tx(c.intro))}</p>${c.note?`<p class="cnote">${esc(tx(c.note))}</p>`:''}</div><dl class="facts">${['capital','lang','cur','best','climate'].map(k=>`<div><dt>${esc(s[k])}</dt><dd>${esc(tx(c.facts[k]))}</dd></div>`).join('')}</dl></div></div>`;
   if(t==='history')return`<div class="panel"><ol class="tl">${c.history.map(h=>`<li><b>${esc(lang==='ar'?h[1]:h[0])}</b><p>${esc(lang==='ar'?h[3]:h[2])}</p></li>`).join('')}</ol></div>`;
   if(t==='places')return`<div class="panel places">${c.places.map(p=>`<article class="place">${photo(p.img,c,tx(p.n))}<div class="b">${p.c?`<div class="meta2"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>${esc(tx(p.c))}</div>`:''}<h3>${esc(tx(p.n))}</h3><p>${esc(tx(p.d))}</p>${p.t?`<p class="tip">${esc(s.tip)}: ${esc(tx(p.t))}</p>`:''}${p.u?`<span class="badge">${esc(s.unesco)}</span>`:''}</div></article>`).join('')}</div>`;
@@ -399,16 +412,16 @@ function renderFooter(){
   // hero banners: CC BY / CC BY-SA need author + licence (linked) + a link to the source file
   $('#credits2').innerHTML=esc(S().banners)+COUNTRIES.filter(c=>bannerCredit(c)).map(c=>{const k=bannerCredit(c);
     return `<a href="${esc(commonsUrl(k.f))}" target="_blank" rel="noopener noreferrer">${esc(tx(c.name))}</a> (${esc(k.a)}, ${k.u?`<a href="${esc(k.u)}" target="_blank" rel="noopener noreferrer">${esc(k.l)}</a>`:esc(k.l)})`}).join('; ')+'.';
-  // footage: hero montage, tourism-type loops, archive films (creator and source linked; licence where it needs naming)
+  // footage: hero montage and tourism-type loops (creator and source linked; licence where it needs naming)
   const cr=m=>`${esc(tx(m.w))} (${m.u?extA(m.u,m.a):esc(m.a)}, ${esc(m.s)}${m.l?', '+(m.lu?extA(m.lu,m.l):esc(m.l)):''})`,s=S();
-  $('#credits3').innerHTML=esc(s.footage)+esc(s.footHero)+': '+MEDIA_CREDITS.hero.map(cr).join('; ')+'. '+esc(s.footTypes)+': '+Object.values(MEDIA_CREDITS.loops).map(cr).join('; ')+'. '+esc(s.footMem)+': '+ARCHIVE.map(a=>`${esc(tx(a.t))} (${esc(a.by||s.unknown)}, ${esc(tx(a.lic))}, ${extA(a.u,a.src)})`).join('; ')+'.';
+  $('#credits3').innerHTML=esc(s.footage)+esc(s.footHero)+': '+MEDIA_CREDITS.hero.map(cr).join('; ')+'. '+esc(s.footTypes)+': '+Object.values(MEDIA_CREDITS.loops).map(cr).join('; ')+'. '+esc(s.tourPhotos);
 }
 $('footer').addEventListener('click',e=>{const b=e.target.closest('button[data-id]');if(b)openCountry(b.dataset.id,b)});
 
 /* ---------- language toggle (toggle squash) ---------- */
 $('#langTgl').onclick=()=>{lang=lang==='en'?'ar':'en';persist();applyLang()};
 
-function renderAll(){renderOrbit();renderRegions();renderGrid();renderTypes();renderMemory();renderStrip();renderChips();renderFooter();syncHero();syncType();coreCap.textContent=tx(coreC.name)}
+function renderAll(){renderOrbit();renderRegions();renderGrid();renderTypes();renderStrip();renderChips();renderFooter();syncHero();syncType();coreCap.textContent=tx(coreC.name)}
 
 
 /* ---------- photo resolver: lead image of each landmark's Wikipedia article (Commons files only) ---------- */

@@ -67,6 +67,7 @@
     ]
   },
   videos:[
+    {id:'XA2YX7ogTqQ', t:['Travel around Algeria in 4K','جولة في الجزائر بدقة 4K'], by:'Around The World'},
     {id:'OpFdLHl7Mgs', t:['Discover Algeria','اكتشف الجزائر'], by:''},
     {id:'2tOoZ3qt1rA', t:['Algeria: desert oases, Roman ruins and mountain cities','الجزائر: واحات صحراوية وآثار رومانية ومدن جبلية'], by:''},
     {id:'8nO9E91RfSc', t:['Hidden Algeria: Algiers','الجزائر الخفية: العاصمة'], by:''},
@@ -138,6 +139,7 @@
     ]
   },
   videos:[
+    {id:'bzv2gSGJPCY', t:['Libya’s landscapes in 4K','مناظر ليبيا بدقة 4K'], by:'Scenic Relaxation'},
     {id:'JqawAkOKeTI', t:['Discover Libya','اكتشف ليبيا'], by:''},
     {id:'Ge8VaaKhHqA', t:['Exploring Libya: Leptis Magna','استكشاف ليبيا: لبدة الكبرى'], by:''},
     {id:'FkGbIqTNIY8', t:['Cyrene (Libya) travel video guide','قورينا (ليبيا) دليل مرئي'], by:''},
@@ -207,6 +209,7 @@
     ]
   },
   videos:[
+    {id:'S75pKO2ZXmE', t:['Wonders of Sudan in 4K','عجائب السودان بدقة 4K'], by:'Best Travel'},
     {id:'2_vCnT8S310', t:['Sudan’s forgotten pyramids','أهرامات السودان المنسية'], by:''},
     {id:'atlsWmshkwg', t:['Discover the Meroë pyramids, Sudan','اكتشف أهرامات مروي في السودان'], by:''},
     {id:'ej-MDKBVZAg', t:['Meroë, the royal necropolis of Sudan','مروي، المقبرة الملكية في السودان'], by:'Wycieczkowe etiudy filmowe'},
@@ -273,6 +276,7 @@
     ]
   },
   videos:[
+    {id:'7cfW45r4v4g', t:['Mauritania’s Sahara from above in 4K','صحراء موريتانيا من السماء بدقة 4K'], by:'Wild Man Life'},
     {id:'rcpS1yKrPfA', t:['Discover Mauritania','اكتشف موريتانيا'], by:''},
     {id:'mMhj3GxXKoM', t:['Mauritania: cities buried by sand and giant iron trains','موريتانيا: مدن دفنتها الرمال وقطارات الحديد العملاقة'], by:''},
     {id:'2BzkIFl1Izk', t:['Chinguetti: oasis in peril','شنقيط: واحة في خطر'], by:''},

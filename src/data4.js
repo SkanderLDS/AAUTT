@@ -2,14 +2,16 @@
 {
   id:'saudi', code:'sa', region:'gulf', c1:'#006c35', c2:'#ffffff', img:H.saudi,
   name:{en:'Saudi Arabia', ar:'المملكة العربية السعودية'},
-  tag:{en:'Nabataean tombs, oasis towns and the Empty Quarter', ar:'مقابر نبطية وبلدات واحات والربع الخالي'},
-  intro:{en:'The largest country of the Arabian Peninsula holds Hegra, the first Saudi UNESCO site and the southern capital of the Nabataeans; the mud-brick birthplace of the first Saudi state at Diriyah; the coral-stone houses of old Jeddah; and the Rub’ al Khali, the largest sand desert on Earth.',
-         ar:'تضم أكبر دول شبه الجزيرة العربية الحِجر أول موقع سعودي في اليونسكو وعاصمة الأنباط الجنوبية، والدرعية مهد الدولة السعودية الأولى ببيوتها الطينية، وبيوت جدة القديمة من الحجر المرجاني، والربع الخالي أكبر صحراء رملية على وجه الأرض.'},
+  tag:{en:'Makkah, Madinah and the heart of Arabia', ar:'مكة المكرمة والمدينة المنورة وقلب الجزيرة العربية'},
+  intro:{en:'Home of the Two Holy Mosques. Muslims everywhere turn to Makkah in prayer and travel there for Hajj and Umrah, and Madinah holds the Prophet’s Mosque. Beyond them lie Hegra, the southern capital of the Nabataeans; Diriyah, birthplace of the first Saudi state; the coral-stone houses of old Jeddah; the green mountains of Asir; and the Rub’ al Khali, the largest sand desert on Earth.',
+         ar:'بلاد الحرمين الشريفين. إلى مكة المكرمة يتوجه المسلمون في صلاتهم وإليها يقصدون الحج والعمرة، وفي المدينة المنورة المسجد النبوي الشريف. وفيها كذلك الحِجر عاصمة الأنباط الجنوبية، والدرعية مهد الدولة السعودية الأولى، وبيوت جدة القديمة من الحجر المرجاني، وجبال عسير الخضراء، والربع الخالي أكبر صحراء رملية على وجه الأرض.'},
   facts:{capital:['Riyadh','الرياض'], lang:['Arabic','العربية'], cur:['Saudi riyal (SAR)','الريال السعودي'],
     pop:['≈ 35.3 million (2022 census)','≈ 35.3 مليون (تعداد 2022)'], area:['≈ 2.15 million km²','≈ 2.15 مليون كم²'],
     unesco:['Hegra, At-Turaif, Historic Jeddah, Ha’il rock art, Al-Ahsa, Himā and more','الحِجر والطريف وجدة التاريخية ونقوش حائل والأحساء وحِمى وغيرها'],
     arrivals:['≈ 30 million international visitors (2024, Ministry of Tourism)','≈ 30 مليون زائر دولي (2024، وزارة السياحة)'], best:['November to March (15–30°C)','من نوفمبر إلى مارس (15–30°م)'], climate:['Desert; summer above 45°C inland, mild Asir highlands','صحراوي؛ صيف يتجاوز 45°م في الداخل واعتدال في مرتفعات عسير']},
   places:[
+    P(['Masjid al-Haram','Great Mosque of Mecca'],['Masjid al-Haram, Makkah','المسجد الحرام، مكة المكرمة'],['The Kaaba at its centre is the qibla of Muslims and the goal of Hajj and Umrah. Makkah is open to Muslims only.','تتوسطه الكعبة المشرفة قبلة المسلمين ومقصد الحج والعمرة. دخول مكة المكرمة مقصور على المسلمين.'],{c:['Makkah','مكة المكرمة']}),
+    P(['Al-Masjid an-Nabawi',"Prophet's Mosque"],['The Prophet’s Mosque','المسجد النبوي الشريف'],['Founded in 622 and enlarged over centuries, with the Green Dome and the Rawdah.','أسس سنة 622م وتوالت توسعاته عبر القرون، وفيه القبة الخضراء والروضة الشريفة.'],{c:['Madinah','المدينة المنورة']}),
     P(['Hegra Archaeological Site','Hegra (Saudi Arabia)'],['Hegra (Mada’in Salih)','الحِجر (مدائن صالح)'],['More than 100 monumental Nabataean tombs cut into sandstone, 1st century AD; Saudi Arabia’s first UNESCO site (2008).','أكثر من 100 مقبرة نبطية ضخمة منحوتة في الصخر الرملي من القرن الأول الميلادي؛ أول موقع سعودي في اليونسكو (2008).'],{u:1,c:['AlUla','العلا']}),
     P(['AlUla','Dadan'],['AlUla and Dadan','العلا ودادان'],['An oasis valley of sandstone canyons, the old town and the ancient kingdoms of Dadan and Lihyan.','وادٍ واحي بأخاديد رملية وبلدة قديمة وممالك دادان ولحيان القديمة.'],{c:['AlUla','العلا']}),
     P(['At-Turaif','Diriyah'],['Diriyah and At-Turaif','الدرعية وحي الطريف'],['The mud-brick capital of the first Saudi state (1744), inscribed in 2010.','عاصمة الدولة السعودية الأولى (1744) من الطين، سُجلت عام 2010.'],{u:1,c:['Riyadh','الرياض']}),
@@ -22,13 +24,19 @@
     P(['Kingdom Centre','Riyadh'],['Riyadh skyline','أفق الرياض'],['A modern capital whose towers sit beside the old Murabba and Masmak fort.','عاصمة حديثة تقف أبراجها قرب المربع وقلعة المصمك.'],{c:['Riyadh','الرياض']}),
   ],
   history:[
+    ['Prehistory','عصور ما قبل التاريخ','Rock art at Jubbah and Shuwaymis records hunters and herds from a greener Arabia.','نقوش جبة والشويمس الصخرية توثق صيادين وقطعاناً من زمن كانت فيه الجزيرة أكثر خضرة.'],
     ['c. 6th–4th century BC','نحو القرن 6–4 ق.م','The kingdoms of Dadan and Lihyan flourish at AlUla.','ازدهار مملكتي دادان ولحيان في العلا.'],
     ['1st century AD','القرن 1م','The Nabataeans carve Hegra as their southern capital on the incense route.','ينحت الأنباط الحِجر عاصمة جنوبية على طريق البخور.'],
-    ['7th century','القرن 7م','Islam emerges at Mecca and Medina; the peninsula becomes the heart of the Muslim world.','يظهر الإسلام في مكة والمدينة وتصبح الجزيرة قلب العالم الإسلامي.'],
+    ['610','610م','The first revelation comes to the Prophet Muhammad in the Cave of Hira, above Makkah.','ينزل الوحي على النبي محمد ﷺ أول مرة في غار حراء المطل على مكة المكرمة.'],
+    ['622','622م','The Hijra to Madinah: the Prophet’s Mosque is built and the Islamic calendar begins from this year.','الهجرة إلى المدينة المنورة وبناء المسجد النبوي، ومنها يبدأ التقويم الهجري.'],
+    ['630–661','630–661م','Makkah is opened and Madinah leads the young state under the first caliphs.','فتح مكة المكرمة، والمدينة المنورة عاصمة الدولة الإسلامية الناشئة في عهد الخلفاء الراشدين.'],
+    ['8th–16th century','القرن 8–16م','Pilgrim roads such as Darb Zubaydah from Kufa carry caravans to the holy cities, under the care of the Sharifs of Makkah from the 10th century.','تحمل طرق الحج، ومنها درب زبيدة من الكوفة، القوافل إلى الحرمين، ويتولى أشراف مكة رعايتها منذ القرن العاشر.'],
+    ['1517','1517م','The Ottoman sultans take the title of servant of the Two Holy Mosques; the Hejaz Railway later reaches Madinah in 1908.','يتخذ السلاطين العثمانيون لقب خادم الحرمين الشريفين، ثم يصل خط الحجاز الحديدي إلى المدينة المنورة عام 1908.'],
     ['1744','1744م','Muhammad bin Saud and Muhammad ibn Abd al-Wahhab agree at Diriyah, founding the first Saudi state.','اتفاق محمد بن سعود ومحمد بن عبد الوهاب في الدرعية وقيام الدولة السعودية الأولى.'],
     ['1902–1932','1902–1932م','Abdulaziz Al Saud retakes Riyadh in 1902 and unifies the kingdom in 1932.','عبد العزيز آل سعود يستعيد الرياض 1902 ويوحّد المملكة عام 1932.'],
     ['1938','1938م','Oil is found at Dammam and the economy is transformed.','اكتشاف النفط في الدمام وتحوّل الاقتصاد.'],
     ['2008','2008م','Hegra becomes the first Saudi UNESCO World Heritage site.','الحِجر أول موقع سعودي على قائمة التراث العالمي.'],
+    ['2016 onwards','منذ 2016م','Vision 2030 opens AlUla, the Red Sea coast and Diriyah to visitors from around the world.','تفتح رؤية 2030 العلا وساحل البحر الأحمر والدرعية أمام زوار العالم.'],
   ],
   culture:{
     food:[
@@ -54,6 +62,7 @@
     ]
   },
   videos:[
+    {id:'XuUOSeWsRjY', t:['Saudi Arabia, a side you have not seen (4K)','السعودية: وجه لم تره من قبل (4K)'], by:'Trace The Globe'},
     {id:'Izyk4b9spjE', t:['Exploring Diriyah, Saudi Arabia','استكشاف الدرعية في السعودية'], by:''},
     {id:'AuN-0JRdh-s', t:['The desert kingdom and its 2,000-year-old secrets','مملكة الصحراء وأسرارها عمرها 2000 عام'], by:''},
     {id:'KfzOW1HIal8', t:['What Saudi Arabia is like in 2026','كيف تبدو السعودية في 2026'], by:''},
@@ -114,6 +123,7 @@
     ]
   },
   videos:[
+    {id:'IdejM6wCkxA', t:['Dubai by drone in 4K','دبي بالدرون بدقة 4K'], by:'Drone Snap'},
     {id:'FRfbjM49fqU', t:['Abu Dhabi cinematic: two-day itinerary','أبوظبي: خط سير ليومين'], by:''},
     {id:'sWPAIXdhKsA', t:['UAE explained: history, geography, culture','الإمارات شرحاً: تاريخ وجغرافيا وثقافة'], by:''},
     {id:'fkFSp102Xvc', t:['Abu Dhabi walking tour 4K','جولة سيراً في أبوظبي 4K'], by:''},
@@ -172,6 +182,7 @@
     ]
   },
   videos:[
+    {id:'BhYko9wKOp0', t:['Doha from the air in 4K','الدوحة من السماء بدقة 4K'], by:'Exploropia'},
     {id:'zWRvGC-5WgM', t:['Doha travel vlog: Museum of Islamic Art and Souq','الدوحة: متحف الفن الإسلامي والسوق'], by:''},
     {id:'3wmGsCaoKQI', t:['Souk Waqif and the Museum of Islamic Art','سوق واقف ومتحف الفن الإسلامي'], by:''},
   ]
@@ -228,6 +239,7 @@
     ]
   },
   videos:[
+    {id:'NRnIqXg19Ic', t:['Bahrain, the pearl of the Gulf (4K)','البحرين لؤلؤة الخليج (4K)'], by:'Obscura Trails '},
     {id:'prChyLYRwDg', t:['Qal’at al-Bahrain: the ancient harbour of Dilmun','قلعة البحرين: ميناء دلمون القديم'], by:''},
     {id:'P8A9bE4GHcE', t:['Qal’at al-Bahrain (Bahrain Fort) in 4K','قلعة البحرين بدقة 4K'], by:''},
   ]
@@ -284,6 +296,7 @@
     ]
   },
   videos:[
+    {id:'gYi51iEyf8A', t:['Kuwait City by drone in 4K','مدينة الكويت من فوق بدقة 4K'], by:'Drone Snap'},
     {id:'ogoTpqL5XuA', t:['Failaka Island: history, heritage village and seaside','جزيرة فيلكا: تاريخ وقرية تراثية وبحر'], by:''},
     {id:'jU5miL6SWd0', t:['Kuwait in 4K: Towers and Souq Al-Mubarakiya','الكويت 4K: الأبراج وسوق المباركية'], by:''},
     {id:'9kSHGltcfcY', t:['Trip to Failaka Island: ferry and what to see','رحلة إلى فيلكا: العبّارة وما يُرى'], by:''},
@@ -344,6 +357,7 @@
     ]
   },
   videos:[
+    {id:'ZaCzkHkgrlc', t:['Oman in 4K','سلطنة عُمان بدقة 4K'], by:'TRUE GLOBE'},
     {id:'Hu9FwYYchcI', t:['Oman travel vlog: Muscat, Nizwa, Wahiba Sands','عُمان: مسقط ونزوى ورمال الشرقية'], by:''},
     {id:'3DcRagi01EY', t:['Exploring the wild Wahiba Sands','استكشاف رمال الشرقية'], by:''},
     {id:'goTBD8sDCC0', t:['Travel documentary: Nizwa, Oman series part 3','وثائقي: نزوى، الجزء الثالث'], by:''},
@@ -403,6 +417,7 @@
     ]
   },
   videos:[
+    {id:'Ga4DncsyZj8', t:['Socotra in 4K','سقطرى بدقة 4K'], by:'Amazing Places on Our Planet'},
     {id:'8RtNT3vb1VE', t:['7 days in Socotra','سبعة أيام في سقطرى'], by:''},
     {id:'CA27AFDPlUU', t:['Hidden Yemen: Socotra, Sana’a and Shibam','اليمن الخفي: سقطرى وصنعاء وشبام'], by:''},
     {id:'RRmLvcnu3O4', t:['A week in Yemen: Seiyun, Shibam and Sana’a','أسبوع في اليمن: سيئون وشبام وصنعاء'], by:''},
@@ -464,6 +479,7 @@
     ]
   },
   videos:[
+    {id:'luEbStOZ6xk', t:['Iraq, where civilisation was born (4K)','العراق مهد الحضارة (4K)'], by:'TRUE GLOBE'},
     {id:'PIjCJypMltQ', t:['Iraq: where civilisation began','العراق: حيث بدأت الحضارة'], by:''},
     {id:'XcvqMuXZil0', t:['Iraq: city life and remote villages','العراق: المدن والقرى النائية'], by:''},
     {id:'iPP4Tu4NsnA', t:['Erbil Citadel in Iraq','قلعة أربيل في العراق'], by:''},
@@ -524,6 +540,7 @@
     ]
   },
   videos:[
+    {id:'Ak0NqU7WnsU', t:['Syria’s landscapes in 4K','مناظر سوريا بدقة 4K'], by:'Scenic Relaxation'},
     {id:'IaDdATG1cds', t:['What it’s like to travel Syria: Aleppo, Palmyra, Bosra','السفر في سوريا: حلب وتدمر وبصرى'], by:''},
     {id:'R6XCGsZo3LM', t:['Explore Syria in 3 days','استكشاف سوريا في 3 أيام'], by:''},
     {id:'_lkPhGJDHNA', t:['From Aleppo to Krak des Chevaliers','من حلب إلى قلعة الحصن'], by:''},
@@ -583,6 +600,7 @@
     ]
   },
   videos:[
+    {id:'EHpkJvnFBzQ', t:['The Qadisha Valley by drone in 4K','وادي قاديشا بالدرون بدقة 4K'], by:'Disco Tuna'},
     {id:'cBm9ZTvGhCE', t:['Lebanon: land of cedars on the Mediterranean','لبنان: أرض الأرز على المتوسط'], by:''},
     {id:'hBE0tTPZm7U', t:['Journey through Lebanon: Beirut, Baalbek, Byblos','رحلة في لبنان: بيروت وبعلبك وجبيل'], by:''},
     {id:'2ucMnWO3_tE', t:['The Lebanon: a 1960s travel film','لبنان: فيلم سياحي من الستينيات'], by:''},
@@ -643,6 +661,7 @@
     ]
   },
   videos:[
+    {id:'9sAJuAVlNUQ', t:['Jordan from the air in 4K','الأردن من السماء بدقة 4K'], by:'Polychronis Film'},
     {id:'d_TXSlCSPOE', t:['Jordan: Petra, Wadi Rum and the Dead Sea (cinematic)','الأردن: البتراء ووادي رم والبحر الميت'], by:''},
     {id:'DQTpnAeCklo', t:['Three days in Jordan','ثلاثة أيام في الأردن'], by:''},
     {id:'_tlikYmf2tk', t:['The 7-day travel guide for Jordan','دليل سبعة أيام للأردن'], by:''},
@@ -704,6 +723,7 @@
     ]
   },
   videos:[
+    {id:'Gk99tYAP5oc', t:['Palestine in 4K','فلسطين بدقة 4K'], by:'AbuShakra Adventure'},
     {id:'L-Fzan-VWO0', t:['Journey through Palestine: the West Bank','رحلة في فلسطين: الضفة الغربية'], by:''},
     {id:'LremFqBP6AI', t:['Palestine: hidden life in the Holy Land','فلسطين: الحياة الخفية في الأرض المقدسة'], by:''},
     {id:'DRXgZ-74FDs', t:['Hebron Old City tour','جولة في البلدة القديمة بالخليل'], by:''},
