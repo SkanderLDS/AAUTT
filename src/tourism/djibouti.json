@@ -1,0 +1,473 @@
+{
+ "intro": {
+  "cul": [
+   "Afar traditions and the old ports of Tadjoura and Obock.",
+   "تقاليد العفر وميناءا تاجورة وأوبوك العتيقان."
+  ],
+  "rel": [
+   "The Hamoudi Mosque is the landmark of the capital's old quarter.",
+   "مسجد حمودي هو معلم الحي القديم في العاصمة."
+  ],
+  "des": [
+   "Flat plains of cracked earth at Grand Bara.",
+   "سهول منبسطة من الأرض المتشققة في البارا الكبرى."
+  ],
+  "sea": [
+   "Reefs and islands of the Gulf of Tadjoura.",
+   "شعاب وجزر خليج تاجورة."
+  ],
+  "nat": [
+   "Lake Assal's salt shores, the chimneys of Lake Abbe and the green Goda mountains.",
+   "شواطئ الملح في بحيرة عسل ومداخن بحيرة أبي وجبال غودا الخضراء."
+  ],
+  "urb": [
+   "Djibouti City and the southern town of Ali Sabieh.",
+   "مدينة جيبوتي وبلدة علي صبيح الجنوبية."
+  ]
+ },
+ "sites": [
+  {
+   "k": "cul",
+   "n": [
+    "Afar nomad traditions",
+    "تقاليد البدو العفر"
+   ],
+   "d": [
+    "The Afar (Afar: Qafár), also known as the Danakil, Adali and Odali, are a Cushitic ethnic group inhabiting the Horn of Africa. They primarily live in the Afar Region of Ethiopia and in northern Djibouti, as well as the entire southern coast of Eritrea. The Afar speak the Afar language, which is part of the East Cushitic branch of the Afroasiatic family. Afars are the only inhabitants of the Horn of Africa whose traditional territories border both the Red Sea and the Gulf of Aden.",
+    "عفر في شرق السودان يسمونهم بالدناكل، ونسبةً إلى ملك كان يحكم المثلث العفري اسمه دنكلي بن ملكان، حتى أنه كان للعفر بئر خاص في اليمن يعرف ببئر الدناكل. ويسمون أيضًا العدلية أو أودلية. هم جماعة إثنية كوشية تسكن منطقة القرن الإفريقي. يعيشون بصفة رئيسية في ولاية عفر بإثيوبيا وشمال جيبوتي، بالإضافة إلى كامل الساحل الجنوبي لإريتريا. يتحدثون اللغة العفرية، وهي جزء من الفرع الكوشي الشرقي من عائلة اللغات الأفروآسيوية. العفر هم السكان الوحيدون في منطقة القرن الإفريقي الذين تحد أراضيهم التقليدية البحر الأحمر وخليج عدن."
+   ],
+   "g": [
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Tadjourah_women_rest_after_dancing_for_the_21st_Sultan_of_Gobaad.jpg/500px-Tadjourah_women_rest_after_dancing_for_the_21st_Sultan_of_Gobaad.jpg",
+     "w": 4395,
+     "f": "Tadjourah women rest after dancing for the 21st Sultan of Gobaad.jpg",
+     "a": "Senior Airman Nesha Humes",
+     "l": "Public domain",
+     "lu": ""
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Danakil-Habitations_Afar_%282%29.jpg/500px-Danakil-Habitations_Afar_%282%29.jpg",
+     "w": 4320,
+     "f": "Danakil-Habitations Afar (2).jpg",
+     "a": "Ji-Elle",
+     "l": "CC BY-SA 3.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Afar_Morher_and_Son_%281_of_1%29.jpg/500px-Afar_Morher_and_Son_%281_of_1%29.jpg",
+     "w": 5184,
+     "f": "Afar Morher and Son (1 of 1).jpg",
+     "a": "Sebastian Morales",
+     "l": "CC BY-SA 3.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Afar_Village.jpg/500px-Afar_Village.jpg",
+     "w": 5138,
+     "f": "Afar Village.jpg",
+     "a": "Sebastian Morales",
+     "l": "CC BY-SA 3.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+   ],
+   "h": [
+    "Domed huts and camel caravans still carry salt across the lowlands.",
+    "أكواخ مقببة وقوافل إبل ما زالت تحمل الملح عبر المنخفضات."
+   ],
+   "s": [
+    "Afar people",
+    "عفر (عرقية)"
+   ]
+  },
+  {
+   "k": "cul",
+   "n": [
+    "Tadjoura",
+    "تجرة"
+   ],
+   "d": [
+    "Tadjoura is one of the oldest towns in Djibouti and the capital of the Tadjourah Region. The town rose to prominence in the early 19th century as an alternative trading port to nearby Zeila. Lying on the Gulf of Tadjoura, it is home to a population of around 19,000 inhabitants. It is the third-largest city in the country after Djibouti and Ali Sabieh. Tadjoura has an airstrip and is linked by ferry with Djibouti City. It is also known for its whitewashed buildings and nearby beaches, along with its mosques.",
+    "تَاجُرَّة أو تَجُرَّة أو تُجُرَّة (بالعَفَرِيَّة: تجوري) أعرق مدن دولة جيبوتي، تقع على الضفة الشمالية لخليج تجرة في الجهة المقابلة للعاصمة جيبوتي، ذلك الخليج الذي يصل البلاد بخليج عدن. وهي العاصمة الإدارية لإقليم تجرة. يقطنها نحو 22 ألف نسمة."
+   ],
+   "g": [
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Tadjourah%2Cthe_White_city%28Djibouti%2912.2020.jpg/500px-Tadjourah%2Cthe_White_city%28Djibouti%2912.2020.jpg",
+     "w": 4032,
+     "f": "Tadjourah,the White city(Djibouti)12.2020.jpg",
+     "a": "Miaz85",
+     "l": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Port_of_Tadjourah%28Djibouti%29dec2020.jpg/500px-Port_of_Tadjourah%28Djibouti%29dec2020.jpg",
+     "w": 4032,
+     "f": "Port of Tadjourah(Djibouti)dec2020.jpg",
+     "a": "Miaz85",
+     "l": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+   ],
+   "c": [
+    11.7833,
+    42.8833
+   ],
+   "s": [
+    "Tadjoura",
+    "تجرة"
+   ]
+  },
+  {
+   "k": "cul",
+   "n": [
+    "Obock",
+    "أبخ"
+   ],
+   "d": [
+    "Obock is a small port town in Djibouti. It is located on the Northern shore of the Gulf of Tadjoura, where it opens out into the Gulf of Aden. The town is home to an airstrip and has ferries to Djibouti City. The French form Obock derives from Arabic \"Oboh\", which is a deformation of Oboki, a name given to a local wadi.",
+    "أُبُخ هي مدينة صغيرة تقع في إقليم أبخ شمال جمهورية جيبوتي، تحديدا على الساحل الشمالي لخليج تاجرة الذي يؤدي بنفسه إلى خليج عدن وكان يقطنها 8300 ساكنًا سنة 2003."
+   ],
+   "g": [
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Small_tugboat_and_pier_in_Obock%2C_Djibouti.jpg/500px-Small_tugboat_and_pier_in_Obock%2C_Djibouti.jpg",
+     "w": 3989,
+     "f": "Small tugboat and pier in Obock, Djibouti.jpg",
+     "a": "MC1 Robert Ressler",
+     "l": "Public domain",
+     "lu": ""
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Vipqatar_-_panoramio.jpg/500px-Vipqatar_-_panoramio.jpg",
+     "w": 2592,
+     "f": "Vipqatar - panoramio.jpg",
+     "a": "vxr7475",
+     "l": "CC BY 3.0",
+     "lu": "https://creativecommons.org/licenses/by/3.0"
+    }
+   ],
+   "s": [
+    "Obock",
+    "أبخ"
+   ]
+  },
+  {
+   "k": "rel",
+   "n": [
+    "Hamoudi Mosque, Djibouti City",
+    "مسجد حمودي، مدينة جيبوتي"
+   ],
+   "d": [
+    "The Hamoudi Mosque, also known as Gami al-Nur, is a mosque in Djibouti City, Djibouti.",
+    "مسجد الحمودي يقع في قلب العاصمة جيبوتي بالقرب من سوق محمود حربي أكبر أسواق جيبوتي."
+   ],
+   "g": [
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Hamoudi_Mosque_%28210510633%29.jpeg/500px-Hamoudi_Mosque_%28210510633%29.jpeg",
+     "w": 2048,
+     "f": "Hamoudi Mosque (210510633).jpeg",
+     "a": "Francisco Anzola",
+     "l": "CC BY 3.0",
+     "lu": "https://creativecommons.org/licenses/by/3.0"
+    }
+   ],
+   "h": [
+    "The white minaret, built in 1906, is a landmark of the old centre.",
+    "مئذنته البيضاء المبنية سنة 1906 من معالم المدينة القديمة."
+   ],
+   "c": [
+    11.5924,
+    43.1461
+   ],
+   "s": [
+    "Hamoudi Mosque",
+    "مسجد الحمودي"
+   ]
+  },
+  {
+   "k": "des",
+   "n": [
+    "Grand Bara desert",
+    "صحراء البارا الكبرى"
+   ],
+   "d": [
+    "The Grand Bara, Bara Wein or Bada Wein, is a desert in southern Djibouti. It consists of large areas of sand flats, with sparse, semi-desert and desert grasses and scrub vegetation. A road built in 1981 passes through the area, connecting the capital Djibouti City with the south. Prior to the arrival of the French, the extremely arid interior was inhabited primarily by the Issa Somali. Runners make their way across the Grand Bara Desert during the Annual Grand Bara 15K race.",
+    "البراء الكبير ( الصومالية: Baadha Wayn بارا وين (أو بادا وين)، هي صحراء تقع جنوب جيبوتي. تتكون من مساحات شاسعة من السهول الرملية، تنتشر فيها أعشاب وشجيرات متفرقة، تُصنف ضمن نباتات شبه صحراوية وصحراوية. يمر طريق شُيّد عام 1981 عبر المنطقة، ويربط العاصمة جيبوتي بالجنوب. قبل وصول الفرنسيين، كانت هذه المنطقة الداخلية شديدة الجفاف مأهولة بشكل رئيسي بسكان عيسى الصوماليين. ويخوض العداؤون سباق جراند بارا السنوي لمسافة 15 كيلومترًا عبر صحراء جراند بارا."
+   ],
+   "g": [
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Baadha_Wayn_%28Grand_Bara%29.jpg/500px-Baadha_Wayn_%28Grand_Bara%29.jpg",
+     "w": 2951,
+     "f": "Baadha Wayn (Grand Bara).jpg",
+     "a": "Skilla1st",
+     "l": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+   ],
+   "h": [
+    "A vast flat of cracked earth where gazelles run.",
+    "سهل شاسع من الأرض المتشققة تجري فيه الغزلان."
+   ],
+   "s": [
+    "Grand Bara",
+    "جراند بارا"
+   ]
+  },
+  {
+   "k": "sea",
+   "n": [
+    "Moucha Island",
+    "جزيرة موشا"
+   ],
+   "d": [
+    "Moucha Island is a small coral island off the coast of Djibouti. It is located at the center of the Gulf of Tadjoura. The island is part of the Djibouti Region; the island has a total population of about 20 inhabitants, which increases considerably during the summer. The island was occupied by Great Britain from 1840 to 1887.",
+    "جزيرة موشا هي جزيرة مرجانية صغيرة تقع قبالة سواحل جيبوتي، وتحديد في وسط خليج تاجورة. تتبع الجزيرة إداريا إقليم جيبوتي، ويبلغ عدد سكانها نحو 20 نسمة، ويزداد هذا العدد بشكل ملحوظ خلال فصل الصيف. كانت الجزيرة تحت الاحتلال البريطاني خلال الفترة من 1840 إلى 1887."
+   ],
+   "g": [
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Mangrove_des_iles_moucha.JPG/500px-Mangrove_des_iles_moucha.JPG",
+     "w": 3648,
+     "f": "Mangrove des iles moucha.JPG",
+     "a": "Benlilkon93",
+     "l": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+   ],
+   "c": [
+    11.7167,
+    43.1833
+   ],
+   "s": [
+    "Moucha Island",
+    "جزيرة موشا"
+   ]
+  },
+  {
+   "k": "nat",
+   "n": [
+    "Lake Abbe chimneys",
+    "مداخن بحيرة أبي"
+   ],
+   "d": [
+    "Lake Abbe, also known as Lake Abhe Bad, is a salt lake, lying on the Ethiopia-Djibouti border. It is one of a chain of six connected lakes, which also includes (from north to south) lakes Gargori, Laitali, Gummare, Bario and Afambo. The lake is the ultimate destination of the Awash River, which is at the center of the Afar Triangle. Lake Abbe is considered one of the most inaccessible areas of the earth. The water itself is known for its flamingos.",
+    "بحيرة آبي هي المقصد النهائي لمياه نهر أواش. تقع عند ملتقى آفار الثلاثي، نقطة التقاء القشرة الأرضية الثلاثة، وهي سمة مميزة لمنخفض آفار. هنا، تبتعد ثلاث طبقات من القشرة الأرضية عن تلك النقطة المركزية، وإن لم تكن جميعها بنفس السرعة. على الشاطئ الشمالي الغربي يرتفع جبل داما علي (1069 م)، وهو بركان خامد، بينما تمتد على طول الشواطئ الجنوبية الغربية والجنوبية مساحات شاسعة من الملح، 10 يبلغ عرضها كيلومترًا واحدًا. بالإضافة إلى نهر أواش، تشمل الروافد الموسمية لبحيرة آبي واديين، هما أوليلدير وأبونا ميريكس، اللذين يدخلان البحيرة من الغرب والجنوب، عابرين المسطحات الملحية."
+   ],
+   "g": [
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Lac_Abbe-02.JPG/500px-Lac_Abbe-02.JPG",
+     "w": 2198,
+     "f": "Lac Abbe-02.JPG",
+     "a": "Rolf Cosar",
+     "l": "CC BY 3.0",
+     "lu": "https://creativecommons.org/licenses/by/3.0"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Abbe-8.jpg/500px-Abbe-8.jpg",
+     "w": 3272,
+     "f": "Abbe-8.jpg",
+     "a": "Jbcombes",
+     "l": "CC BY-SA 3.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+   ],
+   "h": [
+    "Limestone towers steaming at dawn, like another planet.",
+    "أبراج كلسية ينبعث منها البخار فجرًا كأنها كوكب آخر."
+   ],
+   "c": [
+    11.1667,
+    41.7833
+   ],
+   "s": [
+    "Lake Abbe",
+    "بحيرة آبي"
+   ]
+  },
+  {
+   "k": "nat",
+   "n": [
+    "Lake Assal salt shores",
+    "شواطئ بحيرة عسل الملحية"
+   ],
+   "d": [
+    "Lake Assal is a crater lake in central-western Djibouti. It is located at the western end of Gulf of Tadjoura between Arta Region, and Tadjoura Region, touching Dikhil Region, at the top of the Great Rift Valley, some 120 km (75 mi) west of Djibouti city. Lake Assal is a saline lake that lies 155 m (509 ft) below sea level in the Afar Triangle, making it the lowest point on land in Africa and the third-lowest point on Earth after the Sea of Galilee and the Dead Sea.",
+    "بحيرة عسل هي بحيرة فوهية في وسط غرب جيبوتي، تقع في الطرف الغربي لخليج تاجورة في إقليم تاجورة، والتي تجاور إقليم دخيل، في الجزء العلوي من الوادي المتصدع الكبير، على بعد حوالي 120 كـم (75 ميل) غرب مدينة جيبوتي. بحيرة عسل هي بحيرة مالحة تقع على ارتفاع 155 م (509 قدم) تحت مستوى سطح البحر في مثلث العفر، مما يجعلها أقل نقطة على اليابسة في إفريقيا وثالث أدنى نقطة على الأرض بعد بحيرة طبريا والبحر الميت. لا يحدث أي تدفق خارجي من البحيرة، وبسبب التبخر الشديد، فإن مستوى ملوحة مياهها يبلغ 10 أضعاف مستوى البحر، مما يجعلها ثالث أكبر مسطح مائي مالح في العالم وراء بحيرة دون خوان و غايتالي بوند."
+   ],
+   "g": [
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Lake_Assal_3-Djibouti.jpg/500px-Lake_Assal_3-Djibouti.jpg",
+     "w": 2272,
+     "f": "Lake Assal 3-Djibouti.jpg",
+     "a": "Fishercd",
+     "l": "Public domain",
+     "lu": ""
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Assal_Lake%2C_2024.jpg/500px-Assal_Lake%2C_2024.jpg",
+     "w": 7952,
+     "f": "Assal Lake, 2024.jpg",
+     "a": "Mheidegger",
+     "l": "CC BY 4.0",
+     "lu": "https://creativecommons.org/licenses/by/4.0"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Afar_Salt_Miners.jpg/500px-Afar_Salt_Miners.jpg",
+     "w": 4128,
+     "f": "Afar Salt Miners.jpg",
+     "a": "D4vtr0",
+     "l": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Lac_assal.JPG/500px-Lac_assal.JPG",
+     "w": 3072,
+     "f": "Lac assal.JPG",
+     "a": "Benlilkon93",
+     "l": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+   ],
+   "h": [
+    "About 155 m below sea level, the lowest point in Africa, rimmed with white salt.",
+    "على عمق نحو 155 مترًا تحت سطح البحر، أخفض نقطة في إفريقيا يحيط بها الملح الأبيض."
+   ],
+   "c": [
+    11.65,
+    42.4167
+   ],
+   "s": [
+    "Lake Assal (Djibouti)",
+    "بحيرة عسل"
+   ]
+  },
+  {
+   "k": "nat",
+   "n": [
+    "Day Forest National Park",
+    "متنزه غابة داي الوطني"
+   ],
+   "d": [
+    "Day Forest National Park, also known as Forêt du Day National Park, is a national park in the Goda Mountains and Tadjourah Region of Djibouti. The region is one of the very few forested areas of Djibouti, which taken as a whole is one of the least forested countries on Earth. It is the wettest part of Djibouti, receiving some 500 millimetres (19 in) of precipitation annually.",
+    "متنزه غابة داي الوطني هو متنزه وطني يقع في جبال غودا في منطقة تجرة في جيبوتي. وتُعد هذه المنطقة من المناطق الحرجية القليلة جدًا في جيبوتي، والتي تُعتبر من أقل دول العالم احتواءًا للغابات. وهي أكثر مناطق جيبوتي رطوبةً، حيث تتلقى حوالي 500 مليمتر (19 بوصة) من الأمطار سنويًا."
+   ],
+   "g": [
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Goda_Mountains_-_National_Park_of_For%C3%AAt_du_Day_%28cropped%29.jpg/500px-Goda_Mountains_-_National_Park_of_For%C3%AAt_du_Day_%28cropped%29.jpg",
+     "w": 3456,
+     "f": "Goda Mountains - National Park of Forêt du Day (cropped).jpg",
+     "a": "Singlab",
+     "l": "CC BY-SA 3.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+   ],
+   "c": [
+    11.8,
+    42.6833
+   ],
+   "s": [
+    "Day Forest National Park",
+    "متنزه غابة داي الوطني"
+   ]
+  },
+  {
+   "k": "urb",
+   "n": [
+    "Markets of Djibouti City",
+    "أسواق مدينة جيبوتي"
+   ],
+   "d": [
+    "Djibouti City (also called Djibouti and Jibuti in early Western texts) is the capital and largest city of the Republic of Djibouti. It is located in the coastal Djibouti Region on the Gulf of Tadjoura. Djibouti has a population of around 780,000 inhabitants, which accounts for 73% of the country's population. The settlement was founded in 1888 by the French, on land leased from the ruling Somali and Afar Sultans. During the ensuing period, it served as the capital of French Somaliland and its successor the French Territory of the Afars and Issas.",
+    "جيبوتي عاصمة جمهورية جيبوتي السياسية والاقتصادية ومركز البلاد من كل النواحي. وتقع على ضفاف المنطقة الشرقية من خليج تاجورة."
+   ],
+   "g": [
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Minaret_of_Hamoudi_Mosque_overlooking_Djibouti_City%27s_central_bus_terminal_%28May_2024%29.jpg/500px-Minaret_of_Hamoudi_Mosque_overlooking_Djibouti_City%27s_central_bus_terminal_%28May_2024%29.jpg",
+     "w": 6000,
+     "f": "Minaret of Hamoudi Mosque overlooking Djibouti City's central bus terminal (May 2024).jpg",
+     "a": "Ch1pabeck",
+     "l": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/The_People%27s_Palace%2C_Djibouti_City.jpg/500px-The_People%27s_Palace%2C_Djibouti_City.jpg",
+     "w": 3351,
+     "f": "The People's Palace, Djibouti City.jpg",
+     "a": "Skilla1st",
+     "l": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/The_container_terminal_at_the_Port_of_Djibouti.jpg/500px-The_container_terminal_at_the_Port_of_Djibouti.jpg",
+     "w": 3068,
+     "f": "The container terminal at the Port of Djibouti.jpg",
+     "a": "Skilla1st",
+     "l": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Marderydjib.jpg/500px-Marderydjib.jpg",
+     "w": 3264,
+     "f": "Marderydjib.jpg",
+     "a": "Abass Chirdon",
+     "l": "CC BY 3.0",
+     "lu": "https://creativecommons.org/licenses/by/3.0"
+    }
+   ],
+   "h": [
+    "Arcaded squares and busy stalls of spices and cloth.",
+    "ساحات بأروقة وأكشاك عامرة بالتوابل والأقمشة."
+   ],
+   "c": [
+    11.5944,
+    43.1481
+   ],
+   "s": [
+    "Djibouti City",
+    "جيبوتي (مدينة)"
+   ]
+  },
+  {
+   "k": "urb",
+   "n": [
+    "Ali Sabieh",
+    "علي صبيح"
+   ],
+   "d": [
+    "Ali Sabieh is the second-largest city in Djibouti and the capital of the Ali Sabieh Region. It is situated about 98 kilometres (61 miles) southwest of Djibouti City, 10 km (6 mi) north of the border with Ethiopia, and along National Highway 5. Ali Sabieh's central location has contributed to its economic revival, as goods travelling to other parts of Djibouti all depart from the city's outskirts. It also has a mild climate makes it a popular tourist destination for Djiboutians.",
+    "علي صبيح هي مدينة تقع جنوب جمهورية جيبوتي على السكة الحديدية المتجهة لإثيوبيا، سكانها من قبيلة عيسى وهي مدينة تجارية وصناعية. يقع مقر نادي جيبوتي تيليكوم، وهو أحد أكبر أندية كرة القدم الجيبوتية، في هذه المنطقة."
+   ],
+   "g": [
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/View_of_Ali_Sabieh.JPG/500px-View_of_Ali_Sabieh.JPG",
+     "w": 3648,
+     "f": "View of Ali Sabieh.JPG",
+     "a": "Skilla1st",
+     "l": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Arrei_Mountains_see_from_Ali_Sabieh.JPG/500px-Arrei_Mountains_see_from_Ali_Sabieh.JPG",
+     "w": 3648,
+     "f": "Arrei Mountains see from Ali Sabieh.JPG",
+     "a": "Skilla1st",
+     "l": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Ali_Sabieh.jpg/500px-Ali_Sabieh.jpg",
+     "w": 2000,
+     "f": "Ali Sabieh.jpg",
+     "a": "SupaDane at English Wikipedia (Original text: Dane Hansen)",
+     "l": "Public domain",
+     "lu": ""
+    }
+   ],
+   "c": [
+    11.15,
+    42.7167
+   ],
+   "s": [
+    "Ali Sabieh",
+    "علي صبيح"
+   ]
+  }
+ ]
+}

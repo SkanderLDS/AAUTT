@@ -1,0 +1,351 @@
+{
+ "intro": {
+  "cul": [
+   "Swahili-Arab medinas on Anjouan and the national museum in Moroni.",
+   "مدن عتيقة بطابع سواحلي عربي في أنجوان والمتحف الوطني في موروني."
+  ],
+  "rel": [
+   "The white Old Friday Mosque stands over Moroni's dhow harbour.",
+   "مسجد الجمعة العتيق الأبيض يطل على ميناء القوارب في موروني."
+  ],
+  "arc": [
+   "The old sultanate towns of Iconi and Itsandra.",
+   "مدينتا إيكوني وإتساندرا من زمن السلطنات."
+  ],
+  "sea": [
+   "Turtle beaches and reefs of Moheli, and white sands in the north of Grande Comore.",
+   "شواطئ السلاحف وشعاب موهيلي ورمال بيضاء شمال القمر الكبرى."
+  ],
+  "nat": [
+   "An active volcano, forests and giant fruit bats found almost nowhere else.",
+   "بركان نشط وغابات وخفافيش فاكهة عملاقة نادرة."
+  ],
+  "urb": [
+   "Moroni and Fomboni, small island capitals by the sea.",
+   "موروني وفومبوني، مدن جزرية صغيرة على البحر."
+  ]
+ },
+ "sites": [
+  {
+   "k": "cul",
+   "n": [
+    "Medina of Mutsamudu, Anjouan",
+    "مدينة موتسامودو العتيقة، أنجوان"
+   ],
+   "d": [
+    "Mutsamudu (also known as Moutsamoudou) is the second-largest city in the Comoros. It is also the capital and largest city on the island of Anjouan as well the former home of former Comorian president Ahmed Abdallah Mohamed Sambi. It now houses a deep water port, an ancient citadel, and narrow streets with many shops and small crafts. The population in 2021 stood at 23,594.",
+    "موتسامودو Mutsamudu ثاني مدن جمهورية جزر القمر، بنيت عام 1482م. ويبلغ عدد سكانها 24 ألف نسمة. هي حاضرة جزيرة أنجوان، ومسقط رأس الرئيس السابق للاتحاد « سامبي ». تحتوي على قلعة قديمة وتتميز بشوارعها القديمة ومحلاتها الصغيرة ودكاكين الحرف اليدوية. تتمتع بطقس مداري بحري، تتراوح درجات الحرارة بها بين 27 إلى 32 درجة مئوية على مدار السنة."
+   ],
+   "g": [
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Mutsamudu.jpg/500px-Mutsamudu.jpg",
+     "w": 3008,
+     "f": "Mutsamudu.jpg",
+     "a": "GeGki",
+     "l": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Mutsamudu_port1.jpg/500px-Mutsamudu_port1.jpg",
+     "w": 2592,
+     "f": "Mutsamudu port1.jpg",
+     "a": "Peioma",
+     "l": "CC BY-SA 3.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+   ],
+   "h": [
+    "Narrow Swahili-Arab lanes and carved wooden doors.",
+    "أزقة ضيقة بطابع سواحلي عربي وأبواب خشبية منقوشة."
+   ],
+   "c": [
+    -12.1675,
+    44.3939
+   ],
+   "s": [
+    "Mutsamudu",
+    "موتسامودو"
+   ]
+  },
+  {
+   "k": "cul",
+   "n": [
+    "Domoni",
+    "دوموني"
+   ],
+   "d": [
+    "Domoni (population 15,351) is the second largest city on the Comorian island of Anjouan in the Indian Ocean and is located on the east coast of the island. It was the capital of the island in the past while the present capital of Anjouan is Mutsamudu.",
+    "دوموني (عدد سكانها 15,351 نسمة) هي ثاني أكبر مدينة في جزيرة أنجوان بجمهورية جزر القمر الواقعة في المحيط الهندي، وتقع على الساحل الشرقي للجزيرة. كانت عاصمة الجزيرة في الماضي، بينما العاصمة الحالية لأنجوان هي موتسامودو."
+   ],
+   "g": [
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Happy_colours.jpg/500px-Happy_colours.jpg",
+     "w": 3264,
+     "f": "Happy colours.jpg",
+     "a": "Melle L'hermitte Aurélie",
+     "l": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+   ],
+   "c": [
+    -12.2586,
+    44.5303
+   ],
+   "s": [
+    "Domoni",
+    "دوموني"
+   ]
+  },
+  {
+   "k": "rel",
+   "n": [
+    "Old Friday Mosque, Moroni",
+    "المسجد الجامع العتيق، موروني"
+   ],
+   "d": [
+    "",
+    ""
+   ],
+   "g": [
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Friday_Mosk.jpg/500px-Friday_Mosk.jpg",
+     "w": 3008,
+     "f": "Friday Mosk.jpg",
+     "a": "GeGki",
+     "l": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+   ],
+   "h": [
+    "White arcades over the harbour, dating back to 1427.",
+    "أروقة بيضاء تطل على المرفأ، يعود أصله إلى سنة 1427."
+   ]
+  },
+  {
+   "k": "arc",
+   "n": [
+    "Old town of Iconi",
+    "إيكوني القديمة"
+   ],
+   "d": [
+    "Iconi (or Ikoni) is a town on the island of Grande Comore in the Comoros.",
+    "إكوني هي مدينة تقع في جزيرة القمر الكبرى في جزر القمر."
+   ],
+   "g": [
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Palais_de_Kaviridjeo_%2810996096686%29.jpg/500px-Palais_de_Kaviridjeo_%2810996096686%29.jpg",
+     "w": 1024,
+     "f": "Palais de Kaviridjeo (10996096686).jpg",
+     "a": "David Stanley from Nanaimo, Canada",
+     "l": "CC BY 2.0",
+     "lu": "https://creativecommons.org/licenses/by/2.0"
+    }
+   ],
+   "h": [
+    "Ruins of a sultanate capital between lava rock and sea.",
+    "أطلال عاصمة سلطنة بين الصخور البركانية والبحر."
+   ],
+   "c": [
+    -11.7453,
+    43.2328
+   ],
+   "s": [
+    "Iconi",
+    "إيكوني"
+   ]
+  },
+  {
+   "k": "sea",
+   "n": [
+    "Moheli marine park",
+    "المحمية البحرية بموهيلي"
+   ],
+   "d": [
+    "Mohéli National Park is a national park in the Comoros. It includes marine, coastal, and terrestrial areas on and around the island of Mohéli. The park has an area of 643.62 km2. Established as Mohéli Marine Park on 19 April 2001, it was first protected area in the Comoros. It was redesignated a national park in 2010. In 2015 the park was expanded to include about three-quarters of Mohéli's terrestrial area. It is the southernmost territory of the southernmost Arabic-speaking country.",
+    "منتزه موهيلي البحري في قناة موزمبيق هي أول منطقة محمية في جزر القمر. تم تأسيسها في 19 أبريل 2001. وأكثر ما يميز الحديقة هو تواجد أسماك شوكيات الجوف، والمنتزه موطن لأنواع مختلفة من أسماك القرش والحيتان الحدباء. جزيرة موهيلي في جزر القمر كانت هي المكان الأنسب لمبادرة جمعت بين المجتمعات الدولية و المحلية في إنشاء منطقة محمية بحرية مشتركة الإدارة. وتنطوي فكرتها على الحفاظ على 404 كيلومتر مربع من البحر الذي تعيش فيه الأنواع البحرية الرئيسية مثل شوكيات الجوف والحيتان الحدباء والدلافين وغيرها."
+   ],
+   "g": [
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Mwali_S2_2022.jpg/500px-Mwali_S2_2022.jpg",
+     "w": 3565,
+     "f": "Mwali S2 2022.jpg",
+     "a": "Nrg800",
+     "l": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+   ],
+   "h": [
+    "Turtles nesting on quiet beaches and humpback whales offshore.",
+    "سلاحف تعشش على شواطئ هادئة وحيتان حدباء قبالة الساحل."
+   ],
+   "s": [
+    "Mohéli National Park",
+    "منتزه موهيلي البحري"
+   ]
+  },
+  {
+   "k": "sea",
+   "n": [
+    "Mitsamiouli",
+    "ميتساميولي"
+   ],
+   "d": [
+    "Mitsamihuli (population 6,100) is a town on the northwest coast of Grande Comore in the Comoros.",
+    "ميتساميولي هي مدينة تقع على الساحل الشمالي الغربي للقمر الكبرى في جزر القمر. سنة 2012، بلغ عدد السكان حوالي 7235 نسمة."
+   ],
+   "g": [
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Mitsamiouli_street.jpg/500px-Mitsamiouli_street.jpg",
+     "w": 4000,
+     "f": "Mitsamiouli street.jpg",
+     "a": "Radosław Botev",
+     "l": "Attribution",
+     "lu": ""
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Palm_trees_near_Mitsamiouli_beach_1.jpg/500px-Palm_trees_near_Mitsamiouli_beach_1.jpg",
+     "w": 4000,
+     "f": "Palm trees near Mitsamiouli beach 1.jpg",
+     "a": "Radosław Botev",
+     "l": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Shores_in_Mitsamiouli.jpg/500px-Shores_in_Mitsamiouli.jpg",
+     "w": 4000,
+     "f": "Shores in Mitsamiouli.jpg",
+     "a": "Radosław Botev",
+     "l": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Road_to_Mitsamiouli_beach.jpg/500px-Road_to_Mitsamiouli_beach.jpg",
+     "w": 4000,
+     "f": "Road to Mitsamiouli beach.jpg",
+     "a": "Radosław Botev",
+     "l": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+   ],
+   "c": [
+    -11.3833,
+    43.2833
+   ],
+   "s": [
+    "Mitsamiouli",
+    "ميتساميولي"
+   ]
+  },
+  {
+   "k": "nat",
+   "n": [
+    "Mount Karthala",
+    "بركان كارتالا"
+   ],
+   "d": [
+    "Mount Karthala or Karthola is an active shield volcano and the highest point of the Comoros at 2,361 m (7,746 ft) above sea level. It is the southernmost and larger of the two volcanoes forming Grande Comore island, the largest island in the nation of Comoros. The Karthala volcano is very active, having erupted more than 20 times since the 19th century. Frequent eruptions have shaped the volcano's 3 km by 4 km summit caldera, but the island has largely escaped broad destruction.",
+    "القرطالة أو القرطولى بركان في جزر القمر، وهو بركان درعي نشط في القمر الكبرى ويعد أعلى قمة في البلد حيث يبلغ ارتفاعه 2.361 متر ( 7,748 قدم ). ويضم هذا الجبل أكبر بقعة من الغابات المطيرة الآخذة في الاختفاء في جزر القمر. ويعد بركان القرطولى من أكثر البراكين النشطة في العالم في هذا الوقت، حيث ثار ثورةً صغيرةً في مايو 2006 وكان قد ثار قبلها في وقت قريب في أبريل 2005 وأيضًا في عام 1991. وفي ثورة البركان الذي حدثت في عام 2005 والتي استمرت من 17 إلى 19 أبريل تم إجلاء 40 ألف شخص."
+   ],
+   "g": [
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Overviewing_to_Karthala_crater.jpg/500px-Overviewing_to_Karthala_crater.jpg",
+     "w": 6547,
+     "f": "Overviewing to Karthala crater.jpg",
+     "a": "Rokaso",
+     "l": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Hiking_to_Karthala_crater.jpg/500px-Hiking_to_Karthala_crater.jpg",
+     "w": 4928,
+     "f": "Hiking to Karthala crater.jpg",
+     "a": "Rokaso",
+     "l": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+   ],
+   "h": [
+    "An active volcano with one of the largest craters in the world, reached through cloud forest.",
+    "بركان نشط بإحدى أكبر الفوهات في العالم، يُبلغ عبر غابات يلفها الغيم."
+   ],
+   "c": [
+    -11.7603,
+    43.3531
+   ],
+   "s": [
+    "Mount Karthala",
+    "القرطالة"
+   ]
+  },
+  {
+   "k": "urb",
+   "n": [
+    "Moroni harbour and market",
+    "مرفأ موروني وسوقها"
+   ],
+   "d": [
+    "Moroni is the largest city, national capital, and seat of the government of the Union of the Comoros, a sovereign archipelago nation in the Indian Ocean. Moroni means \"at the river\" (mroni in Shingazidja). Moroni is the capital of the semi-autonomous island of Ngazidja, the largest of the three main islands of the republic. The city's estimated population in 2003 was 41,557 residents. Moroni, which lies along the Route Nationale 1, has a port and several mosques such as the Badjanani Mosque.",
+    "مُورُونِي هي العاصمة الفدرالية لاتحاد جزر القمر. أصبحت العاصمة السياسية والإدارية لجزر القمر بعد إعلان استقلالها عام 1975، وهي مركز النشاط الثقافي والاقتصادي والسياسي والدبلوماسي (السفارات والهيئات الدبلوماسية) في البلاد، وتطورت عمرانيًا في العقدين الأخيرين. في لغة البلاد، اسم موروني يعني «في قلب النار» وقد يكون مردّ ذلك وقوع المدينة عند سفح جبل كارثالا وهو بركان نشط. تقع في جزيرة نغازيكا، أكبر جزيرة في جزر القمر، وهي مركزها الإداري. عدد سكانها 41٬557 نسمة بحسب إحصاء عام 2003."
+   ],
+   "g": [
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Moroni-Harbour.jpg/500px-Moroni-Harbour.jpg",
+     "w": 2816,
+     "f": "Moroni-Harbour.jpg",
+     "a": "Woodlouse",
+     "l": "CC BY-SA 2.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Moroni_beach.jpg/500px-Moroni_beach.jpg",
+     "w": 4000,
+     "f": "Moroni beach.jpg",
+     "a": "Radosław Botev",
+     "l": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+   ],
+   "h": [
+    "Wooden boats, cloves, vanilla and ylang-ylang.",
+    "قوارب خشبية وقرنفل وفانيليا وزهرة الإيلنغ."
+   ],
+   "c": [
+    -11.699,
+    43.256
+   ],
+   "s": [
+    "Moroni, Comoros",
+    "موروني"
+   ]
+  },
+  {
+   "k": "urb",
+   "n": [
+    "Fomboni",
+    "فومبوني"
+   ],
+   "d": [
+    "Fomboni (population approximately 19,000) is the fifth-largest city in the Comoros. It is also the capital and largest city on the Autonomous Island of Mohéli, of which it makes up more than one third of the population. Characterized as quiet, it is home to an old market and a jetty. Fomboni is the namesake of the 2001 Comorian Constitution, so-called the \"Fomboni Accords\".",
+    "فومبوني (يبلغ عدد سكانها حوالي 19000) هي ثالث أكبر مدينة في جزر القمر. كما أنها العاصمة وأكبر مدينة في جزيرة موهيلي ذاتية الحكم، والتي تشكل أكثر من ثلث السكان. تتميز المدينة بأنها هادئة، وهي موطن لسوق قديم وحاجز ميناء. تتمتع الواجهة البحرية للمدينة بشعاب مرجانية. في الأيام الصافية، يمكنك أن يرى القاطن في فومبوني الجزر المجاورة مثل القمر الكبرى وأنجوان."
+   ],
+   "g": [
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Fomboni-Ship.jpg/500px-Fomboni-Ship.jpg",
+     "w": 2592,
+     "f": "Fomboni-Ship.jpg",
+     "a": "alKomor.com",
+     "l": "CC BY-SA 2.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/2.0"
+    }
+   ],
+   "c": [
+    -12.28,
+    43.7425
+   ],
+   "s": [
+    "Fomboni",
+    "فومبوني"
+   ]
+  }
+ ]
+}

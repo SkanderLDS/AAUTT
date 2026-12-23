@@ -1,0 +1,596 @@
+{
+ "intro": {
+  "cul": [
+   "A pastoral culture built around the camel, and the heritage of its museums and highland towns.",
+   "ثقافة رعوية محورها الإبل، وتراث تحفظه المتاحف والبلدات الجبلية."
+  ],
+  "rel": [
+   "Mogadishu's medieval mosques are among the oldest in East Africa.",
+   "مساجد مقديشو التاريخية من أقدم مساجد شرق أفريقيا."
+  ],
+  "arc": [
+   "Vivid rock paintings at Laas Geel and Dhambalin, and the Dervish forts of Taleh.",
+   "رسوم صخرية زاهية في لاس جيل ودامبالين وحصون تليح."
+  ],
+  "sea": [
+   "The longest coastline on mainland Africa, from Lido Beach to Berbera and Kismayo.",
+   "أطول ساحل في البر الأفريقي، من شاطئ ليدو إلى بربرة وكسمايو."
+  ],
+  "nat": [
+   "Cool green mountain ranges rising above the Gulf of Aden.",
+   "سلاسل جبلية خضراء معتدلة ترتفع فوق خليج عدن."
+  ],
+  "urb": [
+   "Mogadishu, Hargeisa and the historic port of Zeila.",
+   "مقديشو وهرجيسا وميناء زيلع التاريخي."
+  ]
+ },
+ "sites": [
+  {
+   "k": "cul",
+   "n": [
+    "Camel traditions",
+    "ثقافة الإبل"
+   ],
+   "d": [
+    "Camels are at the heart of Somali pastoral life. The country keeps one of the largest camel herds in the world: they give milk, carry homes and water across the dry interior, and appear in poetry, marriage customs and family wealth.",
+    "الإبل في قلب الحياة الرعوية الصومالية. تملك البلاد واحداً من أكبر قطعان الإبل في العالم، فهي تمنح الحليب وتحمل البيوت والماء عبر الأراضي الجافة، وتحضر في الشعر وعادات الزواج وثروة العائلة."
+   ],
+   "g": [
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Beletweyne_Animal_Market_%2824927785813%29.jpg/500px-Beletweyne_Animal_Market_%2824927785813%29.jpg",
+     "w": 5616,
+     "f": "Beletweyne Animal Market (24927785813).jpg",
+     "a": "AMISOM Public Information",
+     "l": "CC0",
+     "lu": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Negev_camel_petroglyph.jpg/500px-Negev_camel_petroglyph.jpg",
+     "w": 2627,
+     "f": "Negev camel petroglyph.jpg",
+     "a": "Wilson44691",
+     "l": "CC0",
+     "lu": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    }
+   ],
+   "h": [
+    "Somalia has one of the largest camel herds in the world, and poetry celebrates them.",
+    "يملك الصومال واحدًا من أكبر قطعان الإبل في العالم، ويتغنّى الشعر بها."
+   ],
+   "own": 1,
+   "s": [
+    "Camel",
+    "جمل"
+   ]
+  },
+  {
+   "k": "cul",
+   "n": [
+    "National Museum of Somalia",
+    "المتحف الوطني الصومالي"
+   ],
+   "d": [
+    "The National Museum of Somalia (Matxafka Qaranka Soomaaliya) is a national museum in Mogadishu, the capital of Somalia. It was originally established in 1933 by the colonial authorities of Italian Somaliland. The museum is housed in a four-story building and holds a number of important historical artifacts, including ancient coins, traditional artwork, weaponry, and pottery. Its reopening is considered a significant milestone in the revival of Somali cultural heritage after decades of conflict.",
+    "المتحف الوطني الصومالي هو المتحف الوطني الصومالي، يقع في العاصمة الصومالية مقديشو. أسسته السلطات الاستعمارية في أرض الصومال الإيطالية في عام 1933، وتم إغلاقه في عام 1991 وأعيد فتحه لاحقًا. ويضم حاليًا عدة قطع أثرية تاريخية هامة، أُعيد ترميم المتحف في سبتمبر 2019 بعد أن تعرض للتدمير قبل 30 عامًا."
+   ],
+   "g": [
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Somalia_National_Museum_under_renovation%2C_February_2020.jpg/500px-Somalia_National_Museum_under_renovation%2C_February_2020.jpg",
+     "w": 5568,
+     "f": "Somalia National Museum under renovation, February 2020.jpg",
+     "a": "UNSOM",
+     "l": "Public domain",
+     "lu": ""
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Somalia_National_Museum_courtyard_under_renovation%2C_February_2020.jpg/500px-Somalia_National_Museum_courtyard_under_renovation%2C_February_2020.jpg",
+     "w": 5568,
+     "f": "Somalia National Museum courtyard under renovation, February 2020.jpg",
+     "a": "UNSOM",
+     "l": "Public domain",
+     "lu": ""
+    }
+   ],
+   "c": [
+    2.043,
+    45.3372
+   ],
+   "s": [
+    "National Museum of Somalia",
+    "المتحف الوطني الصومالي"
+   ]
+  },
+  {
+   "k": "cul",
+   "n": [
+    "Sheikh, Somaliland",
+    "شيخ"
+   ],
+   "d": [
+    "Sheikh, is a town in central Somaliland. It is associated with one of the largest remains of a medieval settlement in Horn of Africa that formed part of a wider network of inland and coastal trade centres linking the region to Red Sea and Indian Ocean commerce. Sheikh is believed to have been established during the late medieval period, likely between the 13th and 15th centuries, when long-distance trade across the Horn of Africa was at its height. Sheikh is the capital of the Sheikh district in the region/province Sahil.",
+    "شيخ هي بلدة تقع في وسط أرض الصومال. وترتبط بأحد أكبر بقايا المستوطنات القروسطية في القرن الإفريقي، والتي شكّلت جزءًا من شبكة أوسع من مراكز التجارة الداخلية والساحلية التي ربطت المنطقة بتجارة البحر الأحمر والمحيط الهندي. ويُعتقد أن شيخ أُسست خلال أواخر العصور الوسطى، على الأرجح بين القرنين الثالث عشر والخامس عشر، عندما بلغت التجارة بعيدة المدى في القرن الإفريقي ذروتها. وتُعد شيخ عاصمة مديرية شيخ التابعة لمنطقة ساحل. وتقع على ارتفاع 1,430 متر (4,690 قدم) في جبال غوليس، تقريبًا في منتصف الطريق بين: بربرة الواقعة على ساحل خليج عدن، على بعد نحو 71كم."
+   ],
+   "g": [
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Sheikh_mountain%2C_Somaliland.jpg/500px-Sheikh_mountain%2C_Somaliland.jpg",
+     "w": 3276,
+     "f": "Sheikh mountain, Somaliland.jpg",
+     "a": "Abdifatah Y. Barwaaqo",
+     "l": "Public domain",
+     "lu": ""
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Somaliland%2C_Sheikh%2C_aerial_view_%2801%29.jpg/500px-Somaliland%2C_Sheikh%2C_aerial_view_%2801%29.jpg",
+     "w": 4096,
+     "f": "Somaliland, Sheikh, aerial view (01).jpg",
+     "a": "Mubarik Mario",
+     "l": "Public domain",
+     "lu": ""
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Somaliland%2C_Golis_mountains%2C_road_%282%29.jpg/500px-Somaliland%2C_Golis_mountains%2C_road_%282%29.jpg",
+     "w": 4096,
+     "f": "Somaliland, Golis mountains, road (2).jpg",
+     "a": "Mubarik Mario",
+     "l": "Public domain",
+     "lu": ""
+    }
+   ],
+   "c": [
+    9.9292,
+    45.1917
+   ],
+   "s": [
+    "Sheikh, Somaliland",
+    "شيخ (أرض الصومال)"
+   ]
+  },
+  {
+   "k": "rel",
+   "n": [
+    "Arba'a Rukun Mosque",
+    "مسجد الأربعة ركون"
+   ],
+   "d": [
+    "The Arba'a Rukun Mosque, also known as Arba Rucun, is a mosque in the Shangani medieval district of Mogadishu, Banaadir, Somalia.",
+    "مسجد الأربعة ركون ويسمى أيضا مسجد الركون الأربعة هو هو مسجد يقع في حي شنغاني في مقديشو عاصمة الصومال."
+   ],
+   "g": [
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/2020_05_23_Eid_Ul_Fitr-3.jpg/500px-2020_05_23_Eid_Ul_Fitr-3.jpg",
+     "w": 4176,
+     "f": "2020 05 23 Eid Ul Fitr-3.jpg",
+     "a": "AMISOM Public Information",
+     "l": "CC0",
+     "lu": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    }
+   ],
+   "c": [
+    2.035,
+    45.3425
+   ],
+   "s": [
+    "Arba'a Rukun Mosque",
+    "مسجد الأربعة ركون"
+   ]
+  },
+  {
+   "k": "rel",
+   "n": [
+    "Masjid al-Qiblatayn, Zeila",
+    "مسجد القبلتين"
+   ],
+   "d": [
+    "The Masjid al-Qiblatayn is a former mosque, in a partial ruinous state, located in Zeila, in the western Awdal region of Somaliland, in northern Somalia. The name of the mosque reflects the belief that it was once aligned to both Mecca and Jerusalem.",
+    "مسجد القبلتين يقع المسجد في مدينة وميناء زيلع، والتي تقع في منطقة أودال الغربية في أرض الصومال."
+   ],
+   "g": [
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Zeila_Mosque.jpg/500px-Zeila_Mosque.jpg",
+     "w": 4522,
+     "f": "Zeila Mosque.jpg",
+     "a": "Walter Callens",
+     "l": "CC BY 2.0",
+     "lu": "https://creativecommons.org/licenses/by/2.0"
+    }
+   ],
+   "c": [
+    11.3539,
+    43.4739
+   ],
+   "s": [
+    "Masjid al-Qiblatayn, Zeila",
+    "مسجد القبلتين (زيلع)"
+   ]
+  },
+  {
+   "k": "arc",
+   "n": [
+    "Laas Geel rock art",
+    "رسوم لاس جيل الصخرية"
+   ],
+   "d": [
+    "Laas Geel, also spelled Laas Gaal, are cave formations on the rural outskirts of Hargeisa, Somaliland, situated in the Maroodi Jeex region of the country. They contain some of the earliest known cave paintings of domesticated African aurochs (Bos primigenius africanus) in the Horn of Africa. Laas Geel's rock art is estimated to be approximately 5,500 to 4,500 years old.",
+    "لاَس غِيل هي مجموعة من الكهوف والصخريات تقع في المناطق الريفية القريبة من هرجيسا في شمال غربي الصومال، وهي تشتهر برسوماتها الجدارية القبتاريخية."
+   ],
+   "g": [
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Laas_Gaal_in_Somaliland.jpg/500px-Laas_Gaal_in_Somaliland.jpg",
+     "w": 5184,
+     "f": "Laas Gaal in Somaliland.jpg",
+     "a": "joepyrek",
+     "l": "CC BY-SA 2.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Laas_Geel%2C_2024.jpg/500px-Laas_Geel%2C_2024.jpg",
+     "w": 7952,
+     "f": "Laas Geel, 2024.jpg",
+     "a": "Mheidegger",
+     "l": "CC BY 4.0",
+     "lu": "https://creativecommons.org/licenses/by/4.0"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Human_and_Bovine_%2841135758660%29.jpg/500px-Human_and_Bovine_%2841135758660%29.jpg",
+     "w": 4923,
+     "f": "Human and Bovine (41135758660).jpg",
+     "a": "John Pavelka from Austin, TX, USA",
+     "l": "CC BY 2.0",
+     "lu": "https://creativecommons.org/licenses/by/2.0"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/LG_0098.jpg/500px-LG_0098.jpg",
+     "w": 5152,
+     "f": "LG 0098.jpg",
+     "a": "O.Mustafin",
+     "l": "CC0",
+     "lu": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    }
+   ],
+   "h": [
+    "Vivid cattle and figures painted thousands of years ago in rock shelters near Hargeisa.",
+    "أبقار وأشكال بألوان زاهية رُسمت قبل آلاف السنين في ملاجئ صخرية قرب هرجيسا."
+   ],
+   "c": [
+    9.7809,
+    44.4436
+   ],
+   "s": [
+    "Laas Geel",
+    "لاس غيل"
+   ]
+  },
+  {
+   "k": "sea",
+   "n": [
+    "Beaches of the Indian Ocean",
+    "شواطئ المحيط الهندي"
+   ],
+   "d": [
+    "",
+    ""
+   ],
+   "g": [
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/2015_07_17_Eid_Celebrations-16_%2819766123182%29.jpg/500px-2015_07_17_Eid_Celebrations-16_%2819766123182%29.jpg",
+     "w": 4256,
+     "f": "2015 07 17 Eid Celebrations-16 (19766123182).jpg",
+     "a": "UNSOM Somalia",
+     "l": "Public domain",
+     "lu": ""
+    }
+   ],
+   "h": [
+    "One of Africa's longest coastlines, with white sand from Mogadishu to Kismayo.",
+    "من أطول سواحل إفريقيا، برمال بيضاء من مقديشو إلى كيسمايو."
+   ]
+  },
+  {
+   "k": "sea",
+   "n": [
+    "Berbera",
+    "بربرة"
+   ],
+   "d": [
+    "Berbera is the capital of the Sahil region of Somaliland and is the main sea port of the country, located approximately 160 km from the national capital, Hargeisa. Berbera is a coastal city and was the former capital of the British Somaliland protectorate before Hargeisa. It also served as a major port of the Ifat, Adal and Isaaq sultanates from the 13th to 19th centuries. In antiquity, Berbera was part of a chain of commercial port cities along the Somali seaboard.",
+    "بربرة هي عاصمة منطقة الساحل في جمهورية أرض الصومال وهي مدينة التي تقع فيها الميناء البحري الرئيسي للبلاد. بربرة هي مدينة ساحلية وكانت العاصمة السابقة لمحمية الصومال البريطاني قبل هرجيسا. في العصور القديمة، كانت بربرة جزءًا من سلسلة من مدن الموانئ التجارية على طول الساحل الصومالي. خلال الفترة الحديثة المبكرة، كانت بربرة أهم مكان للتجارة في شبه الجزيرة الصومالية. كانت فيما بعد عاصمة الصومال البريطاني محمية من 1884 إلى 1941، عندما تم استبدالها بـ هرجيسا. في عام 1960، حصلت محمية أرض الصومال البريطانية على استقلالها باسم دولة أرض الصومال واتحدت بعد خمسة أيام مع إقليم الصومال (سابقًا الصومال الإيطالي) لتشكيل جمهورية الصومال."
+   ],
+   "g": [
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Berbera_Somaliland_%2829347836720%29.jpg/500px-Berbera_Somaliland_%2829347836720%29.jpg",
+     "w": 4608,
+     "f": "Berbera Somaliland (29347836720).jpg",
+     "a": "Clay Gilliland from Chandler, U.S.A.",
+     "l": "CC BY-SA 2.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Berbera_Somaliland_view_northeast.JPG/500px-Berbera_Somaliland_view_northeast.JPG",
+     "w": 3151,
+     "f": "Berbera Somaliland view northeast.JPG",
+     "a": "Brian Dell",
+     "l": "CC0",
+     "lu": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Berbera_Somaliland_view_west.JPG/500px-Berbera_Somaliland_view_west.JPG",
+     "w": 2953,
+     "f": "Berbera Somaliland view west.JPG",
+     "a": "Brian Dell",
+     "l": "CC0",
+     "lu": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Berbera_seaside.jpg/500px-Berbera_seaside.jpg",
+     "w": 2048,
+     "f": "Berbera seaside.jpg",
+     "a": "Seepsimon",
+     "l": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+   ],
+   "c": [
+    10.4356,
+    45.0164
+   ],
+   "s": [
+    "Berbera",
+    "بربرة (الصومال)"
+   ],
+   "v": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/cb/Berbera-cityscape-morning.ogv/Berbera-cityscape-morning.ogv.480p.vp9.webm",
+    "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Berbera-cityscape-morning.ogv/960px-Berbera-cityscape-morning.ogv.jpg",
+    "d": 44,
+    "f": "Berbera-cityscape-morning.ogv",
+    "a": "Brian Dell",
+    "l": "CC0",
+    "lu": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+   }
+  },
+  {
+   "k": "nat",
+   "n": [
+    "Cal Madow mountains",
+    "جبال كل ميدو"
+   ],
+   "d": [
+    "Cal Madow is a mountain range in Somaliland and Puntland. It stretches across the area of Sanaag all the way to western Bari. Its peak sits at almost 2,500 m (8,200 ft) in Shimbiris, northwest of Erigavo. Cal Madow was a tourist destination in the late 1980s. The local population of the Sanaag region is primarily responsible for preserving the habitat, which continues to face the risk of deforestation.",
+    "علمدو هي سلسلة جبال في الصومال، تمتد من مدينة عيرجابو بمحافظة سناج إلى محافظة باري شمال الصومال، و تصل قمة شيمبيريس الواقعة جنوب عيرجابو والتي أعلى نقطة في جبال علمدو إلى حوالي 2,500 م (8,200 قدم)، كانت جبال علمدو مقصدًا سياحيًا منذ أواخر الثمانينيات."
+   ],
+   "g": [
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Almadow_Overview.JPG/500px-Almadow_Overview.JPG",
+     "w": 1024,
+     "f": "Almadow Overview.JPG",
+     "a": "Abdirisak",
+     "l": "Public domain",
+     "lu": ""
+    }
+   ],
+   "h": [
+    "Misty forests and frankincense trees above the Gulf of Aden.",
+    "غابات يلفها الضباب وأشجار اللبان فوق خليج عدن."
+   ],
+   "c": [
+    10.7358,
+    47.245
+   ],
+   "s": [
+    "Cal Madow",
+    "علمدو"
+   ]
+  },
+  {
+   "k": "nat",
+   "n": [
+    "Golis Mountains",
+    "جبال جوليس"
+   ],
+   "d": [
+    "The Golis Mountains are a mountain range in Somaliland. Also known as Qar Golis, they cut through the Togdheer region, and end near the Gan Libah.",
+    "جبال جوليس أو سلسلة جبال جوليس، هي سلسلة جبال في أرض الصومال. يُعرف أيضًا باسم قار غوليس، تبدأ من توغدير، وتنتهي بالقرب من جان ليباه."
+   ],
+   "g": [
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Gacan_Libaax%2C_Somaliland.jpg/500px-Gacan_Libaax%2C_Somaliland.jpg",
+     "w": 2048,
+     "f": "Gacan Libaax, Somaliland.jpg",
+     "a": "Siirski",
+     "l": "Public domain",
+     "lu": ""
+    }
+   ],
+   "c": [
+    9.8667,
+    44.9167
+   ],
+   "s": [
+    "Golis Mountains",
+    "جبال جوليس"
+   ]
+  },
+  {
+   "k": "nat",
+   "n": [
+    "Daallo Mountain",
+    "جبل دالو"
+   ],
+   "d": [
+    "Daallo Mountain is a national park in the eastern Sanaag region of Somaliland. It is a part of the Ogo Mountains. Daallo has historically been inhabited by the ancient ancestors of most of the original Somali tribes.",
+    "جبل دالو هو جبل ومنتزه وطني في منطقة سناج الشرقية في أرض الصومال. وجزء من جبال أوغو. يعد جبل دالو مثالًا رئيسيًا على البرية البكر، وهي غابة كثيفة على جرف من الحجر الجيري والجبس بالقرب من قاعدة جبل شيمبريس التي تعد أعلى قمة في أرض الصومال. دالو تاريخياً يسكنها الأجداد القدامى لمعظم القبائل الصومالية الأصلية.حيث يبلغ عمر بعض الأشجار الموجودة فيه أكثر من 1000 عام. وأيضا العديد من النباتات من المتنزه لها قيمة طبية."
+   ],
+   "g": [
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Daallo_Mountain_-_Erigavo%2C_Sanaag_Region%2C_Somaliland_08.jpg/500px-Daallo_Mountain_-_Erigavo%2C_Sanaag_Region%2C_Somaliland_08.jpg",
+     "w": 4032,
+     "f": "Daallo Mountain - Erigavo, Sanaag Region, Somaliland 08.jpg",
+     "a": "Abukar Musa",
+     "l": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+   ],
+   "c": [
+    10.8,
+    47.35
+   ],
+   "s": [
+    "Daallo Mountain",
+    "جبل دالو"
+   ]
+  },
+  {
+   "k": "urb",
+   "n": [
+    "Mogadishu",
+    "مقديشو"
+   ],
+   "d": [
+    "Mogadishu, locally known as Xamar or Hamar, is the capital and most populous city of Somalia. The city has served as an important port connecting traders across the Indian Ocean for millennia and has an estimated urban population of 4,126,815. Mogadishu is located in the coastal Banaadir region on the Indian Ocean, which, unlike other Somali regions, is considered a municipality rather than a maamul goboleed (federal state).",
+    "مَقْدَشُو أو مَقْدِيْشُو هي عاصمة الصومال وأكبر مدنه. تقع على الساحل الغربي للمحيط الهندي. كانت مقدشو على مر العصور مركزا تجاريا مهما، وملتقى لطرق الملاحة البحرية كموقع وسط بين شبه القارة الهندية وأوروبا من جهة (قبل شق قناة السويس)، والجزيرة العربية والساحل الإفريقي من جهة أخرى، ويقع بها مطار دولي يسمى مطار آدم عدي الدولي جنوب المدينة."
+   ],
+   "g": [
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Lido_beach_from_the_sea_in_Mogadishu.jpg/500px-Lido_beach_from_the_sea_in_Mogadishu.jpg",
+     "w": 5206,
+     "f": "Lido beach from the sea in Mogadishu.jpg",
+     "a": "AMISOM",
+     "l": "CC0",
+     "lu": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Mogadishu_Sea_Port.jpg/500px-Mogadishu_Sea_Port.jpg",
+     "w": 5568,
+     "f": "Mogadishu Sea Port.jpg",
+     "a": "Atmis Somalia",
+     "l": "CC0",
+     "lu": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Newly_completed_apartments_in_uptown_Mogadishu_city.jpg/500px-Newly_completed_apartments_in_uptown_Mogadishu_city.jpg",
+     "w": 6720,
+     "f": "Newly completed apartments in uptown Mogadishu city.jpg",
+     "a": "Atmis Somalia",
+     "l": "CC0",
+     "lu": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Newly_renovated_Sayid_Mohamed_Abdulle_monument_in_Mogadishu.jpg/500px-Newly_renovated_Sayid_Mohamed_Abdulle_monument_in_Mogadishu.jpg",
+     "w": 4555,
+     "f": "Newly renovated Sayid Mohamed Abdulle monument in Mogadishu.jpg",
+     "a": "AMISOM",
+     "l": "CC0",
+     "lu": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    }
+   ],
+   "c": [
+    2.0392,
+    45.3419
+   ],
+   "s": [
+    "Mogadishu",
+    "مقديشو"
+   ],
+   "v": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/4f/Mogadishu_Beach_2012.webm/Mogadishu_Beach_2012.webm.480p.vp9.webm",
+    "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Mogadishu_Beach_2012.webm/960px-Mogadishu_Beach_2012.webm.jpg",
+    "d": 48,
+    "f": "Mogadishu Beach 2012.webm",
+    "a": "fdgsfg435",
+    "l": "CC BY 3.0",
+    "lu": "https://creativecommons.org/licenses/by/3.0"
+   }
+  },
+  {
+   "k": "urb",
+   "n": [
+    "Hargeisa",
+    "هرجيسا"
+   ],
+   "d": [
+    "Hargeisa is the capital and largest city of the Republic of Somaliland, a partially recognised sovereign state in the Horn of Africa, still considered internationally to be part of Somalia. It is also the regional capital of the Maroodi Jeex region of Somaliland. Hargeisa was founded as a watering and trading stop between the coast and the interior by the Isaaq. Initially it served as a watering well for the vast livestock of the Isaaq clan that inhabited that specific region and later were joined by other Isaaq clans that currently inhabit Hargeisa.",
+    "هرجيسا هي مدينة تقع في إقليم ووقويي جالبيد في جمهورية أرض الصومال المعلنة من جانب واحد ولكن غير معترف بها دوليا في القرن الإفريقي. وهي العاصمة وأكبر مدينة في أرض الصومال. خلال العصور الوسطى، كانت هرجيسا جزءا من سلطنة عدل. أصبحت المدينة في وقت لاحق عاصمة محمية الصومال البريطانية في عام 1941. في عام 1960، حصلت المحمية على استقلالها واتحدت كما هو مقرر في أيام لاحقة مع إقليم الصومال الإيطالي لتشكيل جمهورية الصومال في 1 يوليو. تقع هرجيسا في واد في مرتفعات غالغودون (أوغو)، وتقع على ارتفاع 1,334 متر (4,377 قدم)."
+   ],
+   "g": [
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Aerial_view_of_Hargeisa_DJI_0226.jpg/500px-Aerial_view_of_Hargeisa_DJI_0226.jpg",
+     "w": 4000,
+     "f": "Aerial view of Hargeisa DJI 0226.jpg",
+     "a": "Ridwan Bukhari",
+     "l": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/ASC_Leiden_-_van_de_Bruinhorst_Collection_-_Somaliland_2019_-_4504_-_A_panel_discussion_at_the_Hargeysa_12th_International_Book_Fair_20-25_July_2019.jpg/500px-ASC_Leiden_-_van_de_Bruinhorst_Collection_-_Somaliland_2019_-_4504_-_A_panel_discussion_at_the_Hargeysa_12th_International_Book_Fair_20-25_July_2019.jpg",
+     "w": 4000,
+     "f": "ASC Leiden - van de Bruinhorst Collection - Somaliland 2019 - 4504 - A panel discussion at the Hargeysa 12th International Book Fair 20-25 July 2019.jpg",
+     "a": "Gerard van de Bruinhorst",
+     "l": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/ASC_Leiden_-_van_de_Bruinhorst_Collection_-_Somaliland_2019_-_4523_-_The_entrance_of_Xarunta_Dhaqanka_ee_Hargeysa_%28Hargeysa_Cultural_Centre%29._Hargeysa_12th_International_Book_Fair_20-25_July_2019.jpg/500px-thumbnail.jpg",
+     "w": 3878,
+     "f": "ASC Leiden - van de Bruinhorst Collection - Somaliland 2019 - 4523 - The entrance of Xarunta Dhaqanka ee Hargeysa (Hargeysa Cultural Centre). Hargeysa 12th International Book Fair 20-25 July 2019.jpg",
+     "a": "Gerard van de Bruinhorst",
+     "l": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/ASC_Leiden_-_van_de_Bruinhorst_Collection_-_Somaliland_2019_-_4526_-_A_group_of_participants_Hargeysa_12th_International_Book_Fair_20-25_July_2019.jpg/500px-ASC_Leiden_-_van_de_Bruinhorst_Collection_-_Somaliland_2019_-_4526_-_A_group_of_participants_Hargeysa_12th_International_Book_Fair_20-25_July_2019.jpg",
+     "w": 4000,
+     "f": "ASC Leiden - van de Bruinhorst Collection - Somaliland 2019 - 4526 - A group of participants Hargeysa 12th International Book Fair 20-25 July 2019.jpg",
+     "a": "Gerard van de Bruinhorst",
+     "l": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+   ],
+   "c": [
+    9.5611,
+    44.0667
+   ],
+   "s": [
+    "Hargeisa",
+    "هرجيسا"
+   ],
+   "v": {
+    "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/0b/Hargeisa.ogv/Hargeisa.ogv.480p.vp9.webm",
+    "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Hargeisa.ogv/960px-Hargeisa.ogv.jpg",
+    "d": 51,
+    "f": "Hargeisa.ogv",
+    "a": "Brian Dell",
+    "l": "CC0",
+    "lu": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+   }
+  },
+  {
+   "k": "urb",
+   "n": [
+    "Zeila",
+    "زيلع"
+   ],
+   "d": [
+    "Zeila, also spelled Zaila or Zayla, is a historical port town in the western Awdal region of Somaliland. In the Middle Ages, the Jewish traveller Benjamin of Tudela identified Zeila with the Biblical location of Havilah. Most modern scholars identify it with the site of Avalites mentioned in the 1st-century Greco-Roman travelogue the Periplus of the Erythraean Sea and in Ptolemy, although this is disputed. The town evolved into an early Islamic center with the arrival of Muslims shortly after the Hijrah.",
+    "زيلع مدينة صومالية تقع في الشمال الغربي على ساحل خليج عدن المقابل لدولة جيبوتي. وقد مر على المدينة الرحالة ابن بطوطة والمقريزي وغيرهم. وكانت مركز سلطنة إيفات."
+   ],
+   "g": [
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Saylac%2C_Somaliland.jpg/500px-Saylac%2C_Somaliland.jpg",
+     "w": 2048,
+     "f": "Saylac, Somaliland.jpg",
+     "a": "Future Brothers Production",
+     "l": "Public domain",
+     "lu": ""
+    }
+   ],
+   "c": [
+    11.3539,
+    43.4731
+   ],
+   "s": [
+    "Zeila",
+    "زيلع"
+   ]
+  }
+ ]
+}

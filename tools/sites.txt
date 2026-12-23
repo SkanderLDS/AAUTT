@@ -1,0 +1,170 @@
+== egypt
+cul: #0=Nubians ; Bibliotheca Alexandrina ; Abu Simbel
+rel: #1=Saint Catherine's Monastery ; Al-Azhar Mosque ; Hanging Church ; Mosque of Muhammad Ali
+arc: #2=Dendera Temple complex ; Giza pyramid complex ; Karnak ; Valley of the Kings
+des: #3=White Desert National Park ; Siwa Oasis ; Great Sand Sea
+sea: #4=Ras Muhammad National Park ; Sharm El Sheikh ; Marsa Alam
+nat: #5=Wadi Al-Hitan ; Nile ; Faiyum Oasis
+urb: #6=Al-Mu'izz Street ; Khan el-Khalili ; Alexandria
+== tunisia
+cul: #0=Matmata, Tunisia ; Sidi Bou Said ; Bardo National Museum (Tunis)
+rel: #1=Great Mosque of Kairouan ; Al-Zaytuna Mosque ; El Ghriba synagogue
+arc: #2=Dougga ; Amphitheatre of El Jem ; Carthage
+des: #3=Chebika, Tozeur ; Chott el Djerid ; Ksar Ouled Soltane
+sea: #4=Djerba ; Hammamet, Tunisia ; Tabarka
+nat: #5=Ichkeul National Park ; Ain Draham ; Bou-Hedma National Park
+urb: #6=Medina of Tunis ; Sousse ; Tozeur
+== morocco
+cul: #0=Chefchaouen ; Jemaa el-Fnaa ; Aït Benhaddou
+rel: #1=Hassan II Mosque ; University of al-Qarawiyyin ; Koutoubia Mosque
+arc: #2=Volubilis ; Chellah ; Lixus (ancient city)
+des: #3=Erg Chebbi ; M'Hamid El Ghizlane ; Draa River
+sea: #4=Essaouira ; Agadir ; Asilah
+nat: #5=Ouzoud Falls ; Toubkal ; Todgha Gorge
+urb: #6=Fes el Bali ; Marrakesh ; Rabat
+== algeria
+cul: #0=M'zab ; Bardo National Museum (Algiers) ; Beni Hammad Fort
+rel: #1=Djamaa el Djazaïr ; Notre Dame d'Afrique ; Great Mosque of Tlemcen
+arc: #2=Timgad ; Djémila ; Tipasa
+des: #3=Tassili n'Ajjer ; Taghit ; Timimoun
+sea: #4=Gouraya National Park ; Oran ; El Kala National Park
+nat: #5=Djurdjura National Park ; Chrea National Park ; Ahaggar Mountains
+urb: #6=Casbah of Algiers ; Constantine, Algeria ; Tlemcen
+== libya
+cul: #0=Ghadames ; Nalut ; Red Castle of Tripoli
+rel: #1=Karamanli Mosque ; Gurgi Mosque ; Atiq Mosque (Awjila)
+arc: #2=Leptis Magna ; Sabratha ; Cyrene, Libya
+des: #3=Idehan Ubari ; Acacus Mountains ; Germa
+sea: #4=Apollonia, Cyrenaica ; Ptolemais, Cyrenaica ; Gulf of Sidra
+nat: #5=Waw an Namus ; Jebel Akhdar (Libya) ; Nafusa Mountains
+urb: #6=Tripoli, Libya ; Benghazi ; Ghat, Libya
+== sudan
+cul: #0=Suakin ; Nubians
+rel: #1=Omdurman ; Khalifa's House Museum ; Old Dongola
+arc: #2=Pyramids of Meroë ; #3=Jebel Barkal ; Kerma ; Naqa
+des: Bayuda Desert ; Nubian Desert
+sea: Sanganeb Atoll ; Port Sudan ; Dungonab Bay
+nat: Jebel Marra ; Dinder National Park
+urb: #4=Khartoum ; Kassala
+== mauritania
+cul: #0=Oualata ; Tichitt ; Ancient Ksour of Ouadane, Chinguetti, Tichitt and Oualata
+rel: #1=Chinguetti Mosque
+arc: #2=Ouadane ; Koumbi Saleh ; Aoudaghost
+des: #3=Mauritania Railway ; Adrar Plateau ; Terjit
+sea: #4=Banc d'Arguin National Park ; Nouadhibou ; Arguin
+nat: #5=Richat Structure ; Diawling National Park ; Ben Amera
+urb: #6=Nouakchott ; Atar, Mauritania
+== somalia
+cul: #0=Camel ; National Museum of Somalia ; Sheikh, Somaliland
+rel: Arba'a Rukun Mosque ; Masjid al-Qiblatayn (Somalia) ; Fakr ad-Din Mosque
+arc: #1=Laas Geel ; Taleh ; Dhambalin
+nat: #2=Cal Madow ; Golis Mountains ; Daallo Mountain
+sea: #3=Lido Beach (Mogadishu) ; Berbera ; Kismayo
+urb: Mogadishu ; Hargeisa ; Zeila
+== djibouti
+cul: #0=Afar people ; Tadjoura ; Obock
+rel: #1=Hamoudi Mosque ; Islam in Djibouti
+des: #2=Grand Bara
+nat: #3=Lake Abbe ; #4=Lake Assal (Djibouti) ; Day Forest National Park ; Goda Mountains
+sea: Gulf of Tadjoura ; Moucha Island ; Khor Angar
+urb: #5=Djibouti (city) ; Ali Sabieh
+== comoros
+cul: #0=Mutsamudu ; Domoni ; National Museum of the Comoros
+rel: #1=Old Friday Mosque ; Ntsaoueni
+arc: #2=Iconi ; Itsandra
+nat: #3=Mount Karthala ; Livingstone's fruit bat
+sea: #4=Mohéli National Park ; Mitsamiouli
+urb: #5=Moroni, Comoros ; Fomboni
+== saudi
+rel: #0=Masjid al-Haram ; #1=Prophet's Mosque ; #2=Jabal al-Nour ; Quba Mosque ; Mount Arafat
+cul: #3=Rijal Almaa ; #4=Al-Balad, Jeddah ; Diriyah
+arc: #5=Hegra (Mada'in Salih) ; Qaryat al-Faw ; Tayma
+des: #6=Tuwaiq ; Rub' al Khali ; AlUla
+sea: #7=Farasan Islands ; Umluj ; Red Sea
+nat: #8=Al Wahbah crater ; Asir National Park ; Al-Ahsa Oasis
+urb: #9=Riyadh ; Jeddah ; Taif
+== uae
+cul: #0=Al Bastakiya ; Louvre Abu Dhabi ; Qasr Al Hosn
+rel: #1=Sheikh Zayed Grand Mosque ; #2=Al Badiyah Mosque ; Jumeirah Mosque
+arc: #3=Jebel Hafeet ; Mleiha Archaeological Centre ; Al Jahili Fort
+des: #4=Liwa Oasis ; Rub' al Khali ; Dubai Desert Conservation Reserve
+sea: #5=Sir Bani Yas ; Saadiyat Island ; Jumeirah
+nat: #6=Jebel Jais ; Hatta, United Arab Emirates ; Al Ain Oasis
+urb: #7=Dubai Creek ; Burj Khalifa ; Sharjah (city)
+== qatar
+cul: #0=National Museum of Qatar ; Museum of Islamic Art, Doha ; Katara Cultural Village
+rel: #1=Imam Muhammad ibn Abd al-Wahhab Mosque ; Education City Mosque
+arc: #2=Al Zubarah ; Al Jassasiya ; Barzan Towers
+des: #3=Zekreet ; Umm Bab ; Umm Salal Mohammed
+sea: #4=Khor Al Adaid ; The Pearl Island ; Fuwayrit
+nat: #5=Al Thakhira ; Al-Shahaniya ; Jazirat Bin Ghannam
+urb: #6=Souq Waqif ; Doha Corniche ; Lusail
+== bahrain
+cul: #0=Bahrain Pearling Trail ; Bahrain National Museum ; Sheikh Isa Bin Ali House
+rel: #1=Khamis Mosque ; #2=Al Fateh Grand Mosque ; Beit Al Quran
+arc: #3=Qal'at al-Bahrain ; Dilmun Burial Mounds ; Barbar Temple
+des: #4=Tree of Life (Bahrain) ; Jabal ad Dukhan ; Sakhir
+sea: #5=Hawar Islands ; Arad Fort ; Amwaj Islands
+nat: #6=Al Areen Wildlife Park ; Tubli Bay
+urb: #7=Bab Al Bahrain ; Bahrain World Trade Center ; Muharraq
+== kuwait
+cul: #0=Sadu House ; Sheikh Jaber Al-Ahmad Cultural Centre ; Tareq Rajab Museum
+rel: #1=Grand Mosque (Kuwait)
+arc: #2=Failaka Island ; Red Palace (Kuwait) ; Kazma
+des: Wadi al-Batin
+sea: #3=Dhow ; Kubbar Island ; Green Island (Kuwait)
+nat: #4=Jahra Nature Reserve ; Bubiyan Island
+urb: #5=Kuwait Towers ; Souq Al-Mubarakiya ; Al Hamra Tower
+== oman
+cul: #0=Nizwa ; Royal Opera House Muscat ; Bahla Fort
+rel: #1=Sultan Qaboos Grand Mosque ; Mausoleum of Bibi Maryam
+arc: #2=Archaeological Sites of Bat, Al-Khutm and Al-Ayn ; Al Baleed Archaeological Park ; Sumhuram
+des: #3=Wahiba Sands ; Rub' al Khali
+sea: #4=Musandam Peninsula ; Ras al-Jinz ; Ad Dimaniyyat Islands
+nat: #5=Wadi Al Shab ; #6=Salalah ; Jebel Shams ; Jebel Akhdar (Oman)
+urb: #7=Muttrah ; Muscat ; Sur, Oman
+== yemen
+cul: #0=Shibam ; Thula, Yemen ; Zabid
+rel: #1=Great Mosque of Sanaa ; Queen Arwa Mosque ; Al-Muhdhar Mosque
+arc: #2=Marib Dam ; Baraqish ; Temple of Awwam
+des: #3=Dar al-Hajar ; Ramlat al-Sab'atayn ; Wadi Hadhramaut
+sea: #4=Detwah Lagoon ; Aden ; Kamaran
+nat: #5=Dracaena cinnabari ; Socotra ; Haraz Mountains
+urb: #6=Old City of Sanaa ; Tarim ; Jibla, Yemen
+== iraq
+cul: #0=Mudhif ; Iraq Museum ; Mutanabbi Street
+rel: #1=Imam Ali Shrine ; #2=Imam Husayn Shrine ; #3=Lalish ; Al-Kadhimiya Mosque
+arc: #4=Ziggurat of Ur ; Babylon ; Hatra
+des: #5=Al-Ukhaidir Fortress ; Samarra
+nat: #6=Mesopotamian Marshes ; Rawanduz ; Gali Ali Beg Waterfall
+urb: #7=Citadel of Erbil ; Baghdad ; Basra
+== syria
+cul: #0=Maaloula ; National Museum of Damascus ; Azm Palace
+rel: #1=Umayyad Mosque ; Church of Saint Simeon Stylites ; Our Lady of Saidnaya Monastery
+arc: #2=Palmyra ; #5=Krak des Chevaliers ; Bosra
+des: #3=Qasr al-Hayr al-Sharqi ; Resafa ; Syrian Desert
+sea: #4=Arwad ; Latakia ; Tartus
+nat: Slinfah ; Zabadani ; Lake Assad
+urb: #6=Al-Hamidiyah Souq ; Citadel of Aleppo ; Damascus
+== lebanon
+cul: #0=Beiteddine Palace ; National Museum of Beirut ; Byblos
+rel: #1=Qadisha Valley ; Mohammad Al-Amin Mosque ; Our Lady of Lebanon
+arc: #2=Baalbek ; Anjar, Lebanon ; Tyre, Lebanon
+sea: #3=Raouché ; Batroun ; Sidon Sea Castle
+nat: #4=Baatara gorge waterfall ; #5=Cedars of God ; Jeita Grotto
+urb: #6=Tripoli, Lebanon ; Beirut ; Zahlé
+== jordan
+cul: #0=Madaba Map ; The Jordan Museum ; Umm ar-Rasas
+rel: #1=Al-Maghtas ; Mount Nebo ; King Abdullah I Mosque
+arc: #2=Petra ; Jerash ; Qasr Amra
+des: #3=Wadi Rum ; Dana Biosphere Reserve ; Azraq, Jordan
+sea: #4=Aqaba ; Pharaoh's Island ; Gulf of Aqaba
+nat: #5=Dead Sea ; Wadi Mujib ; Ajloun Forest Reserve
+urb: #6=Roman Theatre (Amman) ; Amman Citadel ; As-Salt
+== palestine
+cul: #0=Battir ; Palestinian Museum ; Sebastia, Nablus
+rel: #1=Dome of the Rock ; #2=Church of the Nativity ; #3=Church of the Holy Sepulchre ; Ibrahimi Mosque
+arc: #4=Hisham's Palace ; Tell es-Sultan ; Herodium
+des: #5=Mar Saba ; Monastery of the Temptation ; Judaean Desert
+nat: #6=Wadi Qelt ; Jordan River ; Mount Gerizim
+urb: #7=Nablus ; Bethlehem ; Hebron
