@@ -53,7 +53,7 @@ let saved=new Set((store.get().saved||[]).filter(byId));
 const persist=()=>store.set({saved:[...saved],lang});
 const toastEl=$('#toast');let tT;
 const toast=m=>{toastEl.textContent=m;toastEl.classList.add('show');clearTimeout(tT);tT=setTimeout(()=>toastEl.classList.remove('show'),1800)};
-const photo=(src,c,label,extra='')=>`<div class="ph" style="--c1:${c.c1};--c2:${c.c2}">${src?`<img src="${esc(src)}" alt="${esc(label)}" loading="lazy" referrerpolicy="no-referrer">`:''}<div class="mark"><img src="${flagSrc(c.code)}" alt=""><i>${esc(label)}</i></div>${extra}</div>`;
+const photo=(src,c,label,extra='')=>`<div class="ph" style="--c1:${c.c1};--c2:${c.c2}">${src?`<img src="${esc(src)}" alt="${esc(label)}" loading="lazy" decoding="async" referrerpolicy="no-referrer">`:''}<div class="mark"><img src="${flagSrc(c.code)}" alt=""><i>${esc(label)}</i></div>${extra}</div>`;
 
 /* Skeleton handoff: image load / error state on every .ph */
 const phOf=t=>t.parentElement?.classList.contains('ph')?t.parentElement:null;
@@ -85,6 +85,9 @@ function pills(box,items,sel,onSel){
 }
 addEventListener('resize',()=>$$('.pills').forEach(p=>p._move?.()));
 
+// true while a country page covers the home page: background motion stops then
+const covered=()=>document.body.classList.contains('lock');
+
 /* ---------- hero orbit ---------- */
 const orbit=$('#orbit'),ring=$('#ring');
 function renderOrbit(){
@@ -108,6 +111,7 @@ const globe=(()=>{
   const cv=$('#globe'),ctx=cv.getContext('2d'),proj=D3G.geoOrthographic().clipAngle(90).precision(.6),path=D3G.geoPath(proj,ctx),grat=D3G.geoGraticule10();
   const feats=WORLD.map(f=>({id:f.id,type:'Feature',geometry:f.g}));
   const arab=new Set(COUNTRIES.map(c=>ISO[c.code]));
+  const others=feats.filter(f=>!arab.has(f.id)),arabF=feats.filter(f=>arab.has(f.id));
   const col=n=>{const e=document.createElement('i');e.style.color=`var(${n})`;e.style.display='none';document.body.appendChild(e);const c=getComputedStyle(e).color;e.remove();return c};
   let C={},rot=[-20,-24,0],tgt=[-20,-24],act=null,px=0,raf=0,t0=performance.now();
   const palette=()=>{C={ocean:col('--nile-2'),sea2:col('--nile'),land:col('--on-nile-2'),arab:col('--dune-1'),act:col('--sun'),line:col('--on-nile-2')}};
@@ -120,12 +124,19 @@ const globe=(()=>{
     ctx.beginPath();path({type:'Sphere'});ctx.fillStyle=g;ctx.fill();
     ctx.beginPath();path(grat);ctx.globalAlpha=.12;ctx.strokeStyle=C.line;ctx.lineWidth=.6;ctx.stroke();ctx.globalAlpha=1;
     ctx.lineWidth=.5;
-    feats.forEach(f=>{const a=arab.has(f.id),on=act&&f.id===ISO[act.code];ctx.beginPath();path(f);ctx.globalAlpha=on?1:a?.95:.34;ctx.fillStyle=on?C.act:a?C.arab:C.land;ctx.fill();ctx.globalAlpha=.55;ctx.strokeStyle=C.ocean;ctx.stroke()});
+    // one path per colour: three fills a frame instead of one per country
+    const paintSet=(list,fill,alpha)=>{ctx.beginPath();list.forEach(f=>path(f));ctx.globalAlpha=alpha;ctx.fillStyle=fill;ctx.fill();ctx.globalAlpha=.55;ctx.strokeStyle=C.ocean;ctx.stroke()};
+    paintSet(others,C.land,.34);paintSet(arabF,C.arab,.95);
+    if(act)paintSet(feats.filter(f=>f.id===ISO[act.code]),C.act,1);
     ctx.globalAlpha=1;
     if(act){const p=proj(GEO[act.id]);if(p&&D3G.geoDistance(GEO[act.id],[-(rot[0]+wob),-(rot[1]+wob*.25)])<1.5){const k=reduce?0:(w*1.2)%1;ctx.beginPath();ctx.arc(p[0],p[1],5+k*16,0,6.283);ctx.strokeStyle=C.act;ctx.globalAlpha=.9*(1-k);ctx.lineWidth=2;ctx.stroke();ctx.globalAlpha=1;ctx.beginPath();ctx.arc(p[0],p[1],4.5,0,6.283);ctx.fillStyle=C.act;ctx.fill();ctx.lineWidth=1.5;ctx.strokeStyle=C.ocean;ctx.stroke()}}
     ctx.beginPath();path({type:'Sphere'});const sh=ctx.createRadialGradient(px*.4,px*.35,px*.3,px/2,px/2,px*.52);sh.addColorStop(0,'rgba(0,0,0,0)');sh.addColorStop(1,'rgba(0,0,0,.38)');ctx.fillStyle=sh;ctx.fill();
   };
-  const step=now=>{let d0=tgt[0]-rot[0];d0=((d0+540)%360)-180;rot[0]+=d0*.045;rot[1]+=(tgt[1]-rot[1])*.045;draw(now);raf=requestAnimationFrame(step)};
+  // 30 frames a second, and nothing while the page is scrolling or a country page covers the globe
+  let last=0,hold=0;
+  addEventListener('scroll',()=>{hold=performance.now()+180},{passive:true});
+  const step=now=>{raf=requestAnimationFrame(step);if(now<hold||now-last<30||covered())return;last=now;
+    let d0=tgt[0]-rot[0];d0=((d0+540)%360)-180;rot[0]+=d0*.09;rot[1]+=(tgt[1]-rot[1])*.09;draw(now)};
   const vis=new IntersectionObserver(es=>{const on=es[0].isIntersecting;cancelAnimationFrame(raf);if(on&&!reduce)raf=requestAnimationFrame(step);else if(on)draw()});
   palette();new ResizeObserver(size).observe(cv);vis.observe(cv);matchMedia('(prefers-color-scheme: dark)').addEventListener('change',()=>{palette();draw()});
   return{show(c){act=c;const g=GEO[c.id];tgt=[-g[0],-g[1]*.7];if(reduce){rot=tgt.slice();draw()}},redraw:draw};
@@ -134,7 +145,7 @@ let coreI=0,coreC=COUNTRIES[0];
 function cycleCore(){const c=COUNTRIES[coreI%COUNTRIES.length];coreC=c;coreFlag.src=flagSrc(c.code);coreCap.textContent=tx(c.name);globe.show(c);coreI++}
 coreEl.addEventListener('click',()=>openCountry(coreC.id,coreEl));
 coreEl.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openCountry(coreC.id,coreEl)}});
-cycleCore();if(!reduce)setInterval(()=>{if(!document.hidden)cycleCore()},3600);
+cycleCore();if(!reduce)setInterval(()=>{if(!document.hidden&&!covered())cycleCore()},3600);
 
 /* Magnetic button */
 const mag=$('#magBtn'),magIn=mag.querySelector('.mag-in');
@@ -176,7 +187,7 @@ const motionOk=!reduce&&!saveData;   // otherwise the posters stay and nothing a
 /* hero montage: muted loop behind the headline, with a pause control (WCAG 2.2.2) */
 const hv=$('#heroVid'),hp=$('#heroPlay');
 let hUser=true,hView=true;
-function syncHero(){if(!motionOk)return;if(hUser&&hView&&!document.hidden)hv.play().catch(()=>{});else hv.pause();hp.setAttribute('aria-pressed',!hUser);hp.setAttribute('aria-label',hUser?S().heroPause:S().heroPlay)}
+function syncHero(){if(!motionOk)return;if(hUser&&hView&&!document.hidden&&!covered())hv.play().catch(()=>{});else hv.pause();hp.setAttribute('aria-pressed',!hUser);hp.setAttribute('aria-label',hUser?S().heroPause:S().heroPlay)}
 if(motionOk){
   hv.src=MED+(matchMedia('(max-width:700px)').matches?'hero-360.mp4':'hero-720.mp4');hp.hidden=false;
   hp.onclick=()=>{hUser=!hUser;syncHero()};
@@ -189,7 +200,7 @@ let typeId=TYPES[0].id,clipI=0,curClip='',tUser=true,tView=false;
 const typeClips=t=>Object.keys(MEDIA_CREDITS.loops).filter(k=>k.startsWith(t.id+'-'));
 const placeOf=(c,en)=>c.places.find(p=>p.n[0]===en);
 const extA=(u,t)=>`<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(t)}</a>`;
-function syncType(){if(!motionOk)return;if(tUser&&tView&&!document.hidden)tVid.play().catch(()=>{});else tVid.pause();tPlay.setAttribute('aria-pressed',!tUser);tPlay.setAttribute('aria-label',tUser?S().tPause:S().tPlay)}
+function syncType(){if(!motionOk)return;if(tUser&&tView&&!document.hidden&&!covered())tVid.play().catch(()=>{});else tVid.pause();tPlay.setAttribute('aria-pressed',!tUser);tPlay.setAttribute('aria-label',tUser?S().tPause:S().tPlay)}
 function setClip(){
   const t=TYPES.find(x=>x.id===typeId),ks=typeClips(t),k=ks[clipI%ks.length],m=MEDIA_CREDITS.loops[k];
   $('#tCap').innerHTML=esc(S().tClip)+': '+esc(tx(m.w))+' · '+extA(m.u,m.s+' / '+m.a);
@@ -319,24 +330,24 @@ function openCountry(id,originEl,startTab='overview'){
   cur=c;tab=startTab;dr.hidden=false;
   dr.style.setProperty('--c1',c.c1);dr.style.setProperty('--c2',c.c2);
   renderDrawer(true);
-  if(!wasOpen){document.body.classList.add('lock');dr.classList.remove('open');void dr.offsetWidth;dr.classList.add('open');setTimeout(()=>$('#dClose').focus(),60)}
+  if(!wasOpen){document.body.classList.add('lock');dr.classList.remove('open');void dr.offsetWidth;dr.classList.add('open');setTimeout(()=>$('#dClose').focus(),60);syncHero();syncType()}
   else{dr.scrollTo({top:0,behavior:'auto'});const f=$('#dFlag');f.style.transition='none';f.style.transform='scale(.2) rotate(-200deg)';f.style.opacity='0';void f.offsetWidth;f.style.transition='';f.style.transform='';f.style.opacity=''}
   if(location.hash.slice(1)!==id){try{history.pushState(null,'','#'+id)}catch{location.hash=id}}
 }
-function closeCountry(){if(!cur)return;dr.classList.remove('open');document.body.classList.remove('lock');cur=null;
+function closeCountry(){if(!cur)return;dr.classList.remove('open');document.body.classList.remove('lock');cur=null;syncHero();syncType();
   setTimeout(()=>{if(!cur)dr.hidden=true},720);
   try{history.replaceState(null,'',location.pathname+location.search)}catch{}
   lastFocus?.focus?.({preventScroll:true});}
 function renderDrawer(withSkeleton){
   const c=cur,s=S();
   $('#dName').textContent=tx(c.name);$('#dAr').textContent=lang==='ar'?c.name.en:c.name.ar;$('#dAr').lang=lang==='ar'?'en':'ar';$('#dTag').textContent=tx(c.tag);
-  const di=$('#dImg');if(di.dataset.src!==c.img){di.classList.remove('ok');di.dataset.src=c.img;const k=bannerCredit(c);di.sizes='100vw';di.srcset=k&&k.w?srcsetOf(c.img,k.w,[1280,1920,3840]):'';di.src=c.img;di.alt=tx(c.name)}
+  const di=$('#dImg');if(di.dataset.src!==c.img){di.classList.remove('ok');di.dataset.src=c.img;const k=bannerCredit(c);di.sizes='100vw';di.srcset=k&&k.w?srcsetOf(c.img,k.w,[1280,1920]):'';di.src=c.img;di.alt=tx(c.name)}
   const dc=$('#dCredit'),bc=bannerCredit(c);
   if(bc){dc.hidden=false;dc.href=commonsUrl(bc.f);dc.textContent=`${bc.a} · ${bc.l}`}else{dc.hidden=true;dc.removeAttribute('href');dc.textContent=''}
   const dz=$('#dZoom');dz.hidden=!(bc&&bc.w>=1920);if(bc){dz.textContent=resTag(bc.w);dz.setAttribute('aria-label',s.zoom)}
   $('#dFlag').src=flagSrc(c.code);$('#dFlag').alt='';
   $('#dClose').setAttribute('aria-label',s.close);
-  pills($('#dTabs'),TABS.map((t,i)=>({v:t,t:s.tabs[i]})),tab,v=>{tab=v;paint(true);$('.dtabs').scrollIntoView({behavior:reduce?'auto':'smooth'})});
+  pills($('#dTabs'),TABS.map((t,i)=>({v:t,t:s.tabs[i]})),tab,v=>{tab=v;paint(false);const top=$('.dhero').offsetHeight-parseFloat(getComputedStyle($('.dtabs')).top);dr.scrollTo({top,behavior:reduce||dr.scrollTop>top?'auto':'smooth'})});
   updateSave();paint(withSkeleton);
 }
 function paint(withSkeleton){
@@ -358,8 +369,10 @@ const resTag=w=>w>=3840?'4K':w>=1280?'HD':'';
 const licLink=(l,u)=>u?extA(u,l):esc(l);
 function tourHTML(c){
   const s=S(),items=TOUR[c.id]||[];
-  const card=p=>{const i=items.indexOf(p);return`<article class="place tcard"><button class="shot" type="button" data-zoom="${i}" aria-label="${esc(s.zoom+': '+tx({en:p.n[0],ar:p.n[1]}))}"><img src="${esc(atW(p.u,p.w>960?960:500))}" srcset="${esc(srcsetOf(p.u,p.w,[500,960,1920]))}" sizes="(max-width:700px) 100vw, 420px" alt="" loading="lazy" referrerpolicy="no-referrer">${resTag(p.w)?`<span class="res">${resTag(p.w)}</span>`:''}</button><div class="b"><h3>${esc(p.n[lang==='ar'?1:0])}</h3><p>${esc(p.d[lang==='ar'?1:0])}</p><p class="pc">${esc(s.photoBy)}: ${extA(commonsUrl(p.f),p.a||'Wikimedia Commons')} · ${licLink(p.l,p.lu)}</p></div></article>`};
-  return`<div class="panel">${[...new Set(items.map(p=>p.k))].map(k=>`<section class="tsec"><h3 class="tkind">${esc(s.tourTypes[k])}</h3><div class="places">${items.filter(p=>p.k===k).map(card).join('')}</div></section>`).join('')}</div>`;
+  const card=p=>{const i=items.indexOf(p);return`<article class="place tcard"><button class="shot" type="button" data-zoom="${i}" aria-label="${esc(s.zoom+': '+tx({en:p.n[0],ar:p.n[1]}))}"><img src="${esc(atW(p.u,p.w>960?960:500))}" srcset="${esc(srcsetOf(p.u,p.w,[500,960]))}" sizes="(max-width:700px) 100vw, 420px" alt="" loading="lazy" decoding="async"referrerpolicy="no-referrer">${resTag(p.w)?`<span class="res">${resTag(p.w)}</span>`:''}</button><div class="b"><h4>${esc(p.n[lang==='ar'?1:0])}</h4><p>${esc(p.d[lang==='ar'?1:0])}</p><p class="pc">${esc(s.photoBy)}: ${extA(commonsUrl(p.f),p.a||'Wikimedia Commons')} · ${licLink(p.l,p.lu)}</p></div></article>`};
+  // one grid, kept in type order, so the types sit side by side on wide screens
+  const sorted=[...new Set(items.map(p=>p.k))].flatMap(k=>items.filter(p=>p.k===k));
+  return`<div class="panel tgrid">${sorted.map(p=>`<section class="tcell"><h3 class="tkind">${esc(s.tourTypes[p.k])}</h3>${card(p)}</section>`).join('')}</div>`;
 }
 /* full-size viewer (up to 3840 px wide) */
 const origOf=u=>u.replace(/^https:\/\/thumb\.wikimedia\.org/,'https://upload.wikimedia.org').replace(/\/thumb(\/.+)\/[^/]+$/,'$1');
@@ -387,6 +400,8 @@ function panelHTML(c,t){
   return`<div class="panel"><div class="vlist">${c.videos.map(v=>`<div><div class="player dplayer" style="--c1:${c.c1};--c2:${c.c2}">${facade(c,v)}</div><h4>${esc(tx(v.t))}</h4></div>`).join('')}</div></div>`;
 }
 playIn($('#dBody'));
+// the tab bar gets a solid strip above it once it sticks under the round buttons (narrow screens)
+new IntersectionObserver(es=>$('.dtabs').classList.toggle('stuck',!es[0].isIntersecting),{root:dr,rootMargin:'-65px 0px 0px 0px'}).observe($('.dhero'));
 function updateSave(){if(!cur)return;const on=saved.has(cur.id),b=$('#dSave');b.setAttribute('aria-pressed',on);b.querySelector('span').textContent=on?S().saved:S().save}
 $('#dSave').onclick=()=>{const id=cur.id;if(saved.has(id)){saved.delete(id);toast(S().removed)}else{saved.add(id);toast(S().added)}persist();updateSave();renderChips()};
 $('#dMain').onclick=()=>{const i=TABS.indexOf(tab);if(i<TABS.length-1){$('#dTabs').querySelectorAll('button')[i+1].click()}else{const n=COUNTRIES[(COUNTRIES.indexOf(cur)+1)%COUNTRIES.length];openCountry(n.id)}};
