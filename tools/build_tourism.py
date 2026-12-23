@@ -65,8 +65,8 @@ def drop_parens(text, test):
 
 # sentences about war and territorial disputes do not belong on a tourism page
 OFF_TOPIC = {'en': re.compile(r'civil war|invasion of|looted|war-damaged|destruction during|intense fighting|displaced|'
-                              r'disputed territory|rebel.held|resistance|territorial dispute|occupied by Morocco', re.I),
-             'ar': re.compile('الحرب الأهلية|نهب|النازحين|المتنازع|المحتل|المستوطنين|داعش|تنظيم الدولة|القصف')}
+                              r'disputed territory|rebel.held|resistance|territorial dispute|occupied by Morocco|Polisario|Israeli-occupied|Iraqi invasion|Republic of Somaliland', re.I),
+             'ar': re.compile('الحرب الأهلية|نهب|النازحين|المتنازع|المحتل|المستوطنين|داعش|تنظيم الدولة|القصف|مستوطنة|عسكرية|جمهورية أرض الصومال|دولة أرض الصومال')}
 
 
 def lead_text(text, lang, target=460, limit=760):
@@ -200,7 +200,7 @@ def main():
             page = en.get(title) or {}
             card = cards[idx] if idx is not None else None
             arabic = page.get('ar')
-            name = [card['n'][0] if card else re.sub(r' \(.*\)$|, (Tunisia|Algeria|Libya|Sudan|Oman|Yemen|Lebanon|Jordan)$',
+            name = [card['n'][0] if card else re.sub(r' \(.*\)$|, (Tunisia|Algeria|Libya|Sudan|Oman|Yemen|Lebanon|Jordan|Somaliland)$',
                                                      '', page.get('title', title)),
                     card['n'][1] if card else re.sub(r' \(.*\)$', '', arabic or '')]
             if title in over.get('name', {}):
