@@ -4,7 +4,8 @@
 
 Inputs beside this file: sites.txt, intros.txt, curated.json (hand-picked lead photos),
 overrides.json (photos to leave out, replacement names and texts), copy/<country>.txt (the
-travel copy, "name|headline|text|headline_ar|text_ar") and reels.json (hand-picked 4K clips).
+travel copy, "name|headline|text|headline_ar|text_ar"), reels.json (hand-picked 4K clips) and
+unsplash.json (hand-picked photos, which lead the gallery of their place).
 """
 import json, os, re, sys, unicodedata
 from fetch_tourism import read_sites, HERE
@@ -20,6 +21,7 @@ searched = maybe('search.json', {})
 curated = load(HERE, 'curated.json')
 over = load(HERE, 'overrides.json') if os.path.exists(os.path.join(HERE, 'overrides.json')) else {}
 reels = load(HERE, 'reels.json')
+stock = load(HERE, 'unsplash.json') if os.path.exists(os.path.join(HERE, 'unsplash.json')) else {}
 
 BAD_NAME = re.compile(r'map|plan\b|flag|coat of|emblem|logo|seal\b|stamp|banknote|coin|diagram|chart|drawing|engraving|'
                       r'painting|lithograph|postcard|satellite|iss0|nasa|sentinel|landsat|portrait|president|minister|'
@@ -177,6 +179,7 @@ def main():
     wanted = []
     for country in dict.fromkeys(s[0] for s in sites):
         used, items, copy = set(), [], travel_copy(country)
+        picked = dict(stock.get(country, {}))
         cards = curated.get(country, [])
         mine = [s for s in sites if s[0] == country]
         # hand-picked leads first, so no other site borrows them
@@ -207,6 +210,7 @@ def main():
             if not card and not (gallery and text[0] and text[1] and name[1]):
                 report.append(f'{country}/{kind} left out {title}: photo={bool(gallery)} en={bool(text[0])} ar={bool(text[1])}')
                 continue
+            gallery = [{'u': p['raw'], 'w': p['w'], 'a': p['a'], 'au': p['au']} for p in picked.pop(name[0], [])] + gallery
             item = {'k': kind, 'n': name, 'd': text, 'g': gallery}
             if card:
                 item['h'] = card['d']
@@ -222,6 +226,7 @@ def main():
                 item['s'] = [page['title'], arabic]
             items.append(item)
         report += [f'{country}: copy for unknown place {n}' for n in copy]
+        report += [f'{country}: photo for unknown place {n}' for n in picked]
         films = [{k: v for k, v in r.items() if k not in ('c', 'id')} for r in reels if r['c'] == country]
         kinds = [k for k in ORDER if any(i['k'] == k for i in items) or any(f['k'] == k for f in films)]
         missing = [k for k in kinds if k not in words.get(country, {})]

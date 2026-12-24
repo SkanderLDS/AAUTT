@@ -9,7 +9,7 @@ searchLabel:'Search countries and places',searchPh:'Search a country or place',
 heroTitle:'Twenty-two Arab nations. One world.',heroSub:'From the Atlantic to the Gulf, tap a flag to step inside.',
 heroCta:'Explore the countries',heroCta2:'Watch the films',heroHint:'Hover to pause the ring, tap a flag to open.',
 cTitle:'Choose a country',cSub:'The 22 members of the Arab League, from the Atlantic to the Gulf. Each opens onto its own landmarks, history, food, crafts and music.',
-tTitle:'Tourism types',tSub:'Seven ways to travel across the Arab world. Pick one to see its places and the countries that offer it.',tPlaces:'Featured places',tCountries:'Countries',tClip:'Footage',tTabs:'Tourism types',heroPause:'Pause the background video',tourTypes:{cul:'Cultural tourism',rel:'Religious tourism',arc:'Archaeological tourism',des:'Desert tourism',sea:'Coastal tourism',nat:'Nature tourism',urb:'Cities and souqs'},photoBy:'Photo',zoom:'View the full-size photo',tourPhotos:'Tourism photos: Wikimedia Commons, with author and licence shown beside each. Tourism clips: Pexels. “Read more” links go to Wikipedia.',full4k:'Open the 4K file',filmTitle:'See it in 4K',mapLink:'Open on the map',readMore:'Read more on Wikipedia',textSrc:'Text',tPhotos:'Photos',clip:'Clip',tourNav:'Jump to a tourism type',tourLoad:'Loading the places…',tourErr:'The places could not be loaded.',retry:'Try again',heroPlay:'Play the background video',tPause:'Pause this video',tPlay:'Play this video',
+tTitle:'Tourism types',tSub:'Seven ways to travel across the Arab world. Pick one to see its places and the countries that offer it.',tPlaces:'Featured places',tCountries:'Countries',tClip:'Footage',tTabs:'Tourism types',heroPause:'Pause the background video',tourTypes:{cul:'Cultural tourism',rel:'Religious tourism',arc:'Archaeological tourism',des:'Desert tourism',sea:'Coastal tourism',nat:'Nature tourism',urb:'Cities and souqs'},photoBy:'Photo',zoom:'View the full-size photo',onStock:'on',tourPhotos:'Tourism photos: Wikimedia Commons, with author and licence shown beside each, and Unsplash, with the photographer named. Tourism clips: Pexels. “Read more” links go to Wikipedia.',full4k:'Open the 4K file',filmTitle:'See it in 4K',mapLink:'Open on the map',readMore:'Read more on Wikipedia',textSrc:'Text',tPhotos:'Photos',clip:'Clip',tourNav:'Jump to a tourism type',tourLoad:'Loading the places…',tourErr:'The places could not be loaded.',retry:'Try again',heroPlay:'Play the background video',tPause:'Pause this video',tPlay:'Play this video',
 fTitle:'22 countries on film',fSub:'Short travel films from each country. Videos play from YouTube.',
 jTitle:'My journey',jSub:'Save countries from any panel, then turn them into a route card you can copy and share.',
 hold:'Hold to clear the list',fName:'Route name',fFrom:'Travelling from',fWhen:'Trip length',w1:'3 days',w2:'5 days',w3:'7 days',w4:'10 days',w5:'14 days',
@@ -25,7 +25,7 @@ searchLabel:'ابحث عن دولة أو مكان',searchPh:'ابحث عن دو�
 heroTitle:'اثنتان وعشرون دولة عربية، عالم واحد.',heroSub:'من الأطلسي إلى الخليج، المس علماً لتدخل الدولة.',
 heroCta:'استكشف الدول',heroCta2:'شاهد الأفلام',heroHint:'مرّر المؤشر لإيقاف الدائرة، والمس علماً للفتح.',
 cTitle:'اختر دولة',cSub:'الدول الاثنتان والعشرون الأعضاء في جامعة الدول العربية، من الأطلسي إلى الخليج. كل واحدة تفتح على معالمها وتاريخها ومطبخها وحرفها وموسيقاها.',
-tTitle:'أنواع السياحة',tSub:'سبع طرق للسفر في العالم العربي. اختر واحدة لتتعرف على أماكنها والدول التي تقدمها.',tPlaces:'أماكن مميزة',tCountries:'الدول',tClip:'اللقطات',tTabs:'أنواع السياحة',heroPause:'إيقاف فيديو الخلفية',tourTypes:{cul:'السياحة الثقافية',rel:'السياحة الدينية',arc:'السياحة الأثرية',des:'السياحة الصحراوية',sea:'السياحة الشاطئية',nat:'السياحة الطبيعية',urb:'سياحة المدن والأسواق'},photoBy:'الصورة',zoom:'عرض الصورة بالحجم الكامل',tourPhotos:'صور السياحة: ويكيميديا كومنز، مع اسم المصوّر والرخصة بجانب كل صورة. المقاطع السياحية: Pexels. روابط «اقرأ المزيد» تقود إلى ويكيبيديا.',full4k:'افتح ملف 4K',filmTitle:'شاهدها بدقة 4K',mapLink:'افتح على الخريطة',readMore:'اقرأ المزيد في ويكيبيديا',textSrc:'النص',tPhotos:'الصور',clip:'المقطع',tourNav:'انتقل إلى نوع السياحة',tourLoad:'جارٍ تحميل المواقع…',tourErr:'تعذّر تحميل المواقع.',retry:'حاول مرة أخرى',heroPlay:'تشغيل فيديو الخلفية',tPause:'إيقاف هذا الفيديو',tPlay:'تشغيل هذا الفيديو',
+tTitle:'أنواع السياحة',tSub:'سبع طرق للسفر في العالم العربي. اختر واحدة لتتعرف على أماكنها والدول التي تقدمها.',tPlaces:'أماكن مميزة',tCountries:'الدول',tClip:'اللقطات',tTabs:'أنواع السياحة',heroPause:'إيقاف فيديو الخلفية',tourTypes:{cul:'السياحة الثقافية',rel:'السياحة الدينية',arc:'السياحة الأثرية',des:'السياحة الصحراوية',sea:'السياحة الشاطئية',nat:'السياحة الطبيعية',urb:'سياحة المدن والأسواق'},photoBy:'الصورة',zoom:'عرض الصورة بالحجم الكامل',onStock:'على',tourPhotos:'صور السياحة: ويكيميديا كومنز، مع اسم المصوّر والرخصة بجانب كل صورة، وUnsplash مع اسم المصوّر. المقاطع السياحية: Pexels. روابط «اقرأ المزيد» تقود إلى ويكيبيديا.',full4k:'افتح ملف 4K',filmTitle:'شاهدها بدقة 4K',mapLink:'افتح على الخريطة',readMore:'اقرأ المزيد في ويكيبيديا',textSrc:'النص',tPhotos:'الصور',clip:'المقطع',tourNav:'انتقل إلى نوع السياحة',tourLoad:'جارٍ تحميل المواقع…',tourErr:'تعذّر تحميل المواقع.',retry:'حاول مرة أخرى',heroPlay:'تشغيل فيديو الخلفية',tPause:'إيقاف هذا الفيديو',tPlay:'تشغيل هذا الفيديو',
 fTitle:'22 دولة في أفلام',fSub:'أفلام سفر قصيرة من كل دولة. تُعرض الفيديوهات من يوتيوب.',
 jTitle:'رحلتي',jSub:'احفظ الدول من أي لوحة، ثم حوّلها إلى بطاقة مسار تنسخها وتشاركها.',
 hold:'اضغط مطولاً لمسح القائمة',fName:'اسم المسار',fFrom:'السفر من',fWhen:'مدة الرحلة',w1:'3 أيام',w2:'5 أيام',w3:'7 أيام',w4:'10 أيام',w5:'14 يوماً',
@@ -363,8 +363,9 @@ function paint(withSkeleton){
   else{body.innerHTML=html;settle(body)}
 }
 /* Wikimedia serves fixed thumbnail widths; only ask for sizes the original can fill */
-const atW=(u,w)=>u.replace(/\/\d+px-/,'/'+w+'px-');
-const srcsetOf=(u,max,list)=>/\/\d+px-/.test(u)?list.filter(w=>w<max).map(w=>atW(u,w)+' '+w+'w').join(', '):'';
+const isStock=u=>u.startsWith('https://images.unsplash.com/');
+const atW=(u,w)=>isStock(u)?`${u}&auto=format&fit=max&q=75&w=${w}`:u.replace(/\/\d+px-/,'/'+w+'px-');
+const srcsetOf=(u,max,list)=>isStock(u)||/\/\d+px-/.test(u)?list.filter(w=>w<max).map(w=>atW(u,w)+' '+w+'w').join(', '):'';
 const resTag=w=>w>=3840?'4K':w>=1280?'HD':'';
 const licLink=(l,u)=>u?extA(u,l):esc(l);
 /* ---------- tourism tab: one data file per country, loaded when needed (data/<id>.js) ---------- */
@@ -375,7 +376,9 @@ function loadTour(id){
     el.onload=()=>ok();el.onerror=()=>{delete tourJobs[id];el.remove();no()};document.head.appendChild(el)}));
 }
 const L=a=>a?a[lang==='ar'?1:0]||a[0]:'';
-const credit=p=>`${extA(commonsUrl(p.f),p.a||'Wikimedia Commons')} (${licLink(p.l,p.lu)})`;
+// Unsplash asks for the photographer and itself to be named and linked, with these parameters
+const UTM='?utm_source=aautt&utm_medium=referral';
+const credit=p=>p.au?`${extA(p.au+UTM,p.a)} ${esc(S().onStock)} ${extA('https://unsplash.com/'+UTM,'Unsplash')}`:`${extA(commonsUrl(p.f),p.a||'Wikimedia Commons')} (${licLink(p.l,p.lu)})`;
 function siteHTML(x,i){
   const s=S(),m=x.g[0],name=L(x.n),page=x.s&&x.s[lang==='ar'&&x.s[1]?1:0];
   const wiki=page?`https://${lang==='ar'&&x.s[1]?'ar':'en'}.wikipedia.org/wiki/${encodeURIComponent(page.replace(/ /g,'_'))}`:'';
@@ -408,8 +411,8 @@ const origOf=u=>u.replace(/^https:\/\/thumb\.wikimedia\.org/,'https://upload.wik
 const zoom=$('#zoom'),zImg=$('#zImg');
 function openZoom(o){
   // wider than 3840: the 3840 thumbnail; otherwise the original file (no upscaled sizes). Data saver: a smaller thumbnail.
-  zImg.src=saveData?atW(o.u,o.w>1920?1920:960):o.w>3840?atW(o.u,3840):origOf(o.u);zImg.alt=o.title;
-  $('#zCap').innerHTML=esc(o.title)+' · '+extA(commonsUrl(o.f),o.a||'Wikimedia Commons')+' · '+licLink(o.l,o.lu);
+  zImg.src=saveData?atW(o.u,o.w>1920?1920:960):o.w>3840||isStock(o.u)?atW(o.u,Math.min(o.w,3840)):origOf(o.u);zImg.alt=o.title;
+  $('#zCap').innerHTML=esc(o.title)+' · '+credit(o);
   $('#zClose').setAttribute('aria-label',S().close);zoom.showModal();
 }
 $('#zClose').onclick=()=>zoom.close();

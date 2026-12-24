@@ -1,0 +1,46 @@
+egypt|Giza pyramid complex|Giza pyramids
+tunisia|Sidi Bou Said|Sidi Bou Said
+morocco|Chefchaouen, the blue town|Chefchaouen
+algeria|Casbah of Algiers|Algiers Algeria
+libya|Leptis Magna|Leptis Magna
+sudan|Pyramids of Meroe|Meroe pyramids Sudan
+mauritania|Chinguetti and its old mosque|Chinguetti Mauritania
+jordan|The Monastery, Petra|Petra Jordan
+lebanon|Temples of Baalbek|Baalbek
+syria|Umayyad Mosque, Damascus|Umayyad Mosque Damascus
+iraq|Erbil Citadel and bazaar|Erbil citadel
+palestine|Al-Aqsa and the Dome of the Rock, Jerusalem|Dome of the Rock
+saudi|Masjid al-Haram, Makkah|Kaaba Makkah
+uae|Sheikh Zayed Grand Mosque, Abu Dhabi|Sheikh Zayed Grand Mosque
+qatar|Museum of Islamic Art, Doha|Museum of Islamic Art Doha
+bahrain|Qal'at al-Bahrain|Bahrain fort
+kuwait|Kuwait Towers and Souq Al-Mubarakiya|Kuwait Towers
+oman|Sultan Qaboos Grand Mosque|Sultan Qaboos Grand Mosque
+yemen|Dragon's blood trees of Socotra|Socotra dragon blood tree
+somalia|Mogadishu|Mogadishu
+djibouti|Lake Assal salt shores|Lake Assal Djibouti
+comoros|Medina of Mutsamudu, Anjouan|Anjouan Comoros
+saudi|Hegra, AlUla|AlUla Hegra
+saudi|The Prophet's Mosque, Madinah|Prophet's Mosque Madinah
+egypt|The White Desert, Farafra|White Desert Egypt
+egypt|Karnak|Karnak temple Luxor
+morocco|Erg Chebbi dunes, Merzouga|Merzouga dunes
+morocco|Hassan II Mosque, Casablanca|Hassan II Mosque
+jordan|Wadi Rum|Wadi Rum
+tunisia|Amphitheatre of El Jem|El Jem amphitheatre
+oman|Wadi Shab|Wadi Shab Oman
+uae|Burj Khalifa|Burj Khalifa Dubai
+qatar|Souq Waqif, Doha|Souq Waqif Doha
+lebanon|The Rocks of Raouche, Beirut|Raouche rocks Beirut
+algeria|Tassili n'Ajjer|Tassili Algeria desert
+libya|Old town of Ghadames|Ghadames Libya
+syria|Palmyra|Palmyra Syria
+iraq|Babylon|Babylon Iraq
+palestine|Church of the Nativity, Bethlehem|Bethlehem Palestine
+yemen|Old City of Sana'a|Sanaa old city Yemen
+somalia|Laas Geel rock art|Laas Geel
+djibouti|Lake Abbe chimneys|Lake Abbe Djibouti
+comoros|Mount Karthala|Comoros island
+bahrain|Bahrain World Trade Center|Manama skyline
+mauritania|The iron-ore train|Mauritania train desert
+sudan|Jebel Barkal|Jebel Barkal
