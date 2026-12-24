@@ -2,8 +2,9 @@
 
     python tools/build_tourism.py <cache-dir>
 
-Inputs beside this file: sites.txt, intros.txt, curated.json (hand-picked lead photos
-and one-line hooks) and overrides.json (photos to leave out, replacement texts).
+Inputs beside this file: sites.txt, intros.txt, curated.json (hand-picked lead photos),
+overrides.json (photos to leave out, replacement names and texts), copy/<country>.txt (the
+travel copy, "name|headline|text|headline_ar|text_ar") and reels.json (hand-picked 4K clips).
 """
 import json, os, re, sys, unicodedata
 from fetch_tourism import read_sites, HERE
@@ -16,10 +17,9 @@ maybe = lambda name, default: load(CACHE, name) if os.path.exists(os.path.join(C
 
 en, ar, info = load(CACHE, 'en.json'), load(CACHE, 'ar.json'), load(CACHE, 'info.json')
 searched = maybe('search.json', {})
-playable = maybe('clips.json', {})
 curated = load(HERE, 'curated.json')
 over = load(HERE, 'overrides.json') if os.path.exists(os.path.join(HERE, 'overrides.json')) else {}
-catalog = load(ROOT, 'media-catalog', 'catalog.json')['countries']
+reels = load(HERE, 'reels.json')
 
 BAD_NAME = re.compile(r'map|plan\b|flag|coat of|emblem|logo|seal\b|stamp|banknote|coin|diagram|chart|drawing|engraving|'
                       r'painting|lithograph|postcard|satellite|iss0|nasa|sentinel|landsat|portrait|president|minister|'
@@ -149,27 +149,15 @@ def photos(title, page, used, want):
     return out
 
 
-def clips(country):
-    out = []
-    for v in catalog.get(country, {}).get('videos', {}).get('wikimedia_commons', []):
-        dur = v.get('duration_s') or 0
-        name = v['id'][5:]
-        if (name in over.get('clips', {}).values() and 3 <= dur <= 120 and source(name)
-                and FREE.match(v.get('licence', ''))):
-            out.append(v)
+def travel_copy(country):
+    path = os.path.join(HERE, 'copy', country + '.txt')
+    out = {}
+    if os.path.exists(path):
+        for line in open(path, encoding='utf-8'):
+            if line.strip():
+                name, h_en, d_en, h_ar, d_ar = line.rstrip('\n').split('|')
+                out[name] = {'h': [h_en, h_ar], 'd': [d_en, d_ar]}
     return out
-
-
-def source(name):
-    """A version of the clip that browsers play: WebM up to 720 high, the largest available."""
-    found = [d for d in playable.get(name, {}).get('v', []) if 'webm' in d['type'] and 200 <= d['h'] <= 720]
-    return max(found, key=lambda d: d['h'])['src'].split('?')[0] if found else ''
-
-
-def clip_of(v):
-    name = v['id'][5:]
-    return {'src': source(name), 'poster': re.sub(r'/\d+px-', '/960px-', v['thumb'].split('?')[0]), 'd': round(v['duration_s']),
-            'f': name, 'a': author(playable[name]['a']), 'l': v['licence'], 'lu': web(v.get('licence_url'))}
 
 
 def intros():
@@ -188,7 +176,7 @@ def main():
     words, sites, out, report = intros(), read_sites(), {}, []
     wanted = []
     for country in dict.fromkeys(s[0] for s in sites):
-        used, items, pool = set(), [], clips(country)
+        used, items, copy = set(), [], travel_copy(country)
         cards = curated.get(country, [])
         mine = [s for s in sites if s[0] == country]
         # hand-picked leads first, so no other site borrows them
@@ -207,6 +195,9 @@ def main():
                 name = over['name'][title]
             text = over.get('text', {}).get(title) or [lead_text(page.get('extract', ''), 'en'),
                                                        lead_text(ar.get(arabic, ''), 'ar')]
+            written = copy.pop(name[0], None)
+            if written:
+                text = written['d']
             gallery = photos(title, page, used, 3 if card else 4)
             if card:
                 gallery = [{**{k: card[k] for k in ('u', 'w', 'f', 'a', 'l')}, 'lu': web(card['lu'])}] + gallery
@@ -219,23 +210,25 @@ def main():
             item = {'k': kind, 'n': name, 'd': text, 'g': gallery}
             if card:
                 item['h'] = card['d']
-            if title in over.get('text', {}):
+            if written:
+                item['h'], item['own'] = written['h'], 1
+            elif title in over.get('text', {}):
                 item['own'] = 1
+            if not written:
+                report.append(f'{country}: no travel copy for {name[0]}')
             if page.get('coord'):
                 item['c'] = [round(x, 4) for x in page['coord'][0]]
             if page.get('title'):
                 item['s'] = [page['title'], arabic]
-            # clips are chosen by hand: matching on names alone picks up unrelated footage
-            pick = over.get('clips', {}).get(f'{country}/{name[0]}')
-            for v in pool:
-                if v['id'][5:] == pick:
-                    item['v'] = clip_of(v)
-                    break
             items.append(item)
-        kinds = [k for k in ORDER if any(i['k'] == k for i in items)]
+        report += [f'{country}: copy for unknown place {n}' for n in copy]
+        films = [{k: v for k, v in r.items() if k not in ('c', 'id')} for r in reels if r['c'] == country]
+        kinds = [k for k in ORDER if any(i['k'] == k for i in items) or any(f['k'] == k for f in films)]
         missing = [k for k in kinds if k not in words.get(country, {})]
         assert not missing, (country, missing)
         out[country] = {'intro': {k: words[country][k] for k in kinds}, 'sites': items}
+        if films:
+            out[country]['reels'] = films
     os.makedirs(os.path.join(ROOT, 'src', 'tourism'), exist_ok=True)
     for country, data in out.items():
         with open(os.path.join(ROOT, 'src', 'tourism', country + '.json'), 'w', encoding='utf-8', newline='\n') as f:
@@ -243,7 +236,7 @@ def main():
     json.dump(wanted, open(os.path.join(CACHE, 'wanted.json'), 'w', encoding='utf-8'), ensure_ascii=False)
     all_items = [i for d in out.values() for i in d['sites']]
     print(len(out), 'countries,', len(all_items), 'sites,', sum(len(i['g']) for i in all_items), 'photos,',
-          sum('v' in i for i in all_items), 'clips')
+          sum(len(d.get('reels', [])) for d in out.values()), 'clips')
     print('\n'.join(report))
     print('few photos:', [f"{c}:{i['n'][0]}({len(i['g'])})" for c, d in out.items() for i in d['sites'] if len(i['g']) < 3])
 

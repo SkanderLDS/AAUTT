@@ -1,28 +1,28 @@
 {
  "intro": {
   "cul": [
-   "A pastoral culture built around the camel, and the heritage of its museums and highland towns.",
-   "ثقافة رعوية محورها الإبل، وتراث تحفظه المتاحف والبلدات الجبلية."
+   "A nation of poets and herders with stories to share.",
+   "أمة شعراء ورعاة لديها ما ترويه."
   ],
   "rel": [
-   "Mogadishu's medieval mosques are among the oldest in East Africa.",
-   "مساجد مقديشو التاريخية من أقدم مساجد شرق أفريقيا."
+   "Some of the oldest places of prayer in East Africa.",
+   "من أقدم أماكن الصلاة في شرق إفريقيا."
   ],
   "arc": [
-   "Vivid rock paintings at Laas Geel and Dhambalin, and the Dervish forts of Taleh.",
-   "رسوم صخرية زاهية في لاس جيل ودامبالين وحصون تليح."
+   "Some of Africa's most vivid rock paintings.",
+   "من أزهى الرسوم الصخرية في إفريقيا."
   ],
   "sea": [
-   "The longest coastline on mainland Africa, from Lido Beach to Berbera and Kismayo.",
-   "أطول ساحل في البر الأفريقي، من شاطئ ليدو إلى بربرة وكسمايو."
+   "Endless beaches on two seas.",
+   "شواطئ بلا نهاية على بحرين."
   ],
   "nat": [
-   "Cool green mountain ranges rising above the Gulf of Aden.",
-   "سلاسل جبلية خضراء معتدلة ترتفع فوق خليج عدن."
+   "Green mountains few travellers have ever seen.",
+   "جبال خضراء قلّما رآها مسافر."
   ],
   "urb": [
-   "Mogadishu, Hargeisa and the historic port of Zeila.",
-   "مقديشو وهرجيسا وميناء زيلع التاريخي."
+   "Ocean capital, highland markets and an ancient harbour.",
+   "عاصمة على المحيط وأسواق مرتفعات وميناء عتيق."
   ]
  },
  "sites": [
@@ -33,8 +33,8 @@
     "ثقافة الإبل"
    ],
    "d": [
-    "Camels are at the heart of Somali pastoral life. The country keeps one of the largest camel herds in the world: they give milk, carry homes and water across the dry interior, and appear in poetry, marriage customs and family wealth.",
-    "الإبل في قلب الحياة الرعوية الصومالية. تملك البلاد واحداً من أكبر قطعان الإبل في العالم، فهي تمنح الحليب وتحمل البيوت والماء عبر الأراضي الجافة، وتحضر في الشعر وعادات الزواج وثروة العائلة."
+    "Poetry, milk and long journeys: discover the herding life at the soul of Somalia.",
+    "شعر وحليب ورحلات طويلة: اكتشف حياة الرعي التي هي روح الصومال."
    ],
    "g": [
     {
@@ -55,8 +55,8 @@
     }
    ],
    "h": [
-    "Somalia has one of the largest camel herds in the world, and poetry celebrates them.",
-    "يملك الصومال واحدًا من أكبر قطعان الإبل في العالم، ويتغنّى الشعر بها."
+    "A culture that walks beside the camel",
+    "ثقافة تمشي إلى جوار الإبل"
    ],
    "own": 1,
    "s": [
@@ -71,8 +71,8 @@
     "المتحف الوطني الصومالي"
    ],
    "d": [
-    "The National Museum of Somalia (Matxafka Qaranka Soomaaliya) is a national museum in Mogadishu, the capital of Somalia. It was originally established in 1933 by the colonial authorities of Italian Somaliland. The museum is housed in a four-story building and holds a number of important historical artifacts, including ancient coins, traditional artwork, weaponry, and pottery. Its reopening is considered a significant milestone in the revival of Somali cultural heritage after decades of conflict.",
-    "المتحف الوطني الصومالي هو المتحف الوطني الصومالي، يقع في العاصمة الصومالية مقديشو. أسسته السلطات الاستعمارية في أرض الصومال الإيطالية في عام 1933، وتم إغلاقه في عام 1991 وأعيد فتحه لاحقًا. ويضم حاليًا عدة قطع أثرية تاريخية هامة، أُعيد ترميم المتحف في سبتمبر 2019 بعد أن تعرض للتدمير قبل 30 عامًا."
+    "Reopened in Mogadishu to share the objects and stories of the nation.",
+    "أعيد فتحه في مقديشو ليروي حكايات البلاد ومقتنياتها."
    ],
    "g": [
     {
@@ -92,6 +92,11 @@
      "lu": ""
     }
    ],
+   "h": [
+    "A heritage brought back to light",
+    "تراث يعود إلى النور"
+   ],
+   "own": 1,
    "c": [
     2.043,
     45.3372
@@ -108,8 +113,8 @@
     "شيخ"
    ],
    "d": [
-    "Sheikh, is a town in central Somaliland. It is associated with one of the largest remains of a medieval settlement in Horn of Africa that formed part of a wider network of inland and coastal trade centres linking the region to Red Sea and Indian Ocean commerce. Sheikh is believed to have been established during the late medieval period, likely between the 13th and 15th centuries, when long-distance trade across the Horn of Africa was at its height. Sheikh is the capital of the Sheikh district in the region/province Sahil.",
-    "شيخ هي بلدة تقع في وسط أرض الصومال. وترتبط بأحد أكبر بقايا المستوطنات القروسطية في القرن الإفريقي، والتي شكّلت جزءًا من شبكة أوسع من مراكز التجارة الداخلية والساحلية التي ربطت المنطقة بتجارة البحر الأحمر والمحيط الهندي. ويُعتقد أن شيخ أُسست خلال أواخر العصور الوسطى، على الأرجح بين القرنين الثالث عشر والخامس عشر، عندما بلغت التجارة بعيدة المدى في القرن الإفريقي ذروتها. وتُعد شيخ عاصمة مديرية شيخ التابعة لمنطقة ساحل. وتقع على ارتفاع 1,430 متر (4,690 قدم) في جبال غوليس، تقريبًا في منتصف الطريق بين: بربرة الواقعة على ساحل خليج عدن، على بعد نحو 71كم."
+    "Mountain air and the remains of a medieval settlement.",
+    "هواء جبلي وبقايا مستوطنة من العصور الوسطى."
    ],
    "g": [
     {
@@ -137,6 +142,11 @@
      "lu": ""
     }
    ],
+   "h": [
+    "A cool highland town with old stones",
+    "بلدة مرتفعات منعشة بحجارة عتيقة"
+   ],
+   "own": 1,
    "c": [
     9.9292,
     45.1917
@@ -153,8 +163,8 @@
     "مسجد الأربعة ركون"
    ],
    "d": [
-    "The Arba'a Rukun Mosque, also known as Arba Rucun, is a mosque in the Shangani medieval district of Mogadishu, Banaadir, Somalia.",
-    "مسجد الأربعة ركون ويسمى أيضا مسجد الركون الأربعة هو هو مسجد يقع في حي شنغاني في مقديشو عاصمة الصومال."
+    "A quiet treasure in Mogadishu's old Shangani quarter.",
+    "كنز هادئ في حي شنغاني العتيق بمقديشو."
    ],
    "g": [
     {
@@ -166,6 +176,11 @@
      "lu": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
     }
    ],
+   "h": [
+    "A thirteenth-century sanctuary by the sea",
+    "مسجد من القرن الثالث عشر قرب البحر"
+   ],
+   "own": 1,
    "c": [
     2.035,
     45.3425
@@ -182,8 +197,8 @@
     "مسجد القبلتين"
    ],
    "d": [
-    "The Masjid al-Qiblatayn is a former mosque, in a partial ruinous state, located in Zeila, in the western Awdal region of Somaliland, in northern Somalia. The name of the mosque reflects the belief that it was once aligned to both Mecca and Jerusalem.",
-    "مسجد القبلتين يقع المسجد في مدينة وميناء زيلع، والتي تقع في منطقة أودال الغربية في أرض الصومال."
+    "Its weathered walls recall the very first days of Islam in Africa.",
+    "جدرانه العتيقة تستعيد أيام الإسلام الأولى في إفريقيا."
    ],
    "g": [
     {
@@ -195,6 +210,11 @@
      "lu": "https://creativecommons.org/licenses/by/2.0"
     }
    ],
+   "h": [
+    "A mosque with two prayer niches",
+    "مسجد بمحرابين"
+   ],
+   "own": 1,
    "c": [
     11.3539,
     43.4739
@@ -211,8 +231,8 @@
     "رسوم لاس جيل الصخرية"
    ],
    "d": [
-    "Laas Geel, also spelled Laas Gaal, are cave formations on the rural outskirts of Hargeisa, Somaliland, situated in the Maroodi Jeex region of the country. They contain some of the earliest known cave paintings of domesticated African aurochs (Bos primigenius africanus) in the Horn of Africa. Laas Geel's rock art is estimated to be approximately 5,500 to 4,500 years old.",
-    "لاَس غِيل هي مجموعة من الكهوف والصخريات تقع في المناطق الريفية القريبة من هرجيسا في شمال غربي الصومال، وهي تشتهر برسوماتها الجدارية القبتاريخية."
+    "Cattle and herders in red, orange and white, thousands of years old.",
+    "أبقار ورعاة بالأحمر والبرتقالي والأبيض عمرها آلاف السنين."
    ],
    "g": [
     {
@@ -249,9 +269,10 @@
     }
    ],
    "h": [
-    "Vivid cattle and figures painted thousands of years ago in rock shelters near Hargeisa.",
-    "أبقار وأشكال بألوان زاهية رُسمت قبل آلاف السنين في ملاجئ صخرية قرب هرجيسا."
+    "Paintings as fresh as yesterday",
+    "رسوم كأنها رسمت أمس"
    ],
+   "own": 1,
    "c": [
     9.7809,
     44.4436
@@ -268,8 +289,8 @@
     "شواطئ المحيط الهندي"
    ],
    "d": [
-    "",
-    ""
+    "White sand and warm surf stretching further than the eye can see.",
+    "رمال بيضاء وموج دافئ على مد البصر."
    ],
    "g": [
     {
@@ -282,9 +303,10 @@
     }
    ],
    "h": [
-    "One of Africa's longest coastlines, with white sand from Mogadishu to Kismayo.",
-    "من أطول سواحل إفريقيا، برمال بيضاء من مقديشو إلى كيسمايو."
-   ]
+    "The longest coastline on mainland Africa",
+    "أطول ساحل في بر إفريقيا"
+   ],
+   "own": 1
   },
   {
    "k": "sea",
@@ -293,8 +315,8 @@
     "بربرة"
    ],
    "d": [
-    "Berbera is a historic port on the Gulf of Aden and one of the main harbours of northern Somalia. Its old town keeps houses and mosques from the Ottoman period, and long sandy beaches stretch along the coast.",
-    "بربرة ميناء تاريخي على خليج عدن وأحد أهم موانئ شمال الصومال. تحتفظ مدينتها القديمة ببيوت ومساجد من العهد العثماني، وتمتد على ساحلها شواطئ رملية طويلة."
+    "Ottoman-era houses and empty sands on the Gulf of Aden.",
+    "بيوت من العهد العثماني ورمال خالية على خليج عدن."
    ],
    "g": [
     {
@@ -330,6 +352,10 @@
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    ],
+   "h": [
+    "Old port, long beaches",
+    "ميناء عتيق وشواطئ طويلة"
+   ],
    "own": 1,
    "c": [
     10.4356,
@@ -338,16 +364,7 @@
    "s": [
     "Berbera",
     "بربرة (الصومال)"
-   ],
-   "v": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/cb/Berbera-cityscape-morning.ogv/Berbera-cityscape-morning.ogv.480p.vp9.webm",
-    "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Berbera-cityscape-morning.ogv/960px-Berbera-cityscape-morning.ogv.jpg",
-    "d": 44,
-    "f": "Berbera-cityscape-morning.ogv",
-    "a": "Brian Dell",
-    "l": "CC0",
-    "lu": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
-   }
+   ]
   },
   {
    "k": "nat",
@@ -356,8 +373,8 @@
     "جبال كل ميدو"
    ],
    "d": [
-    "Cal Madow is a mountain range in Somaliland and Puntland. It stretches across the area of Sanaag all the way to western Bari. Its peak sits at almost 2,500 m (8,200 ft) in Shimbiris, northwest of Erigavo. Cal Madow was a tourist destination in the late 1980s. The local population of the Sanaag region is primarily responsible for preserving the habitat, which continues to face the risk of deforestation.",
-    "علمدو هي سلسلة جبال في الصومال، تمتد من مدينة عيرجابو بمحافظة سناج إلى محافظة باري شمال الصومال، و تصل قمة شيمبيريس الواقعة جنوب عيرجابو والتي أعلى نقطة في جبال علمدو إلى حوالي 2,500 م (8,200 قدم)، كانت جبال علمدو مقصدًا سياحيًا منذ أواخر الثمانينيات."
+    "Cool green heights rich in birds and rare plants.",
+    "مرتفعات خضراء منعشة غنية بالطيور والنباتات النادرة."
    ],
    "g": [
     {
@@ -370,9 +387,10 @@
     }
    ],
    "h": [
-    "Misty forests and frankincense trees above the Gulf of Aden.",
-    "غابات يلفها الضباب وأشجار اللبان فوق خليج عدن."
+    "Misty forests above the gulf",
+    "غابات يلفها الضباب فوق الخليج"
    ],
+   "own": 1,
    "c": [
     10.7358,
     47.245
@@ -389,8 +407,8 @@
     "جبال جوليس"
    ],
    "d": [
-    "The Golis Mountains are a mountain range in Somaliland. Also known as Qar Golis, they cut through the Togdheer region, and end near the Gan Libah.",
-    "جبال جوليس أو سلسلة جبال جوليس، هي سلسلة جبال في أرض الصومال. يُعرف أيضًا باسم قار غوليس، تبدأ من توغدير، وتنتهي بالقرب من جان ليباه."
+    "Rugged highlands for travellers who love to walk.",
+    "مرتفعات وعرة لمحبي المشي."
    ],
    "g": [
     {
@@ -402,6 +420,11 @@
      "lu": ""
     }
    ],
+   "h": [
+    "Juniper ridges and wide views",
+    "قمم العرعر والإطلالات الرحبة"
+   ],
+   "own": 1,
    "c": [
     9.8667,
     44.9167
@@ -418,8 +441,8 @@
     "جبل دالو"
    ],
    "d": [
-    "Daallo Mountain is a national park in the eastern Sanaag region of Somaliland. It is a part of the Ogo Mountains. Daallo has historically been inhabited by the ancient ancestors of most of the original Somali tribes.",
-    "جبل دالو هو جبل ومنتزه وطني في منطقة سناج الشرقية في أرض الصومال. وجزء من جبال أوغو. يعد جبل دالو مثالًا رئيسيًا على البرية البكر، وهي غابة كثيفة على جرف من الحجر الجيري والجبس بالقرب من قاعدة جبل شيمبريس التي تعد أعلى قمة في أرض الصومال. دالو تاريخياً يسكنها الأجداد القدامى لمعظم القبائل الصومالية الأصلية.حيث يبلغ عمر بعض الأشجار الموجودة فيه أكثر من 1000 عام. وأيضا العديد من النباتات من المتنزه لها قيمة طبية."
+    "Look down nearly sheer slopes toward the sea.",
+    "أطل من سفوح شبه قائمة نحو البحر."
    ],
    "g": [
     {
@@ -431,6 +454,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    ],
+   "h": [
+    "A forest on a cliff edge",
+    "غابة على حافة الجرف"
+   ],
+   "own": 1,
    "c": [
     10.8,
     47.35
@@ -447,8 +475,8 @@
     "مقديشو"
    ],
    "d": [
-    "Mogadishu, locally known as Xamar or Hamar, is the capital and most populous city of Somalia. The city has served as an important port connecting traders across the Indian Ocean for millennia and has an estimated urban population of 4,126,815. Mogadishu is located in the coastal Banaadir region on the Indian Ocean, which, unlike other Somali regions, is considered a municipality rather than a maamul goboleed (federal state).",
-    "مَقْدَشُو أو مَقْدِيْشُو هي عاصمة الصومال وأكبر مدنه. تقع على الساحل الغربي للمحيط الهندي. كانت مقدشو على مر العصور مركزا تجاريا مهما، وملتقى لطرق الملاحة البحرية كموقع وسط بين شبه القارة الهندية وأوروبا من جهة (قبل شق قناة السويس)، والجزيرة العربية والساحل الإفريقي من جهة أخرى، ويقع بها مطار دولي يسمى مطار آدم عدي الدولي جنوب المدينة."
+    "Ocean light, fresh seafood and a city rebuilding with energy.",
+    "ضوء المحيط وأسماك طازجة ومدينة تنهض بحيوية."
    ],
    "g": [
     {
@@ -484,6 +512,11 @@
      "lu": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
     }
    ],
+   "h": [
+    "The white pearl of the Indian Ocean",
+    "لؤلؤة المحيط الهندي البيضاء"
+   ],
+   "own": 1,
    "c": [
     2.0392,
     45.3419
@@ -491,16 +524,7 @@
    "s": [
     "Mogadishu",
     "مقديشو"
-   ],
-   "v": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/4f/Mogadishu_Beach_2012.webm/Mogadishu_Beach_2012.webm.480p.vp9.webm",
-    "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Mogadishu_Beach_2012.webm/960px-Mogadishu_Beach_2012.webm.jpg",
-    "d": 48,
-    "f": "Mogadishu Beach 2012.webm",
-    "a": "fdgsfg435",
-    "l": "CC BY 3.0",
-    "lu": "https://creativecommons.org/licenses/by/3.0"
-   }
+   ]
   },
   {
    "k": "urb",
@@ -509,8 +533,8 @@
     "هرجيسا"
    ],
    "d": [
-    "Hargeisa is the largest city in the north of Somalia, set in a highland valley about 1,300 metres above sea level. It is a busy trading centre known for its livestock market, and the usual starting point for visits to the Laas Geel rock paintings.",
-    "هرجيسا أكبر مدن شمال الصومال، وتقع في وادٍ مرتفع على نحو 1300 متر فوق سطح البحر. وهي مركز تجاري نشط يشتهر بسوق المواشي، ومنها ينطلق الزوار عادةً إلى رسوم لاس جيل الصخرية."
+    "A lively trading city and the doorway to Laas Geel.",
+    "مدينة تجارية نابضة وبوابة إلى لاس جيل."
    ],
    "g": [
     {
@@ -546,6 +570,10 @@
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    ],
+   "h": [
+    "Markets, camels and highland air",
+    "أسواق وإبل وهواء المرتفعات"
+   ],
    "own": 1,
    "c": [
     9.5611,
@@ -554,16 +582,7 @@
    "s": [
     "Hargeisa",
     "هرجيسا"
-   ],
-   "v": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/0b/Hargeisa.ogv/Hargeisa.ogv.480p.vp9.webm",
-    "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Hargeisa.ogv/960px-Hargeisa.ogv.jpg",
-    "d": 51,
-    "f": "Hargeisa.ogv",
-    "a": "Brian Dell",
-    "l": "CC0",
-    "lu": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
-   }
+   ]
   },
   {
    "k": "urb",
@@ -572,8 +591,8 @@
     "زيلع"
    ],
    "d": [
-    "Zeila, also spelled Zaila or Zayla, is a historical port town in the western Awdal region of Somaliland. In the Middle Ages, the Jewish traveller Benjamin of Tudela identified Zeila with the Biblical location of Havilah. Most modern scholars identify it with the site of Avalites mentioned in the 1st-century Greco-Roman travelogue the Periplus of the Erythraean Sea and in Ptolemy, although this is disputed. The town evolved into an early Islamic center with the arrival of Muslims shortly after the Hijrah.",
-    "زيلع مدينة صومالية تقع في الشمال الغربي على ساحل خليج عدن المقابل لدولة جيبوتي. وقد مر على المدينة الرحالة ابن بطوطة والمقريزي وغيرهم. وكانت مركز سلطنة إيفات."
+    "Coral ruins and islands where caravans met ships.",
+    "أطلال مرجانية وجزر التقت عندها القوافل بالسفن."
    ],
    "g": [
     {
@@ -585,6 +604,11 @@
      "lu": ""
     }
    ],
+   "h": [
+    "A port of ancient sailors",
+    "ميناء البحارة القدامى"
+   ],
+   "own": 1,
    "c": [
     11.3539,
     43.4731

@@ -1,170 +1,170 @@
 == egypt
-cul|Egypt's living culture runs from the painted Nubian villages of the south to the great modern library on Alexandria's shore, with the rock temples of Abu Simbel above Lake Nasser.|تمتد الثقافة المصرية الحية من قرى النوبة الملوّنة في الجنوب إلى مكتبة الإسكندرية الحديثة على ساحل المتوسط، ومعابد أبو سمبل المنحوتة في الصخر فوق بحيرة ناصر.
-rel|A monastery at the foot of Sinai, Coptic churches and some of the great mosques of Cairo stand within one journey of each other.|دير عند سفح جبل سيناء وكنائس قبطية ومساجد من أعظم مساجد القاهرة، تجمعها رحلة واحدة.
-arc|From the pyramids of Giza to Karnak, the Valley of the Kings and the painted ceilings of Dendera, this is archaeology on a monumental scale.|من أهرامات الجيزة إلى الكرنك ووادي الملوك وأسقف دندرة الملوّنة: آثار على مقياس عملاق.
-des|West of the Nile lie chalk formations, palm oases and seas of dunes for overnight safaris.|غرب النيل تشكيلات طباشيرية وواحات نخيل وبحار من الكثبان لرحلات السفاري والمبيت.
-sea|The Red Sea offers coral reefs, marine reserves and warm water all year round.|يقدّم البحر الأحمر شعاباً مرجانية ومحميات بحرية ومياهاً دافئة طوال العام.
-nat|Fossil whales in the desert, the great river and the lake country of Faiyum show Egypt's natural side.|حفريات حيتان في الصحراء والنهر العظيم وبحيرات الفيوم تكشف وجه مصر الطبيعي.
-urb|Walk historic Cairo's monument street, bargain in Khan el-Khalili and feel the sea air in Alexandria.|تجوّل في شارع المعز بالقاهرة التاريخية، وساوم في خان الخليلي، وتنفّس هواء البحر في الإسكندرية.
+cul|Meet an Egypt that sings: Nubian villages in full colour, a great library by the sea and temples saved from the water.|تعرّف على مصر التي تغني: قرى نوبية بكل الألوان، ومكتبة عظيمة على البحر، ومعابد أُنقذت من المياه.
+rel|Pray, reflect or simply wonder, from a monastery beneath Sinai to the minarets of old Cairo.|صلِّ أو تأمل أو اكتفِ بالدهشة، من دير تحت سيناء إلى مآذن القاهرة العتيقة.
+arc|This is the journey you dreamed of as a child: pyramids, painted tombs and halls of giant columns.|هذه رحلة طفولتك التي حلمت بها: أهرامات ومقابر ملونة وأبهاء أعمدة عملاقة.
+des|Leave the city behind for white chalk sculptures, palm oases and nights thick with stars.|دع المدينة خلفك إلى منحوتات الطباشير وواحات النخيل وليالٍ كثيفة النجوم.
+sea|Coral, turtles and winter sunshine are waiting on the Red Sea.|المرجان والسلاحف وشمس الشتاء في انتظارك على البحر الأحمر.
+nat|Sail the Nile, walk among fossil whales and escape to the lakes of Faiyum.|أبحر في النيل، وامشِ بين حيتان متحجرة، واهرب إلى بحيرات الفيوم.
+urb|Streets that never sleep: lantern light, bazaar bargains and Mediterranean air.|شوارع لا تنام: ضوء الفوانيس ومساومات السوق ونسيم المتوسط.
 == tunisia
-cul|Underground homes, a blue-and-white hillside village and one of the world's richest mosaic museums.|بيوت محفورة تحت الأرض وقرية بيضاء وزرقاء على التل ومتحف من أغنى متاحف الفسيفساء في العالم.
-rel|Kairouan's ancient mosque, the Zaytuna in Tunis and Djerba's historic synagogue tell of centuries of faith.|جامع القيروان العتيق وجامع الزيتونة في تونس وكنيس الغريبة في جربة تروي قروناً من الإيمان.
-arc|Carthage, the Roman city of Dougga and the colossal amphitheatre of El Jem.|قرطاج ومدينة دقة الرومانية ومدرّج الجم الهائل.
-des|Mountain oases, a shimmering salt lake and fortified granaries mark the road into the Sahara.|واحات جبلية وشط ملحي متلألئ وقصور لتخزين الحبوب على الطريق إلى الصحراء.
-sea|Island beaches, resort bays and a rocky coral coast along the Mediterranean.|شواطئ جزيرة جربة وخلجان المنتجعات وساحل صخري مرجاني على المتوسط.
-nat|Wetlands alive with migrating birds, cork-oak forests and protected steppe.|أراضٍ رطبة تعج بالطيور المهاجرة وغابات البلوط الفليني وسهوب محمية.
-urb|The souks of the medina of Tunis, the walled city of Sousse and the brick patterns of Tozeur.|أسواق مدينة تونس العتيقة ومدينة سوسة المسوّرة وزخارف الآجر في توزر.
+cul|Blue doors, homes inside the earth and mosaics that stop you mid-step.|أبواب زرقاء وبيوت في باطن الأرض وفسيفساء توقفك في مكانك.
+rel|Centuries of faith side by side, from Kairouan to Djerba.|قرون من الإيمان متجاورة، من القيروان إلى جربة.
+arc|Carthage, Dougga and El Jem: stand where Africa's Roman story was written.|قرطاج ودقة والجم: قف حيث كُتبت قصة إفريقيا الرومانية.
+des|Waterfalls in the rock, a lake of salt and fortresses of golden earth.|شلالات في الصخر وبحيرة ملح وحصون بلون الأرض الذهبي.
+sea|Soft sand and calm blue water, a short flight from almost anywhere in Europe and Arabia.|رمال ناعمة ومياه زرقاء هادئة على مقربة من أوروبا والعالم العربي.
+nat|Flamingos, cork forests and even gazelles on the plain.|نحام وغابات فلين وحتى غزلان في السهول.
+urb|Perfume souks, sea ramparts and palm-cooled old quarters.|أسواق العطر وأسوار البحر وأحياء عتيقة يلطفها النخيل.
 == morocco
-cul|Blue lanes in the Rif, storytellers in Marrakesh's great square and the earthen ksar of Ait Benhaddou.|أزقة زرقاء في الريف وحكواتيون في ساحة مراكش الكبرى وقصر أيت بن حدو الطيني.
-rel|A minaret over the Atlantic, the venerable Qarawiyyin of Fez and the Koutoubia of Marrakesh.|مئذنة تطل على الأطلسي وجامع القرويين العريق بفاس وجامع الكتبية بمراكش.
-arc|Roman mosaics at Volubilis, the garden ruins of Chellah and ancient Lixus.|فسيفساء وليلي الرومانية وأطلال شالة بين الحدائق ومدينة ليكسوس القديمة.
-des|Camel treks at Erg Chebbi, the edge of the Sahara at M'Hamid and the long Draa valley.|رحلات الإبل في عرق الشبي وبوابة الصحراء في امحاميد الغزلان ووادي درعة الطويل.
-sea|Windy Essaouira, the wide bay of Agadir and the lagoon of Dakhla.|الصويرة ورياحها وخليج أكادير الواسع وبحيرة الداخلة الشاطئية.
-nat|Waterfalls, the highest peak of the Atlas and deep limestone gorges.|شلالات وأعلى قمة في الأطلس ومضايق جيرية عميقة.
-urb|The old city of Fez, the souks of Marrakesh and the capital, Rabat.|فاس البالي وأسواق مراكش والعاصمة الرباط.
+cul|Colour, rhythm and hospitality: the Morocco that stays with you long after the flight home.|ألوان وإيقاع وكرم: المغرب الذي يبقى معك طويلاً بعد العودة.
+rel|From a mosque above the waves to the ancient halls of Fez.|من مسجد فوق الأمواج إلى قاعات فاس العتيقة.
+arc|Roman mosaics under open sky and stork-crowned ruins.|فسيفساء رومانية تحت السماء وأطلال تتوجها اللقالق.
+des|Camels, campfires and dunes that turn orange at dawn.|جمال ونيران مخيمات وكثبان تتورد عند الفجر.
+sea|Atlantic breezes, fortified ports and golden bays.|نسيم الأطلسي وموانئ محصنة وخلجان ذهبية.
+nat|Rainbow waterfalls, a 4,000-metre summit and canyon walls that touch the sky.|شلالات قوس قزح وقمة تتجاوز أربعة آلاف متر وجدران أودية تعانق السماء.
+urb|Get wonderfully lost in medinas that have traded for a thousand years.|تُه أجمل التيه في مدن عتيقة تتاجر منذ ألف عام.
 == algeria
-cul|The ksour of the M'Zab valley, a great museum of Saharan and ancient art and a Hammadid fortress city.|قصور وادي ميزاب ومتحف باردو بالعاصمة ومدينة قلعة بني حماد.
-rel|The Great Mosque of Algiers, the basilica above its bay and the historic mosque of Tlemcen.|جامع الجزائر الأعظم وكنيسة السيدة الإفريقية المطلة على الخليج وجامع تلمسان الكبير.
-arc|Three remarkable Roman sites: Timgad's grid, mountain-framed Djemila and seaside Tipasa.|ثلاثة مواقع رومانية لافتة: تيمقاد وجميلة بين الجبال وتيبازة على البحر.
-des|Prehistoric rock art in the Tassili, the dunes of Taghit and the red town of Timimoun.|رسوم صخرية من عصور ما قبل التاريخ في الطاسيلي وكثبان تاغيت ومدينة تيميمون الحمراء.
-sea|Cliffs and coves at Gouraya, the port city of Oran and the wild coast of El Kala.|منحدرات وخلجان قورايا ومدينة وهران الساحلية وساحل القالة البري.
-nat|Snowy Kabylie peaks, cedar forests at Chrea and the volcanic Hoggar.|قمم جرجرة المثلجة وغابات الأرز في الشريعة وجبال الهقار البركانية.
-urb|The Casbah of Algiers, the bridges of Constantine and Andalusian Tlemcen.|قصبة الجزائر وجسور قسنطينة وتلمسان ذات الطابع الأندلسي.
+cul|A vast country waiting to be discovered, warm in welcome and rich in craft.|بلد شاسع ينتظر من يكتشفه، دافئ الترحيب غني الصنعة.
+rel|Great prayer halls and a basilica that watches the sea.|قاعات صلاة عظيمة وكنيسة تحرس البحر.
+arc|Walk Roman cities almost without a crowd.|تجول في مدن رومانية تكاد تكون لك وحدك.
+des|The Sahara at its most magnificent: painted rocks, red oases and endless dunes.|الصحراء في أبهى صورها: صخور مرسومة وواحات حمراء وكثبان لا تنتهي.
+sea|A long, green Mediterranean coast that few travellers know.|ساحل متوسطي أخضر طويل لا يعرفه كثيرون.
+nat|Snow, cedar forests and black volcanic peaks in one country.|ثلج وغابات أرز وقمم بركانية سوداء في بلد واحد.
+urb|White stairways, soaring bridges and Andalusian grace.|أدراج بيضاء وجسور معلقة ورقة أندلسية.
 == libya
-cul|The covered lanes of Ghadames, a fortified granary at Nalut and Tripoli's Red Castle.|أزقة غدامس المسقوفة وقصر نالوت لتخزين الحبوب والسرايا الحمراء في طرابلس.
-rel|Ottoman mosques of old Tripoli and the many-domed Atiq Mosque of Awjila.|مساجد طرابلس العثمانية ومسجد أوجلة العتيق بقبابه الكثيرة.
-arc|Leptis Magna, Sabratha and Cyrene rank among the finest classical sites of the Mediterranean.|لبدة الكبرى وصبراتة وقورينا من أروع المواقع الكلاسيكية على المتوسط.
-des|Lakes among dunes, rock art in the Acacus and the lost capital of the Garamantes.|بحيرات بين الكثبان ونقوش صخرية في أكاكوس وعاصمة الجرمنتيين القديمة.
-sea|Ancient harbours at Apollonia and Ptolemais on a long Mediterranean shore.|موانئ أثرية في أبولونيا وطلميثة على ساحل متوسطي طويل.
-nat|A volcano crater with coloured lakes, the Green Mountain and the Nafusa highlands.|فوهة بركانية ببحيرات ملوّنة والجبل الأخضر ومرتفعات نفوسة.
-urb|Tripoli, Benghazi and the old oasis town of Ghat.|طرابلس وبنغازي ومدينة غات الواحية القديمة.
+cul|Desert architecture and museum treasures still waiting for their audience.|عمارة صحراوية وكنوز متاحف ما زالت تنتظر زوارها.
+rel|Quiet prayer halls, fine tiles and domes of earth.|مصليات هادئة وزليج بديع وقباب من طين.
+arc|Some of the most complete classical cities anywhere, facing the sea.|من أكمل المدن الكلاسيكية في العالم وهي تواجه البحر.
+des|Blue lakes, painted cliffs and the silence of the Fezzan.|بحيرات زرقاء وجروف مرسومة وسكون فزان.
+sea|Ancient ports where columns still meet the waves.|موانئ عتيقة ما زالت أعمدتها تلاقي الموج.
+nat|A black volcano, a green mountain and villages on the heights.|بركان أسود وجبل أخضر وقرى على المرتفعات.
+urb|Sea fronts, old souks and Tuareg lanes.|واجهات بحرية وأسواق عتيقة وأزقة طارقية.
 == sudan
-cul|Coral-stone Suakin, the National Museum in Khartoum and the Nubian heritage of the Nile.|سواكن المبنية بالحجر المرجاني والمتحف القومي بالخرطوم وتراث النوبة على النيل.
-rel|Omdurman's Sufi life and Mahdist landmarks, and the old Nubian capital of Dongola.|الحياة الصوفية ومعالم المهدية في أم درمان، ودنقلا العجوز عاصمة النوبة القديمة.
-arc|The pyramids of Meroe, sacred Jebel Barkal, Kerma and the temples of Naqa.|أهرامات مروي وجبل البركل المقدس وكرمة ومعابد النقعة.
-des|The Bayuda and Nubian deserts, crossed by ancient caravan routes.|صحراء بيوضة والصحراء النوبية التي عبرتها قوافل التجارة القديمة.
-sea|Coral atolls and clear diving waters off Port Sudan.|حِلَق مرجانية ومياه صافية للغوص قبالة بورتسودان.
-nat|The volcanic massif of Jebel Marra and the wildlife of Dinder.|كتلة جبل مرة البركانية والحياة البرية في الدندر.
-urb|Khartoum at the meeting of the two Niles, and Kassala below its granite peaks.|الخرطوم عند ملتقى النيلين، وكسلا تحت جبال التاكا الجرانيتية.
+cul|Legendary hospitality and the living heritage of the Nile.|كرم ضيافة مشهود وتراث النيل الحي.
+rel|Drums at dusk and the domed memory of old Nubia.|طبول الغروب وذاكرة النوبة تحت القباب.
+arc|Pyramids and temples where you may be the only visitor.|أهرامات ومعابد قد تكون فيها الزائر الوحيد.
+des|Real expedition country between the river and the sea.|بلاد الرحلات الحقيقية بين النهر والبحر.
+sea|Pristine reefs for those who dive beyond the crowds.|شعاب بكر لمن يغوص بعيداً عن الزحام.
+nat|Green volcanic heights rising from the plains.|مرتفعات بركانية خضراء تنهض من السهول.
+urb|Where two Niles meet and coffee is poured beneath granite peaks.|حيث يلتقي النيلان وتُسكب القهوة تحت قمم الغرانيت.
 == mauritania
-cul|The ancient caravan towns of Oualata, Tichitt and their painted doorways and libraries.|مدن القوافل العتيقة ولاتة وتيشيت بأبوابها المزخرفة ومكتباتها.
-rel|The old mosque of Chinguetti, a symbol of the country's Islamic learning.|مسجد شنقيط العتيق رمز العلم الإسلامي في البلاد.
-arc|Ruins of the trans-Saharan trade: Ouadane, Koumbi Saleh and Aoudaghost.|أطلال تجارة القوافل عبر الصحراء: وادان وكمبي صالح وأودغست.
-des|The long iron-ore train, the Adrar plateau and the palm oasis of Terjit.|قطار خام الحديد الطويل وهضبة آدرار وواحة ترجيت.
-sea|A vast bird sanctuary where desert meets ocean, and the fishing port of Nouadhibou.|محمية طيور شاسعة حيث تلتقي الصحراء بالمحيط، وميناء نواذيبو.
-nat|The Richat Structure, river wetlands at Diawling and the monolith of Ben Amera.|قلب الريشات وأراضي دياولينغ الرطبة وصخرة بن عميرة العملاقة.
-urb|Nouakchott and the old market town of Atar.|نواكشوط ومدينة أطار التجارية.
+cul|Painted doors and family libraries at the edge of the sand.|أبواب مرسومة ومكتبات عائلية على حافة الرمل.
+rel|The desert city where learning was a way of life.|المدينة الصحراوية التي كان العلم فيها أسلوب حياة.
+arc|Follow the trails of the gold and salt caravans.|اتبع دروب قوافل الذهب والملح.
+des|Ride into the Adrar: canyons, oases and a legendary train.|انطلق إلى آدرار: أخاديد وواحات وقطار أسطوري.
+sea|Clouds of birds and fishermen's boats on a wild Atlantic shore.|أسراب الطيور وقوارب الصيادين على ساحل أطلسي بري.
+nat|See the Eye of the Sahara, one of Earth's great wonders.|شاهد عين الصحراء، إحدى عجائب الأرض.
+urb|Market colour and the daily drama of the fishing beach.|ألوان الأسواق ومشهد شاطئ الصيد اليومي.
 == somalia
-cul|A pastoral culture built around the camel, and the heritage of its museums and highland towns.|ثقافة رعوية محورها الإبل، وتراث تحفظه المتاحف والبلدات الجبلية.
-rel|Mogadishu's medieval mosques are among the oldest in East Africa.|مساجد مقديشو التاريخية من أقدم مساجد شرق أفريقيا.
-arc|Vivid rock paintings at Laas Geel and Dhambalin, and the Dervish forts of Taleh.|رسوم صخرية زاهية في لاس جيل ودامبالين وحصون تليح.
-nat|Cool green mountain ranges rising above the Gulf of Aden.|سلاسل جبلية خضراء معتدلة ترتفع فوق خليج عدن.
-sea|The longest coastline on mainland Africa, from Lido Beach to Berbera and Kismayo.|أطول ساحل في البر الأفريقي، من شاطئ ليدو إلى بربرة وكسمايو.
-urb|Mogadishu, Hargeisa and the historic port of Zeila.|مقديشو وهرجيسا وميناء زيلع التاريخي.
+cul|A nation of poets and herders with stories to share.|أمة شعراء ورعاة لديها ما ترويه.
+rel|Some of the oldest places of prayer in East Africa.|من أقدم أماكن الصلاة في شرق إفريقيا.
+arc|Some of Africa's most vivid rock paintings.|من أزهى الرسوم الصخرية في إفريقيا.
+nat|Green mountains few travellers have ever seen.|جبال خضراء قلّما رآها مسافر.
+sea|Endless beaches on two seas.|شواطئ بلا نهاية على بحرين.
+urb|Ocean capital, highland markets and an ancient harbour.|عاصمة على المحيط وأسواق مرتفعات وميناء عتيق.
 == djibouti
-cul|Afar traditions and the old ports of Tadjoura and Obock.|تقاليد العفر وميناءا تاجورة وأوبوك العتيقان.
-rel|The Hamoudi Mosque is the landmark of the capital's old quarter.|مسجد حمودي هو معلم الحي القديم في العاصمة.
-des|Flat plains of cracked earth at Grand Bara.|سهول منبسطة من الأرض المتشققة في البارا الكبرى.
-nat|Lake Assal's salt shores, the chimneys of Lake Abbe and the green Goda mountains.|شواطئ الملح في بحيرة عسل ومداخن بحيرة أبي وجبال غودا الخضراء.
-sea|Reefs and islands of the Gulf of Tadjoura.|شعاب وجزر خليج تاجورة.
-urb|Djibouti City and the southern town of Ali Sabieh.|مدينة جيبوتي وبلدة علي صبيح الجنوبية.
+cul|Nomad hospitality and sleepy white ports.|كرم البدو وموانئ بيضاء هادئة.
+rel|The graceful minaret at the heart of the capital.|المئذنة الرشيقة في قلب العاصمة.
+des|A horizon as flat and wide as the sea.|أفق منبسط رحب كالبحر.
+nat|Some of the most otherworldly scenery on the planet.|من أغرب مشاهد الكوكب وأبهرها.
+sea|Swim in warm coral waters, with whale sharks visiting in winter.|اسبح في مياه مرجانية دافئة يزورها القرش الحوت شتاءً.
+urb|A port city where Africa greets Arabia.|مدينة ميناء تلتقي فيها إفريقيا بالجزيرة العربية.
 == comoros
-cul|Swahili-Arab medinas on Anjouan and the national museum in Moroni.|مدن عتيقة بطابع سواحلي عربي في أنجوان والمتحف الوطني في موروني.
-rel|The white Old Friday Mosque stands over Moroni's dhow harbour.|مسجد الجمعة العتيق الأبيض يطل على ميناء القوارب في موروني.
-arc|The old sultanate towns of Iconi and Itsandra.|مدينتا إيكوني وإتساندرا من زمن السلطنات.
-nat|An active volcano, forests and giant fruit bats found almost nowhere else.|بركان نشط وغابات وخفافيش فاكهة عملاقة نادرة.
-sea|Turtle beaches and reefs of Moheli, and white sands in the north of Grande Comore.|شواطئ السلاحف وشعاب موهيلي ورمال بيضاء شمال القمر الكبرى.
-urb|Moroni and Fomboni, small island capitals by the sea.|موروني وفومبوني، مدن جزرية صغيرة على البحر.
+cul|The perfumed islands, where Swahili and Arab worlds meet.|جزر العطور حيث يلتقي العالمان السواحلي والعربي.
+rel|White arches above a harbour of wooden boats.|أقواس بيضاء فوق ميناء القوارب الخشبية.
+arc|Sultans' towns wrapped in legend.|بلدات سلاطين تلفها الحكايات.
+nat|A living volcano and forests alive with giant bats.|بركان حي وغابات تعج بالخفافيش العملاقة.
+sea|Turtle beaches and reefs far from the crowds.|شواطئ سلاحف وشعاب بعيدة عن الزحام.
+urb|Small island capitals where nobody hurries.|عواصم جزرية صغيرة لا يستعجل فيها أحد.
 == saudi
-rel|Makkah, the direction of prayer for Muslims, and Madinah, the city of the Prophet, with the mountains and mosques of the earliest days of Islam.|مكة المكرمة قبلة المسلمين، والمدينة المنورة مدينة الرسول، وجبال ومساجد من فجر الإسلام.
-cul|Stone tower villages of Asir, the coral houses of old Jeddah and Diriyah, cradle of the first Saudi state.|قرى الأبراج الحجرية في عسير وبيوت جدة التاريخية المرجانية والدرعية مهد الدولة السعودية الأولى.
-arc|The Nabataean tombs of Hegra and the caravan cities of Faw and Tayma.|مدافن الأنباط في الحِجر ومدن القوافل في الفاو وتيماء.
-des|The Tuwaiq cliffs, the Empty Quarter and the sandstone valleys of AlUla.|جرف طويق والربع الخالي وأودية العلا الرملية.
-sea|The islands and reefs of a long Red Sea coast.|جزر وشعاب ساحل البحر الأحمر الطويل.
-nat|A great crater, the green heights of Asir and the palm oasis of Al-Ahsa.|فوهة الوعبة ومرتفعات عسير الخضراء وواحة الأحساء.
-urb|Riyadh, Jeddah and the rose city of Taif.|الرياض وجدة والطائف مدينة الورد.
+rel|Makkah, the direction of prayer for Muslims, and Madinah, the city of the Prophet: journeys of a lifetime.|مكة المكرمة قبلة المسلمين والمدينة المنورة مدينة الرسول: رحلات العمر.
+cul|Painted towers, coral houses and the birthplace of the state, newly open to the world.|أبراج مزخرفة وبيوت مرجانية ومهد الدولة، مفتوحة للعالم.
+arc|Be among the first to see the carved mountains of AlUla.|كن من أوائل من يرى جبال العُلا المنحوتة.
+des|Cliffs at the edge of the world and dunes without end.|جروف على حافة العالم وكثبان بلا نهاية.
+sea|A Red Sea coast still waiting to be discovered.|ساحل على البحر الأحمر ما زال ينتظر من يكتشفه.
+nat|Volcanic craters, misty highlands and a sea of palms.|فوهات بركانية ومرتفعات ضبابية وبحر من النخيل.
+urb|Cities moving fast, with souqs and sea breeze close by.|مدن متسارعة وأسواقها ونسيم بحرها على مقربة.
 == uae
-cul|Wind-tower quarters of old Dubai, the Louvre Abu Dhabi and the Qasr Al Hosn fort.|أحياء البراجيل في دبي القديمة ومتحف اللوفر أبوظبي وقصر الحصن.
-rel|The white domes of the Sheikh Zayed Grand Mosque and the small old mosque of Al Bidya.|قباب جامع الشيخ زايد الكبير البيضاء ومسجد البدية التاريخي الصغير.
-arc|Bronze Age tombs at Jebel Hafit and Mleiha, and the Al Jahili Fort of Al Ain.|مدافن العصر البرونزي في جبل حفيت ومليحة وقلعة الجاهلي في العين.
-des|High dunes of Liwa at the edge of the Empty Quarter.|كثبان ليوا العالية على أطراف الربع الخالي.
-sea|Island wildlife, cultural beaches and the city shore of Jumeirah.|حياة برية على الجزر وشواطئ السعديات وساحل جميرا.
-nat|The country's highest mountains, Hatta's pools and the oases of Al Ain.|أعلى جبال الدولة وبرك حتا وواحات العين.
-urb|Dubai Creek, the world's tallest tower and the heritage city of Sharjah.|خور دبي وأطول برج في العالم ومدينة الشارقة التراثية.
+cul|World-class art beside lanes that remember the pearl trade.|فن عالمي إلى جوار أزقة تذكر تجارة اللؤلؤ.
+rel|Marble splendour and humble earth, both open to you.|أبهة الرخام وتواضع الطين، وكلاهما يرحب بك.
+arc|Older than you think: tombs and forts beneath the mountains.|أقدم مما تظن: مدافن وحصون تحت الجبال.
+des|Red dunes, oryx and nights of silence.|كثبان حمراء ومها وليالٍ ساكنة.
+sea|Warm water all winter, with islands of wildlife.|مياه دافئة طوال الشتاء وجزر للحياة البرية.
+nat|Mountain roads, jade-coloured water and palm shade.|طرق جبلية وماء بلون اليشم وظلال النخيل.
+urb|The future and the old creek, a short ride apart.|المستقبل والخور العتيق، تفصلهما رحلة قصيرة.
 == qatar
-cul|Desert-rose museum architecture, masterpieces of Islamic art and the Katara cultural village.|متحف على شكل وردة الصحراء وروائع الفن الإسلامي والحي الثقافي كتارا.
-rel|The sandstone State Mosque and the striking Education City Mosque.|جامع الإمام محمد بن عبد الوهاب وجامع المدينة التعليمية بعمارته اللافتة.
-arc|The pearling town of Al Zubarah, rock carvings at Al Jassasiya and old watchtowers.|مدينة الزبارة اللؤلؤية ونقوش الجساسية وأبراج برزان القديمة.
-des|Wind-carved rocks and open desert on the western peninsula.|صخور نحتتها الرياح وبراري مفتوحة في غرب شبه الجزيرة.
-sea|The Inland Sea, The Pearl and quiet northern beaches.|خور العديد وجزيرة اللؤلؤة وشواطئ الشمال الهادئة.
-nat|Mangrove channels and island lagoons for kayaking.|قنوات القرم وبحيرات الجزر للتجديف.
-urb|Souq Waqif, the Corniche skyline and the new city of Lusail.|سوق واقف وأفق الكورنيش ومدينة لوسيل الحديثة.
+cul|Bold museums and a waterfront made for art lovers.|متاحف جريئة وواجهة بحرية لعشاق الفن.
+rel|Serene sandstone and daring modern design.|حجر رملي ساكن وتصميم حديث جريء.
+arc|Pearl ports and mysterious carvings along the northern shore.|موانئ لؤلؤ ونقوش غامضة على الساحل الشمالي.
+des|Sculpted rocks and open horizons an hour from Doha.|صخور منحوتة وآفاق مفتوحة على ساعة من الدوحة.
+sea|Where sand dunes pour into the Gulf.|حيث تنسكب الكثبان في الخليج.
+nat|Paddle quiet mangroves beside herons.|جدّف بين أشجار القرم الهادئة مع البلشون.
+urb|Spiced evenings in the souq and a skyline across the bay.|أمسيات معطرة في السوق وأفق مضيء عبر الخليج.
 == bahrain
-cul|The Pearling Path of Muharraq, the national museum and traditional houses.|طريق اللؤلؤ في المحرق ومتحف البحرين الوطني والبيوت التراثية.
-rel|One of the oldest mosques of the Gulf, the Al Fateh Grand Mosque and a house devoted to the Quran.|من أقدم مساجد الخليج، وجامع الفاتح، ودار مخصصة للقرآن الكريم.
-arc|Ancient Dilmun: its fort mound, burial fields and temples.|دلمون القديمة: قلعتها ومدافنها ومعابدها.
-des|A lone tree that has lived for centuries in open desert, and the island's highest hill.|شجرة وحيدة تعيش منذ قرون في الصحراء، وأعلى تلة في الجزيرة.
-sea|The Hawar Islands, Arad's fort by the water and the Amwaj waterfront.|جزر حوار وقلعة عراد على البحر وواجهة أمواج.
-nat|Wildlife reserve and the mangroves of Tubli Bay.|محمية العرين وأشجار القرم في خليج توبلي.
-urb|The gateway to Manama's souq, its modern towers and old Muharraq.|باب البحرين وسوق المنامة والأبراج الحديثة والمحرق القديمة.
+cul|Pearls, craft and the gentle welcome of an island people.|لؤلؤ وحرف ودفء أهل الجزيرة.
+rel|From early Islam to a great modern dome.|من صدر الإسلام إلى قبة حديثة عظيمة.
+arc|Meet Dilmun, one of the great trading lands of the ancient world.|تعرّف على دلمون، من أعظم أراضي التجارة في العالم القديم.
+des|The mystery of a tree that thrives in the sand.|سر شجرة تزدهر في الرمل.
+sea|Turquoise shallows, island boats and a golden-lit fort.|مياه فيروزية وقوارب جزر وقلعة مضاءة بالذهب.
+nat|Oryx and wading birds a short drive from the city.|مها وطيور خواضة على بعد قليل من المدينة.
+urb|Old gates, sweet shops and towers that harness the wind.|أبواب عتيقة ومحال حلوى وأبراج تسخر الريح.
 == kuwait
-cul|Bedouin weaving at Sadu House, a great cultural centre and a museum of Islamic art.|نسيج السدو في بيت السدو ومركز الشيخ جابر الأحمد الثقافي ومتحف طارق رجب.
-rel|The Grand Mosque, the country's largest place of prayer.|المسجد الكبير أكبر مساجد البلاد.
-arc|Failaka's Bronze Age and Greek remains, the Red Fort of Jahra and ancient Kazma.|آثار جزيرة فيلكا من العصر البرونزي والإغريقي والقصر الأحمر في الجهراء وكاظمة.
-des|The Mutla ridge and the broad Wadi al-Batin.|مرتفعات المطلاع ووادي الباطن العريض.
-sea|Wooden dhows and coral islands.|السفن الخشبية التقليدية والجزر المرجانية.
-nat|Protected wetlands at Jahra and Bubiyan.|أراضٍ رطبة محمية في الجهراء وبوبيان.
-urb|Kuwait Towers, Souq Al-Mubarakiya and the sculpted Al Hamra tower.|أبراج الكويت وسوق المباركية وبرج الحمراء.
+cul|Weaving, calligraphy and a proud seafaring memory.|نسيج وخط وذاكرة بحرية عزيزة.
+rel|Light and calligraphy beneath a soaring dome.|ضوء وخط تحت قبة شاهقة.
+arc|Sail to an island layered with ancient peoples.|أبحر إلى جزيرة تعاقبت عليها أمم قديمة.
+des|The broad valley of Al-Batin at the desert's western edge.|وادي الباطن الفسيح في أقصى غرب الصحراء.
+sea|Wooden dhows and quiet sandy isles.|سفن خشبية وجزر رملية هادئة.
+nat|A stopover for migrating birds in their thousands.|محطة لآلاف الطيور المهاجرة.
+urb|The blue spheres over the Gulf and a souq full of flavour.|الكرات الزرقاء فوق الخليج وسوق عامر بالنكهات.
 == oman
-cul|Nizwa's fort and market, the Royal Opera House and the mud-brick walls of Bahla.|قلعة نزوى وسوقها ودار الأوبرا السلطانية وأسوار بهلاء الطينية.
-rel|The Sultan Qaboos Grand Mosque and the historic shrine of Bibi Maryam at Qalhat.|جامع السلطان قابوس الأكبر وضريح بيبي مريم التاريخي في قلهات.
-arc|Beehive tombs of Bat and the frankincense harbours of Al Baleed and Sumhuram.|مدافن بات ومرافئ اللبان في البليد وسمهرم.
-des|Golden dunes of the Sharqiya Sands and the edge of the Empty Quarter.|رمال الشرقية الذهبية وأطراف الربع الخالي.
-sea|Fjords of Musandam, turtle beaches at Ras al Jinz and the Daymaniyat reefs.|خيران مسندم وشواطئ السلاحف في رأس الجنز وشعاب الديمانيات.
-nat|Turquoise wadis, monsoon-green Salalah and high mountain ranges.|أودية فيروزية وصلالة الخضراء في الخريف وجبال شاهقة.
-urb|Muttrah's corniche and souq, Muscat and the dhow yards of Sur.|كورنيش مطرح وسوقها ومسقط وورش السفن في صور.
+cul|Forts, markets and an unhurried, gracious people.|قلاع وأسواق وشعب كريم على مهل.
+rel|Serenity in Muscat and a lone dome by the sea.|سكينة في مسقط وقبة منفردة على البحر.
+arc|Bronze Age tombs and the harbours of frankincense.|مدافن العصر البرونزي وموانئ اللبان.
+des|Sleep in the dunes and wake to silence.|نم بين الكثبان واستيقظ على السكون.
+sea|Dolphins, fjords and turtles under moonlight.|دلافين وفيوردات وسلاحف تحت ضوء القمر.
+nat|Emerald pools, green monsoon hills and a giant canyon.|برك زمردية وتلال خضراء في الخريف وأخدود عملاق.
+urb|Incense in the souq and boats built as they always were.|بخور في السوق وسفن تُبنى كما كانت دائماً.
 == yemen
-cul|The mud-brick towers of Shibam, the stone town of Thula and historic Zabid.|أبراج شبام الطينية ومدينة ثلا الحجرية وزبيد التاريخية.
-rel|The Great Mosque of Sana'a, the mosque of Queen Arwa and the tall minaret of Tarim.|الجامع الكبير بصنعاء وجامع الملكة أروى ومئذنة المحضار الشاهقة في تريم.
-arc|The kingdom of Saba: the Marib dam, the Awwam temple and walled Baraqish.|مملكة سبأ: سد مأرب ومعبد أوام ومدينة براقش المسوّرة.
-des|The Rock Palace of Wadi Dhahr, the Sab'atayn sands and the great Wadi Hadhramaut.|دار الحجر في وادي ظهر ورملة السبعتين ووادي حضرموت العظيم.
-sea|The white lagoon of Detwah, historic Aden and Kamaran island.|بحيرة ديطوح البيضاء وعدن التاريخية وجزيرة كمران.
-nat|Socotra's dragon's blood trees and the terraced Haraz mountains.|أشجار دم الأخوين في سقطرى ومدرجات جبال حراز.
-urb|Tower houses of old Sana'a, Tarim and hilltop Jibla.|بيوت صنعاء القديمة البرجية وتريم وجبلة.
+cul|An architecture found nowhere else on earth.|عمارة لا مثيل لها على وجه الأرض.
+rel|Among the earliest mosques of Islam.|من أوائل مساجد الإسلام.
+arc|Temples and a great dam in the land of the Queen of Sheba.|معابد وسد عظيم في أرض ملكة سبأ.
+des|Rock palaces and valleys of honey.|قصور صخرية وأودية العسل.
+sea|Socotra's white lagoon and the old harbour of Aden.|بحيرة سقطرى البيضاء وميناء عدن العتيق.
+nat|Dragon's blood trees and terraces above the clouds.|أشجار دم الأخوين ومدرجات فوق الغيم.
+urb|Cities of tower houses trimmed like lace.|مدن بيوت برجية مزينة كالدانتيل.
 == iraq
-cul|Reed architecture of the marshes, the Iraq Museum and the booksellers of Mutanabbi Street.|عمارة القصب في الأهوار والمتحف العراقي وباعة الكتب في شارع المتنبي.
-rel|The shrines of Najaf, Karbala and Kadhimiya, and the Yazidi sanctuary of Lalish.|العتبات في النجف وكربلاء والكاظمية ومعبد لالش الإيزيدي.
-arc|Mesopotamia itself: Ur, Babylon and Hatra.|بلاد الرافدين: أور وبابل والحضر.
-des|The desert fortress of Ukhaidir and the spiral minaret of Samarra.|حصن الأخيضر الصحراوي ومئذنة سامراء الملوية.
-nat|The southern marshes and the gorges and waterfalls of the north.|أهوار الجنوب ومضايق الشمال وشلالاته.
-urb|The citadel of Erbil, Baghdad on the Tigris and the canals of Basra.|قلعة أربيل وبغداد على دجلة وقنوات البصرة.
+cul|Where books, reeds and poetry still carry the oldest story of all.|حيث ما زالت الكتب والقصب والشعر تحمل أقدم حكاية.
+rel|Golden shrines and sacred valleys that welcome millions.|مقامات مذهبة وأودية مقدسة تستقبل الملايين.
+arc|Stand where civilisation itself began.|قف حيث بدأت الحضارة نفسها.
+des|Palaces on the plain and a tower that spirals to the sky.|قصور في السهل ومئذنة تلتف نحو السماء.
+nat|Water villages in the south, green gorges in the north.|قرى مائية في الجنوب وأودية خضراء في الشمال.
+urb|River cities with tea, books and grilled fish.|مدن الأنهار بشايها وكتبها وسمكها المسكوف.
 == syria
-cul|Maaloula, where Aramaic is still spoken, the National Museum and the Azm Palace.|معلولا حيث ما زالت الآرامية تُحكى والمتحف الوطني وقصر العظم.
-rel|The Umayyad Mosque, the church of Saint Simeon and the monastery of Saidnaya.|الجامع الأموي وكنيسة مار سمعان العمودي ودير صيدنايا.
-arc|Palmyra, the Krak des Chevaliers and the Roman theatre of Bosra.|تدمر وقلعة الحصن ومسرح بصرى الروماني.
-des|Desert palaces and walled cities of the Syrian steppe.|قصور الصحراء والمدن المسوّرة في البادية السورية.
-sea|Arwad island and the port cities of Latakia and Tartus.|جزيرة أرواد ومدينتا اللاذقية وطرطوس الساحليتان.
-nat|Mountain forests, spring-fed Zabadani and the lake on the Euphrates.|غابات الجبال والزبداني وينابيعها وبحيرة الأسد على الفرات.
-urb|Al-Hamidiyah souq, the citadel of Aleppo and old Damascus.|سوق الحميدية وقلعة حلب ودمشق القديمة.
+cul|Ancient tongues, painted houses and courtyards that smell of jasmine.|لغات عتيقة وبيوت مزخرفة وأفنية تعبق بالياسمين.
+rel|Golden mosaics and mountain shrines shared by many.|فسيفساء ذهبية ومزارات جبلية يقصدها كثيرون.
+arc|Caravan cities and castles of legend.|مدن قوافل وقلاع أسطورية.
+des|Lonely palaces where the steppe meets the sky.|قصور وحيدة حيث تلتقي البادية بالسماء.
+sea|Island lanes and Mediterranean harbours.|أزقة الجزيرة وموانئ المتوسط.
+nat|Cool mountains, orchards and a blue lake on the Euphrates.|جبال منعشة وبساتين وبحيرة زرقاء على الفرات.
+urb|Some of the oldest living streets in the world.|من أقدم الشوارع المأهولة في العالم.
 == lebanon
-cul|Beiteddine Palace, the National Museum and ancient, living Byblos.|قصر بيت الدين والمتحف الوطني وجبيل العريقة.
-rel|The monasteries of the Qadisha valley, the Al-Amin Mosque and Our Lady of Lebanon.|أديرة وادي قاديشا ومسجد محمد الأمين وسيدة لبنان في حريصا.
-arc|The temples of Baalbek, the Umayyad city of Anjar and Roman Tyre.|هياكل بعلبك ومدينة عنجر الأموية وآثار صور.
-sea|The Raouche rocks, old Batroun and the sea castle of Sidon.|صخرة الروشة والبترون القديمة وقلعة صيدا البحرية.
-nat|The Cedars of God, Jeita's caverns and the Baatara gorge.|أرز الرب ومغارة جعيتا وبالوع بعتارة.
-urb|The souks of Tripoli, Beirut and the wine-and-poetry town of Zahle.|أسواق طرابلس وبيروت وزحلة مدينة الشعر والوادي.
+cul|Mountain palaces, summer festivals and seven thousand years by the sea.|قصور جبلية ومهرجانات صيف وسبعة آلاف عام على البحر.
+rel|Bells and calls to prayer in the same valleys and streets.|أجراس وأذان في الأودية والشوارع نفسها.
+arc|Columns among the greatest ever raised.|أعمدة من أعظم ما شُيّد.
+sea|Sunset cliffs, lemonade towns and a fortress in the waves.|جروف الغروب وبلدات الليموناضة وحصن بين الأمواج.
+nat|Cedars, caves and waterfalls within a day's drive.|أرز ومغارات وشلالات في رحلة يوم.
+urb|Come hungry: souqs, mezze and long lunches.|تعال جائعاً: أسواق ومازة وغداء طويل.
 == jordan
-cul|The Madaba mosaic map, the Jordan Museum and the mosaics of Umm ar-Rasas.|خريطة مادبا الفسيفسائية ومتحف الأردن وفسيفساء أم الرصاص.
-rel|The Baptism Site on the Jordan, Mount Nebo and the King Abdullah I Mosque.|موقع المغطس على نهر الأردن وجبل نيبو ومسجد الملك عبدالله الأول.
-arc|Petra, Roman Jerash and the painted desert bath of Qasr Amra.|البترا وجرش الرومانية وقصير عمرة برسومه.
-des|Red sandstone at Wadi Rum, the Dana reserve and the Azraq oasis.|رمال وادي رم الحمراء ومحمية ضانا وواحة الأزرق.
-sea|Coral reefs and sea breezes on the Gulf of Aqaba.|شعاب مرجانية ونسائم البحر في خليج العقبة.
-nat|The Dead Sea, the canyons of Wadi Mujib and the Ajloun forests.|البحر الميت ووادي الموجب وغابات عجلون.
-urb|Amman's Roman theatre and citadel, and the honey-stone houses of Salt.|المدرج الروماني وجبل القلعة في عمّان وبيوت السلط الحجرية.
+cul|Stories told in mosaic, stone and generous hospitality.|حكايات بالفسيفساء والحجر وكرم الضيافة.
+rel|Walk the places of the prophets above the Jordan Valley.|امشِ في أماكن الأنبياء فوق غور الأردن.
+arc|Petra by morning, Jerash by afternoon: few journeys match it.|البتراء صباحاً وجرش عصراً: قلّ أن تضاهيها رحلة.
+des|Red sand, rock arches and a sky full of stars.|رمال حمراء وأقواس صخرية وسماء ملأى بالنجوم.
+sea|Dive into warm clear water with desert mountains behind.|اغطس في مياه دافئة صافية وخلفك جبال الصحراء.
+nat|Float on the Dead Sea and wade up canyon rivers.|اطفُ في البحر الميت وخُض أنهار الأودية.
+urb|Old theatres, honey-coloured houses and the best kunafa.|مدرجات عتيقة وبيوت بلون العسل وأطيب كنافة.
 == palestine
-cul|The stone terraces of Battir, the Palestinian Museum and the village of Sebastia.|مدرجات بتير الحجرية والمتحف الفلسطيني وبلدة سبسطية.
-rel|Jerusalem, Bethlehem and Hebron hold places sacred to Muslims, Christians and Jews.|القدس وبيت لحم والخليل تضم أماكن مقدسة لدى المسلمين والمسيحيين واليهود.
-arc|Ancient Jericho, the mosaics of Hisham's Palace and the hill of Herodium.|أريحا القديمة وفسيفساء قصر هشام وتلة هيروديون.
-des|Cliffside monasteries in the wilderness east of Jerusalem.|أديرة معلّقة على الصخور في البرية شرق القدس.
-nat|Springs and canyons of Wadi Qelt, the Gaza wetland and Mount Gerizim.|ينابيع وادي القلط وأراضي وادي غزة الرطبة وجبل جرزيم.
-urb|The old cities of Nablus, Bethlehem and Hebron.|البلدات القديمة في نابلس وبيت لحم والخليل.
+cul|Terraces, crafts and a warm table in every village.|مدرجات وحرف ومائدة كريمة في كل قرية.
+rel|Holy places that billions hold in their hearts.|أماكن مقدسة يحملها المليارات في قلوبهم.
+arc|Some of the oldest ground people have ever lived on.|من أقدم ما سكنه الإنسان من أرض.
+des|Monasteries clinging to golden canyons.|أديرة معلقة في أودية ذهبية.
+nat|Springs, gorges and summits full of meaning.|ينابيع وأودية وقمم مفعمة بالمعاني.
+urb|Soap, sweets, glass and generous welcomes.|صابون وحلوى وزجاج وترحيب كريم.

@@ -1,0 +1,15 @@
+Shibam, the mud-brick skyscrapers|Manhattan of the desert|Towers of earth up to seven storeys crowd together above the floor of Wadi Hadhramaut.|مانهاتن الصحراء|أبراج من الطين تبلغ سبعة طوابق تتراص فوق وادي حضرموت.
+Zabid|A city of scholars|Old courtyard houses and mosques of a once celebrated seat of learning.|مدينة العلماء|بيوت الأفنية ومساجد منارة علم ذاع صيتها.
+Great Mosque of Sana'a|Among the oldest mosques on earth|Carved ceilings and ancient manuscripts from the first centuries of Islam.|من أقدم مساجد الأرض|أسقف منقوشة ومخطوطات من القرون الأولى للإسلام.
+Queen Arwa Mosque|The legacy of a beloved queen|In hilltop Jibla rests the queen who ruled wisely for decades.|إرث ملكة محبوبة|في جبلة على التل ترقد الملكة التي حكمت بحكمة عقوداً.
+Ancient Saba at Marib|The dam that fed a kingdom|Great stone sluices of the land of the Queen of Sheba.|السد الذي أطعم مملكة|مصارف حجرية عظيمة في أرض ملكة سبأ.
+Temple of Awwam|The sanctuary of Sheba|Tall pillars stand in the sand at the greatest temple of the Sabaeans.|معبد بلقيس|أعمدة شاهقة تقف في الرمل في أعظم معابد السبئيين.
+Wadi Dhahr and the Rock Palace|A palace growing out of a rock|White-trimmed windows crown a stone pillar above green gardens.|قصر ينبت من الصخر|نوافذ مزينة بالبياض تتوج صخرة فوق البساتين.
+Hadhramaut|Valley of honey and palms|Vast canyons, earthen towns and the finest honey.|وادي العسل والنخيل|أودية فسيحة ومدن طينية وأجود العسل.
+Detwah lagoon, Socotra|White sand and water like glass|Wade in a shallow lagoon beneath the hills of Qalansiyah.|رمل أبيض وماء كالزجاج|خُض في بحيرة ضحلة تحت تلال قلنسية.
+Aden|A port inside a volcano|Ancient water cisterns, sea views and centuries of ships.|ميناء في فوهة بركان|صهاريج عتيقة وإطلالات بحرية وقرون من السفن.
+Dragon's blood trees of Socotra|Trees from another world|Umbrella crowns and red resin found nowhere else on earth.|أشجار من عالم آخر|تيجان كالمظلات وصمغ أحمر لا مثيل لها في الأرض.
+Socotra|The island that evolution kept for itself|Dunes, caves, granite peaks and hundreds of unique plants.|الجزيرة التي ادخرتها الطبيعة لنفسها|كثبان وكهوف وقمم غرانيتية ومئات النباتات الفريدة.
+Jabal Haraz|Villages perched above the clouds|Stone hamlets and terraces where famous coffee grows.|قرى معلقة فوق الغيم|ضياع حجرية ومدرجات ينمو فيها البن الشهير.
+Old City of Sana'a|Gingerbread towers of white and brick|Thousands of decorated houses around a living souq.|أبراج مزخرفة بالأبيض والآجر|آلاف البيوت المزينة حول سوق نابض.
+Jibla|A hill town of stone|Steep lanes, green terraces and quiet history.|بلدة حجرية على التل|أزقة منحدرة ومدرجات خضراء وتاريخ هادئ.

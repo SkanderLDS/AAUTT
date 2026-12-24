@@ -1,28 +1,28 @@
 {
  "intro": {
   "cul": [
-   "Beiteddine Palace, the National Museum and ancient, living Byblos.",
-   "قصر بيت الدين والمتحف الوطني وجبيل العريقة."
+   "Mountain palaces, summer festivals and seven thousand years by the sea.",
+   "قصور جبلية ومهرجانات صيف وسبعة آلاف عام على البحر."
   ],
   "rel": [
-   "The monasteries of the Qadisha valley, the Al-Amin Mosque and Our Lady of Lebanon.",
-   "أديرة وادي قاديشا ومسجد محمد الأمين وسيدة لبنان في حريصا."
+   "Bells and calls to prayer in the same valleys and streets.",
+   "أجراس وأذان في الأودية والشوارع نفسها."
   ],
   "arc": [
-   "The temples of Baalbek, the Umayyad city of Anjar and Roman Tyre.",
-   "هياكل بعلبك ومدينة عنجر الأموية وآثار صور."
+   "Columns among the greatest ever raised.",
+   "أعمدة من أعظم ما شُيّد."
   ],
   "sea": [
-   "The Raouche rocks, old Batroun and the sea castle of Sidon.",
-   "صخرة الروشة والبترون القديمة وقلعة صيدا البحرية."
+   "Sunset cliffs, lemonade towns and a fortress in the waves.",
+   "جروف الغروب وبلدات الليموناضة وحصن بين الأمواج."
   ],
   "nat": [
-   "The Cedars of God, Jeita's caverns and the Baatara gorge.",
-   "أرز الرب ومغارة جعيتا وبالوع بعتارة."
+   "Cedars, caves and waterfalls within a day's drive.",
+   "أرز ومغارات وشلالات في رحلة يوم."
   ],
   "urb": [
-   "The souks of Tripoli, Beirut and the wine-and-poetry town of Zahle.",
-   "أسواق طرابلس وبيروت وزحلة مدينة الشعر والوادي."
+   "Come hungry: souqs, mezze and long lunches.",
+   "تعال جائعاً: أسواق ومازة وغداء طويل."
   ]
  },
  "sites": [
@@ -33,8 +33,8 @@
     "قصر بيت الدين"
    ],
    "d": [
-    "Beiteddine Palace is an 18th-century palace in Beiteddine, Lebanon, built by Bashir II. The palace hosts the annual Beiteddine Festival and the Beiteddine Palace Museum. and is also the residence of the President of Lebanon during the summer.",
-    "قصر بيت الدين أو قصر الأمير بشير الواقع في منطقة الشوف في جبل لبنان، وهو واحد من أهم المزارات السياحية في لبنان، ويعتبر من أفضل الأمثلة على العمارة اللبنانية في أوائل القرن التاسع عشر. وهو إلى جانب أهميته السياحية يحتضن المقر الصيفي لرئاسة الجمهورية اللبنانية."
+    "An elegant mountain palace of carved stone and mosaics that fills with concerts each summer.",
+    "قصر جبلي أنيق من الحجر المنقوش والفسيفساء يمتلئ بالحفلات كل صيف."
    ],
    "g": [
     {
@@ -71,9 +71,10 @@
     }
    ],
    "h": [
-    "Courtyards and mosaics of a 19th-century emir in the Chouf.",
-    "أفنية وفسيفساء لأمير من القرن التاسع عشر في الشوف."
+    "Arcades, fountains and summer music",
+    "أقواس ونوافير وموسيقى الصيف"
    ],
+   "own": 1,
    "c": [
     33.6962,
     35.5799
@@ -90,8 +91,8 @@
     "متحف بيروت الوطني"
    ],
    "d": [
-    "The National Museum of Beirut is the principal museum of archaeology in Lebanon. The collection begun after World War I, and the museum was officially opened in 1942. The museum has collections totaling about 100,000 objects, most of which are antiquities and medieval finds from excavations undertaken by the Directorate General of Antiquities. The museum's Egyptian Revival building and its collection suffered extensive damage in the war, but most of the artifacts were saved by last-minute preemptive measures.",
-    "متحف بيروت الوطني هو المتحف الرئيسي للآثار في لبنان، يقع في العاصمة بيروت. بُدئت مجموعة المتحف بعد الحرب العالمية الأولى وافْتُتِحَ رسميًا في عام 1942، وذلك بعد تشكيل لجنة أصدقاء المتحف برئاسة بشارة الخوري عام 1923 لجمع الأموال اللازمة لبناء المتحف، ووفق الخطة التي قدمها المهندسان أنطوان نحاس وبيار لوبرنس رينجي بُني المتحف على قطعة أرض تبرعت بها البلدية بالقرب من ميدان سباق الخيل في بيروت، يضم المتحف مجموعاتٍ يصل عددها حوالي 100 ألف قطعة معظمها آثار وموجودات من العصور الوسطى من الحفريات التي اضطلعت بها المديرية العامة للآثار، وتعرض حوالي 1300 قطعة أثرية تتراوح في تأريخها ما بين عصور ما قبل التاريخ وفترة المماليك في العصور الوسطى."
+    "Phoenician figurines, royal sarcophagi and mosaics, saved with courage and displayed with care.",
+    "تماثيل فينيقية ونواويس ملكية وفسيفساء أُنقذت بشجاعة وتُعرض بعناية."
    ],
    "g": [
     {
@@ -127,6 +128,11 @@
      "lu": ""
     }
    ],
+   "h": [
+    "Treasures that survived",
+    "كنوز نجت"
+   ],
+   "own": 1,
    "s": [
     "National Museum of Beirut",
     "متحف بيروت الوطني"
@@ -139,8 +145,8 @@
     "جبيل"
    ],
    "d": [
-    "Byblos, also known as Jbail, Jebeil, Jbeil or Jubayl, is an ancient city in the Keserwan-Jbeil Governorate of Lebanon. The area is believed to have been first settled between 8800 and 7000 BC and continuously inhabited since 5000 BC. During its history, Byblos was invaded by numerous peoples including Egyptian, Assyrian, Persian, Hellenistic, Roman, Umayyad, Abbasid, Genoese, Ayyubid, Mamluk and Ottoman forces. Urbanization is thought to have begun during the third millennium BC when it developed into a city, making it one of the oldest cities in the world, if not the oldest.",
-    "جُبَيْل هي مدينة لبنانية مركز قضاء جبيل في محافظة كسروان جبيل. تعد من أقدم المدن المسكونة في العالم تقع على بعد 37 كيلومترًا إلى الشمال من بيروت، وعلى البحر الأبيض المتوسط وتعد من أشهر المواقع الأثرية في المنطقة ومن أقدم المدن في العالم ومن بين المواقع القليلة التي استمرّ عمرها منذ إنشائها حتى اليوم. تأسّست جبيل بداية كقرية لصيّادي السمك على التلّ المشرف على البحر جنوب غرب الموقع خلال الألف السادس قبل الميلاد، وارتقت إلى مصاف المدن أواخر الألف الرابع ق.م. فأصبح لها شوارعها وساحاتها ومبانيها العامة وأسوارها، فأصبحت بذلك حاضرة (أي مدينة عاصمة، لها شخصيتها الخاصة واستقلالها ووجودها السياسي)."
+    "Walk from a crusader castle past Phoenician tombs to a fish lunch above the old port.",
+    "امشِ من قلعة صليبية بين قبور فينيقية إلى غداء سمك فوق الميناء العتيق."
    ],
    "g": [
     {
@@ -176,6 +182,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
     }
    ],
+   "h": [
+    "Seven thousand years by a tiny harbour",
+    "سبعة آلاف عام على ميناء صغير"
+   ],
+   "own": 1,
    "c": [
     34.1236,
     35.6519
@@ -192,8 +203,8 @@
     "أديرة وادي قاديشا"
    ],
    "d": [
-    "Kadisha Valley, also romanized as the Qadisha Valley and also known as the Kadisha Gorge or Wadi Kadisha, is a gorge that lies within the Bsharri and Zgharta Districts of the North Governorate of Lebanon. The valley was carved by the Kadisha River, also known as the Nahr Abu Ali when it reaches Tripoli. Kadisha means \"Holy\" in Aramaic, and the valley is sometimes called the Holy Valley. It has sheltered Christian monastic communities for many centuries. The valley is located at the foot of Mount al-Makmal in northern Lebanon.",
-    "وادي قاديشا، هو مضيق جبلي يقع داخل قضائي بشري وزغرتا في محافظة الشمال اللبنانية. نحت نهر قاديشا الوادي، وهو الذي يصب في طرابلس. قاديشا تعني «مقدس» باللغة الآرامية، ويطلق على الوادي أحيانًا اسم الوادي المقدس. كان الوادي يؤوي المجتمعات الرهبانية المسيحية لعدة قرون وما زال. يقع الوادي عند سفح القرنة السوداء. على الرغم من عدم إدراجها على قائمة اليونسكو «في خطر» إلا أنه كانت هناك تحذيرات من أن استمرار الانتهاكات قد يؤدي إلى هذه الخطوة."
+    "Follow footpaths between waterfalls to monasteries that have sheltered prayer for many centuries.",
+    "اتبع الدروب بين الشلالات إلى أديرة آوت الصلاة قروناً طويلة."
    ],
    "g": [
     {
@@ -230,9 +241,10 @@
     }
    ],
    "h": [
-    "Hermitages cut into the cliffs of a deep holy valley.",
-    "صوامع منحوتة في جروف وادٍ مقدس عميق."
+    "Hermits' homes carved into the cliffs",
+    "صوامع النساك منحوتة في الصخر"
    ],
+   "own": 1,
    "c": [
     34.25,
     35.95
@@ -249,8 +261,8 @@
     "جامع محمد الأمين"
    ],
    "d": [
-    "The Mohammad Al-Amin Mosque, also referred to as the Blue Mosque, is a Sunni mosque, 72 m high, minarets´ roof of 65 m high and main dome spire of 48 m high and its roof 42 m, is located in downtown Beirut, Lebanon. In 1853, a zawiya was built on this site. Decades of preparation to obtain sufficient land adjacent to the old Zawiya led finally to the building of the new mosque. The mosque was inaugurated in 2008, and is located adjacent to the Maronite Cathedral of Saint George.",
-    "جامع محمد الأمين في بيروت، لبنان هو مسجد يقع في ساحة الشهداء في وسط العاصمة اللبنانية بيروت. ويعتبر من أضخم مساجد لبنان وأفخمها ويتسع لنحو خمسة آلاف شخص. تأسس الجامع في بداية الأمر كزاوية صوفية في 1853 حملت اسم «زاوية الشيخ محمد أبو النصر» (مواليد 1801) حيث منح السلطان العثماني عبد المجيد (1839-1861) قطعة أرض للشيخ تقديرا لجهوده الدينية لينشئ الشيخ زاوية للتعبد والتعليم الديني وإقامة الأذكار الصوفية. لاحقا قام الشيخ بتحويل الزاوية إلى جامع صغير حمل اسم (محمد الأمين) نسبة لرسول الإسلام محمد."
+    "Soaring minarets and a glowing interior stand side by side with neighbouring churches in the heart of the city.",
+    "مآذن شاهقة وداخل متوهج تقف جنباً إلى جنب مع الكنائس المجاورة في قلب المدينة."
    ],
    "g": [
     {
@@ -286,6 +298,11 @@
      "lu": "https://creativecommons.org/licenses/by/4.0"
     }
    ],
+   "h": [
+    "The blue dome of downtown Beirut",
+    "القبة الزرقاء في وسط بيروت"
+   ],
+   "own": 1,
    "c": [
     33.895,
     35.5064
@@ -302,8 +319,8 @@
     "مزار سيدة لبنان"
    ],
    "d": [
-    "The Shrine of Our Lady of Lebanon is a Marian shrine and a pilgrimage site in the village of Harissa in Lebanon. The shrine belongs to the Maronite Patriarchate who entrusted its administration to the Congregation of Maronite Lebanese Missionaries since its foundation in 1904 and also to the Jesuit Lucien Cattin, according to Christian Taoutel, a Lebanese historian at Saint Joseph University. One of the most important shrines in the world honoring Mary, Mother of Jesus, the shrine is highlighted by a huge, 15-tonne bronze statue measuring 8.5 m high and with a diameter of 5 m.",
-    "مزار سيدة لبنان (أو مزار سيدة حريصا) هو أكبر مزار مريمي في الشرق الاوسط وموقع حج مسيحي يقع في منطقة حريصا في لبنان. فالمزار يحتل مكانًا في أحراش الصنوبر، يطل على خليج جونيه. وقد أدرجته وزارة السياحة معلمًا مهمًا من معالم السياحة اللبنانية، وهي تشجع السياح العرب والأجانب على زيارته."
+    "Ride the cable car to Harissa for a place of pilgrimage and one of the great views of the coast.",
+    "اركب التلفريك إلى حريصا حيث المزار وإحدى أروع إطلالات الساحل."
    ],
    "g": [
     {
@@ -339,6 +356,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    ],
+   "h": [
+    "The white statue above the bay",
+    "التمثال الأبيض فوق الخليج"
+   ],
+   "own": 1,
    "c": [
     33.9817,
     35.6514
@@ -355,8 +377,8 @@
     "معابد بعلبك"
    ],
    "d": [
-    "Baalbek is a city located east of the Litani River in Lebanon's Beqaa Valley, about 67 km (42 mi) northeast of Beirut. It is the capital of Baalbek-Hermel Governorate. In 1998, the city had a population of 82,608. Most of the population consists of Shia Muslims, followed by Sunni Muslims and Christians; in 2017, there was also a large presence of Syrian refugees. Baalbek's history dates back at least 11,000 years. After Alexander the Great conquered the city in 334 BCE, he renamed it Heliopolis.",
-    "بَعْلَبَكُّ هي مدينة تقع شرق نهر الليطاني في وادي البقاع في لبنان، على بعد حوالي 67 كم (42 ميل) شمال شرق بيروت. وهي عاصمة محافظة بعلبك-الهرمل. كانت بعلبك تُعرف أيضًا باسم هليوبوليس (باليونانية: Ἡλιούπολις) والتي تعني «مدينة الشمس» في العصر اليوناني والروماني. في عام 1998، كان عدد سكان بعلبك 82,608 نسمة، معظمهم من المسلمين الشيعة، يليهم المسلمون السنة والمسيحيون. وهي موطن لمجمع معابد بعلبك الذي يضم اثنتين من أكبر آثار المعابد الرومانية: معبد باخوس ومعبد جوبيتر."
+    "Rome built on a colossal scale here: stand under the great pillars of Jupiter and the richly carved temple of Bacchus.",
+    "بنت روما هنا بمقاييس هائلة: قف تحت أعمدة جوبيتر العظيمة وتأمل معبد باخوس المنقوش."
    ],
    "g": [
     {
@@ -393,9 +415,10 @@
     }
    ],
    "h": [
-    "Among the largest Roman temples ever built.",
-    "من أضخم المعابد الرومانية التي شُيدت."
+    "Columns that dwarf everything around them",
+    "أعمدة تصغر أمامها الأشياء"
    ],
+   "own": 1,
    "c": [
     34.0063,
     36.2073
@@ -412,8 +435,8 @@
     "عنجر"
    ],
    "d": [
-    "Anjar, also known as Hawsh Mousa, is a town of Lebanon, near the Syrian border, located in the Bekaa Valley. The population is 2,400, consisting almost entirely of Armenians. The total area is about twenty square kilometers (7.7 square miles). Since 1984, the ruins of the Umayyad settlement of Anjar have been recognized by UNESCO as a World Heritage Site.",
-    "عنجر أو حوش موسى هي بلدة لبنانية تقع في محافظة البقاع شرقي لبنان. تمتد البلدة على مساحة 20 كم2 وعدد سكانها 2400 نسمة أغلبيتهم الساحقة من الأرمن. في موسم الصيف يزور البلدة الأرمن من الشتات حيث يزداد عدد سكانها بالثلث تقريباً. يرجع اسم البلدة الحالي إلى كناية «عين جره» التي أطلق على الأراضي المجاورة لقلعة «جره». وكان الخليفة الأموي الوليد بن عبد الملك قد بنى هذه القلعة في القرن الثامن للميلاد. بالرغم من هجرانها في فترة لاحقة، ما زالت بقايا القلعة تعتبر منظرا رائعاً حتى أعلنتها منظمة يونسكو في 1984 موقع تراث عالمي."
+    "Straight streets and graceful arcades stand against the mountains of the Bekaa.",
+    "شوارع مستقيمة وأروقة أنيقة أمام جبال البقاع."
    ],
    "g": [
     {
@@ -449,6 +472,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    ],
+   "h": [
+    "An Umayyad city of slender arches",
+    "مدينة أموية بأقواس رشيقة"
+   ],
+   "own": 1,
    "c": [
     33.7258,
     35.9297
@@ -465,8 +493,8 @@
     "صور"
    ],
    "d": [
-    "Tyre is a city in Lebanon, and one of the oldest continuously inhabited cities in the world. It was one of the earliest Phoenician metropolises and the legendary birthplace of Europa, her brothers Cadmus and Phoenix, and Carthage's founder Dido (Elissa). The city has many ancient sites, including the Tyre Hippodrome, and was added as a whole to the list of UNESCO World Heritage Sites in 1984. The historian Ernest Renan described it as \"a city of ruins, built out of ruins\".",
-    "صُوْر هي مدينة بحرية لبنانية ومركز قضاء صور أحد أقضية محافظة الجنوب. تقع على شاطئ البحر الأبيض المتوسط. أغلبية سكان صور من المسلمين الشيعة، بالإضافة إلى أقلية من المسلمين السنَّة، ومجتمع مسيحي صغير يشكل حوالي 10% من السكان. ومدينة صُوْر موطن لأكثر من 60.000 لاجئ فلسطيني."
+    "A Roman hippodrome, a colonnaded road to the water and sandy beaches in one of the world's oldest cities.",
+    "مضمار روماني وشارع أعمدة حتى البحر وشواطئ رملية في إحدى أقدم مدن العالم."
    ],
    "g": [
     {
@@ -502,6 +530,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    ],
+   "h": [
+    "Chariot tracks and sea breeze",
+    "مضمار العربات ونسيم البحر"
+   ],
+   "own": 1,
    "c": [
     33.2708,
     35.1961
@@ -518,8 +551,8 @@
     "صخرة الروشة، بيروت"
    ],
    "d": [
-    "Raouché is a residential and commercial neighborhood in Beirut, Lebanon. It is known for its upscale apartment buildings, numerous restaurants, and cliff-side cafés that line Avenue de Paris, which forms part of the Corniche Beirut. Off the coast of Raouché lies a natural landmark called the Rock of Raouché (also commonly known in English as Pigeon Rocks or the Pigeons' Rock), consisting of two large limestone sea stacks, 60 and 40 metres tall, the larger of which features a prominent natural arch.",
-    "الروشة هو حي سكني وتجاري في بيروت عاصمة لبنان. تُعرف بمبانيها السكنية الراقية. الروشة مركز مهم لمطاعم والمقاهي و تشكل جزءاً مهماً من كورنيش بيروت. في ساحل الروشة هناك علامة طبيعية بارزة تسمى صخرة الروشة ويعتقد أن اصل كلمة الروشة مشتقة من كلمة روش بالآرامية التي تعني كلمة رأس ويعتقد أن كلمة روشة جاءت من كلمة روشين والتي تعني باللغة الفرنسية صخرة وذلك نتيجة للأحتلال الفرنسي للبنان."
+    "Join Beirutis on the cliffs as the light turns the famous rocks to copper.",
+    "انضم إلى أهل بيروت على الجرف حين يحيل الضوء الصخرة الشهيرة نحاساً."
    ],
    "g": [
     {
@@ -548,9 +581,10 @@
     }
    ],
    "h": [
-    "Sea arches glowing at sunset off the corniche.",
-    "أقواس صخرية بحرية تتوهج عند الغروب قبالة الكورنيش."
+    "Sunset beside the sea arches",
+    "غروب عند صخرة البحر"
    ],
+   "own": 1,
    "c": [
     33.8833,
     35.4667
@@ -567,8 +601,8 @@
     "البترون"
    ],
    "d": [
-    "Batroun (Arabic: بَتْرُون Batrūn;, ancient Botrys (Ancient Greek: Βότρυς, romanized: Bótrys), is a coastal city in northern Lebanon and one of the oldest continuously inhabited cities in the world. It is the capital city of Batroun District.",
-    "البترون هي إحدى المدن اللبنانية من مدن قضاء البترون في محافظة الشمال. يمثلها حالياً في مجلس النواب اللبناني المنتخب عام 2009 النائبان من حزب القوات اللبنانية وكلاهما ينتميان إلى قوى 14 آذار. معظم سكان البترون من المسيحيين، ويتوزعون بين الموارنة والروم الملكيين والأرثوذكس الشرقيين، إلى جانب أقلية مسلمة."
+    "A relaxed harbour town with a Phoenician sea wall, stone lanes and lively summer evenings.",
+    "بلدة ميناء مريحة بسورها البحري الفينيقي وأزقتها الحجرية وأمسياتها الصيفية النابضة."
    ],
    "g": [
     {
@@ -604,6 +638,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    ],
+   "h": [
+    "Old walls, lemonade and clear water",
+    "أسوار عتيقة وليموناضة وماء صافٍ"
+   ],
+   "own": 1,
    "c": [
     34.25,
     35.65
@@ -620,8 +659,8 @@
     "قلعة صيدا البحرية"
    ],
    "d": [
-    "Sidon's Sea Castle was built by the crusaders in the thirteenth century as a fortress of the Holy Land. It is one of the most prominent historical sites in the port city of Sidon, Lebanon.",
-    "قلعة صيدا هي قلعة بناها الصليبيون على جزيرة في مدينة صيدا اللبنانية عام 1228م وتبعد حوالي 80 مترا من الشاطئ، ويربطها به جسر صخري مبني على تسع قناطر. ويعتقد أنه شيد مكان معبد فينيقي مخصص لعبادة الإله ملكرت بسبب النقوش على الحجارة التي استعملت في بناء القلعة. والقسم الشرقي من القلعة كان مركزها الرئيسي وهو عبارة عن برج كبير له عدة بوابات من الجهة الجنوبية لا تزال بقاياها ظاهرة وبوابة واحدة من جهة الشرق لا تزال قائمة ويبلغ طول هذا البرج 27 وعرضه 21 متراً بناؤه ضخم سميك الجدران كالسور الخارجي استعمل في بنائه أعمدة من الغرانيت."
+    "Cross the causeway to towers built in the thirteenth century, then lose yourself in the old souks.",
+    "اعبر الجسر إلى أبراج من القرن الثالث عشر ثم تُه في الأسواق القديمة."
    ],
    "g": [
     {
@@ -657,19 +696,15 @@
      "lu": "https://creativecommons.org/licenses/by/4.0"
     }
    ],
+   "h": [
+    "A fortress standing in the waves",
+    "حصن يقف وسط الأمواج"
+   ],
+   "own": 1,
    "s": [
     "Sidon Sea Castle",
     "قلعة صيدا البحرية"
-   ],
-   "v": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/de/Sidon%2C_Sea_Castle_-_Dec_23%2C_2011.webm/Sidon%2C_Sea_Castle_-_Dec_23%2C_2011.webm.480p.vp9.webm",
-    "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Sidon%2C_Sea_Castle_-_Dec_23%2C_2011.webm/960px-Sidon%2C_Sea_Castle_-_Dec_23%2C_2011.webm.jpg",
-    "d": 27,
-    "f": "Sidon, Sea Castle - Dec 23, 2011.webm",
-    "a": "Huti Jay",
-    "l": "CC BY 3.0",
-    "lu": "https://creativecommons.org/licenses/by/3.0"
-   }
+   ]
   },
   {
    "k": "nat",
@@ -678,8 +713,8 @@
     "شلال بالوع بعتارة"
    ],
    "d": [
-    "The Baatara gorge sinkhole (Baatara gorge waterfall) is a waterfall in the Batroun district of Lebanon near the village of Chatine in the town of Tannourine. The waterfall drops 255 metres (837 ft) into the Balaa Pothole, a cave of Jurassic limestone located on the Lebanon Mountain Trail. The cave is also known as the Cave of the Three Bridges. Traveling from Laklouk to Tannourine one passes the village of Balaa, and the Three Bridges Chasm is a five-minute journey into the valley below where one sees three natural bridges, rising one above the other and overhanging a chasm descending into Mount Lebanon.",
-    "شلالات بالوع بالعا هي شلالات تقع في شاتين، لبنان قرب بالعا. يسقط الماء من ارتفاع 255 متر (837 قدم) إلى أخدود بالعا، يقع كهف من الحجر الجيري من العصر الجوراسي على درب الجبل اللبناني. يعرف الكهف أيضاً بكهف الجسور الثلاث. تنقل من لقلوق إلى تنورين مروراً بقرية بالعا، والثلاث جسور الشق العميق برحلة خمس دقائق إلى الوادي أدناه يرى المرء الجسور الثلاث الطبيعية، مرتفعة واحدة فوق الأخرى ومتعلقاً بشق عميق ينحدر من جبل لبنان. تسقط شلالات التتالي بارتفاع 90-100 متر (300-330 قدم) خلال ذوبان الربيع خلف الجسور الثلاث وإلى شق عميق طوله 240 متر (790 قدم)."
+    "Water plunges past three natural bridges into a deep chasm. Come in spring when it roars.",
+    "يندفع الماء بين ثلاثة جسور طبيعية إلى هوة عميقة. تعال في الربيع حين يهدر."
    ],
    "g": [
     {
@@ -716,9 +751,10 @@
     }
    ],
    "h": [
-    "A waterfall plunging past three natural bridges at Tannourine.",
-    "شلال يهوي بين ثلاثة جسور طبيعية في تنورين."
+    "A waterfall that drops through the earth",
+    "شلال يهوي في جوف الأرض"
    ],
+   "own": 1,
    "c": [
     34.1734,
     35.8704
@@ -735,8 +771,8 @@
     "أرز الرب"
    ],
    "d": [
-    "The Cedars of God is a forest in the Kadisha Valley of Bsharre, Lebanon. It is a vestige of the extensive forests of the Lebanon cedar that thrived across Mount Lebanon in antiquity. Early modern travelers' accounts of the wild cedars appear to refer to the ones in Bsharri; the Christian monks of the monasteries in the Kadisha Valley venerated the trees for centuries. The earliest documented references of the Cedars of God are found in Tablets 4–6 of the Epic of Gilgamesh.",
-    "أرز الرب هو موقع في وادي قاديشا بالقرب من بلدة بشري شمال لبنان. هي واحدة من آخر بقايا غابات الأرز اللبناني الواسعة التي ازدهرت في جميع أنحاء جبل لبنان في العصور القديمة. وعلى ما يبدو أن جميع روايات الرحالة المعاصرين للعصور الوسطى عن أشجار الأرز البرية تشير إلى الغابات الموجودة في بشري؛ وكان الرهبان المسيحيون في أديرة وادي قاديشا يبجلون الأشجار لعدة قرون في المنطقة. عُثِر على أقدم المراجع الموثقة لأرز الله في الألواح (4-6) من ملحمة جلجامش العظيمة، عثر عليها على بعد ستة أيام سيرًا على الأقدام من مدينة الوركاء القديمة."
+    "The last great groves of the Lebanon cedar stand high in the mountains, fragrant, vast and calm.",
+    "آخر غابات الأرز العظيمة تقف عالياً في الجبال، عطرة شامخة ساكنة."
    ],
    "g": [
     {
@@ -773,9 +809,10 @@
     }
    ],
    "h": [
-    "Ancient cedars, the living symbol of Lebanon.",
-    "أرز معمّر هو رمز لبنان الحي."
+    "Walk among trees older than history",
+    "تمشَّ بين أشجار أقدم من التاريخ"
    ],
+   "own": 1,
    "c": [
     34.245,
     36.0481
@@ -792,8 +829,8 @@
     "مغارة جعيتا"
    ],
    "d": [
-    "The Jeita Grotto is a system of two separate, but interconnected, karstic limestone caves spanning an overall length of nearly 9 kilometres (5.6 mi). The caves are situated in the Nahr al-Kalb river valley within the locality of Jeita, 18 kilometres (11 mi) north of the Lebanese capital Beirut. Though inhabited in prehistoric times, the lower cave was not rediscovered until 1836 by Reverend William Thomson; it can only be visited by boat since it channels an underground river that provides fresh drinking water to more than a million Lebanese.",
-    "مغارة جعيتا تعتبر من أشهر كهوف ومغارات لبنان، وهي عبارة عن مغارة ذات تجاويف وشعاب ضيقة، وردهات وهياكل وقاعات نحتتها الطبيعة، وتسربت إليها المياه الكلسية من مرتفعات لبنان لتشكل مع مرور الزمن عالماً من القباب والمنحوتات والأشكال والتكوينات العجيبة. يعتبرها اللبنانيون جوهرة السياحة اللبنانية، وقد توالى على اكتشافها عبر التاريخ رواد أجانب ومغامرون لبنانيون."
+    "Glide by boat through one cave and walk another hung with giant stalactites.",
+    "انساب بقارب في مغارة وتجول في أخرى تتدلى منها صواعد ونوازل هائلة."
    ],
    "g": [
     {
@@ -821,6 +858,11 @@
      "lu": "https://creativecommons.org/licenses/by/4.0"
     }
    ],
+   "h": [
+    "Cathedrals of stone underground",
+    "كاتدرائيات من الحجر تحت الأرض"
+   ],
+   "own": 1,
    "c": [
     33.9434,
     35.6414
@@ -837,8 +879,8 @@
     "أسواق طرابلس"
    ],
    "d": [
-    "Tripoli is the largest city in northern Lebanon and the second-largest city in the country. Situated 81 km (50 mi) north of the capital Beirut, it is the capital of the North Governorate and the Tripoli District. Tripoli overlooks the eastern Mediterranean Sea, and it is the northernmost seaport in Lebanon. The city is predominantly inhabited by Sunni Muslims, with smaller populations of Alawites and Christians, including Maronites and Armenians among others.",
-    "طَرَابُلُس أو طرابلس الشام هي مدينة لبنانية عاصمة محافظة الشمال تكنى بالفيحاء. ثاني أكبر مدن لبنان بعد العاصمة بيروت. تاريخيًا نسب إليها اسم «طرابلس الشام» لتمييزها عن طرابلس الغرب، حيث كانت المدينة تابعة لما سمي بسورية الكبرى ما قبل 1948. تقع طرابلس على بعد 85 كيلومتر إلى الشمال من بيروت كما تبعد عن الحدود السورية نحو 40 كيلو مترًا. يمتزج فيها الحاضر بالتاريخ. وعرفت طرابلس منذ القدم بموقعها الجغرافي المميز لأنها صلة الوصل ما بين الشاطئ الشرقي للبحر الأبيض المتوسط والداخل السوري والعربي، مما جعلها مركزًا تجاريًا مهما على مستوى المنطقة ومنطقة الشمال."
+    "The north's great market hums beneath old arches, famous for pastries you should not skip.",
+    "سوق الشمال الكبير يضج تحت الأقواس العتيقة ويشتهر بحلويات لا تفوّتها."
    ],
    "g": [
     {
@@ -875,9 +917,10 @@
     }
    ],
    "h": [
-    "Mamluk-era lanes of soap makers, coppersmiths and sweets.",
-    "أزقة مملوكية لصنّاع الصابون والنحاس والحلويات."
+    "Soap, sweets and Mamluk stone",
+    "صابون وحلويات وحجر مملوكي"
    ],
+   "own": 1,
    "c": [
     34.4367,
     35.8344
@@ -894,8 +937,8 @@
     "بيروت"
    ],
    "d": [
-    "Beirut is the capital and largest city of Lebanon. As of 2025, Greater Beirut has a population of 2.4 million, just under half of Lebanon's population, which makes it the twelfth-largest city in the Levant region and the sixteenth-largest in the Arab world. The city is situated on a peninsula at the midpoint of Lebanon's Mediterranean coast. Beirut has been inhabited for more than 5,000 years, making it one of the oldest cities in the world. Beirut is Lebanon's seat of government and plays a central role in the Lebanese economy, with many banks and corporations based in the city.",
-    "بَيْرُوت هي العاصمة السياسية للجمهورية اللبنانية وأكبر مدنها. يتعدى عدد سكانها المليوني نسمة بحسب أحد إحصائيات سنة 2007. تقع وسط الخط الساحلي اللبناني شرقي البحر الأبيض المتوسط. تتركَز فيها معظم المرافق الحيوية من صناعة وتجارة وخدمات. وهي مدينة قديمة وعريقة إذ ذكرت في رسائل تل العمارنة والمؤرخة إلى القرن الخامس عشر ما قبل الميلاد وهي مأهولة منذ ذلك الحين. بيروت هي مركز الثقل السياسي اللبناني حيث مقر معظم الدوائر السياسية مثل البرلمان ورئاسة الحكومة بالإضافة لمراكز معظم الوزارات والدوائر الحكومية."
+    "A city of galleries, cafés and tables laden with mezze that lives fully until late.",
+    "مدينة صالات فن ومقاهٍ وموائد مزة عامرة تحيا حتى آخر الليل."
    ],
    "g": [
     {
@@ -931,6 +974,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    ],
+   "h": [
+    "Food, art and nights by the sea",
+    "طعام وفن وليالٍ على البحر"
+   ],
+   "own": 1,
    "c": [
     33.8981,
     35.5058
@@ -947,8 +995,8 @@
     "زحلة"
    ],
    "d": [
-    "Zahlé is a city in eastern Lebanon, and the capital and largest city of Beqaa Governorate, Lebanon. With around 150,000 inhabitants, it is the third-largest city in Lebanon after Beirut and Tripoli and the fourth-largest taking the whole urban area (the Jounieh urban area is larger). Zahlé is located 55 km (34 mi) east of the capital Beirut, close to the Beirut-Damascus road, and lies at the junction of Mount Lebanon and the Beqaa Valley, at a mean elevation of 1,000 m.",
-    "زحلة هي إحدى المدن اللبنانية من مدن قضاء زحلة في محافظة البقاع. وهي مركز القضاء. تسمى بعروس البقاع. تم تأسيسها عام 1711 واستطاعت أن تنشئ أول جمهورية في الشرق بين عامي 1825 و 1858. تعتبر همزة وصل تجارة بين بيروت، دمشق، بغداد والموصل، خصوصاً بعد إقامة الخط الحديدي عام 1885. تشتهر بواديها الذي يجري فيه نهر البردوني وبمطاعمها المتناثرة على ضفافه. زحلة هي المدينة الأحدث عهداً بين معظم مدن لبنان. ولُقِبت بـ«عاصمة الكثلكة في الشرق» وبـ«مدينة الكنائس»؛ فهي تحتوي حوالي 50 كنيسة، وتعتبر أكبر مدينة مسيحية في الشرق وتتنافس في هذا الموقع مع مدينة جونية اللبنانية أيضاً والتي تسكنها أغلبية مارونية."
+    "Vineyard country and famous riverside restaurants where lunch lasts all afternoon.",
+    "بلاد الكروم ومطاعم ضفاف النهر الشهيرة حيث يمتد الغداء طوال العصر."
    ],
    "g": [
     {
@@ -976,6 +1024,11 @@
      "lu": "https://creativecommons.org/licenses/by/3.0"
     }
    ],
+   "h": [
+    "Lunch by the river in the Bekaa",
+    "غداء على النهر في البقاع"
+   ],
+   "own": 1,
    "c": [
     33.8333,
     35.9167
@@ -984,6 +1037,22 @@
     "Zahlé",
     "زحلة"
    ]
+  }
+ ],
+ "reels": [
+  {
+   "k": "arc",
+   "t": [
+    "A castle by the sea",
+    "قلعة على البحر"
+   ],
+   "hd": "https://videos.pexels.com/video-files/2943590/2943590-hd_1920_1080_30fps.mp4",
+   "max": "https://videos.pexels.com/video-files/2943590/2943590-uhd_3840_2160_30fps.mp4",
+   "q": "4K",
+   "v": false,
+   "poster": "https://images.pexels.com/videos/2943590/free-video-2943590.jpg",
+   "a": "Herve Piglowski",
+   "page": "https://www.pexels.com/video/2943590/"
   }
  ]
 }

@@ -1,32 +1,32 @@
 {
  "intro": {
   "cul": [
-   "Stone tower villages of Asir, the coral houses of old Jeddah and Diriyah, cradle of the first Saudi state.",
-   "قرى الأبراج الحجرية في عسير وبيوت جدة التاريخية المرجانية والدرعية مهد الدولة السعودية الأولى."
+   "Painted towers, coral houses and the birthplace of the state, newly open to the world.",
+   "أبراج مزخرفة وبيوت مرجانية ومهد الدولة، مفتوحة للعالم."
   ],
   "rel": [
-   "Makkah, the direction of prayer for Muslims, and Madinah, the city of the Prophet, with the mountains and mosques of the earliest days of Islam.",
-   "مكة المكرمة قبلة المسلمين، والمدينة المنورة مدينة الرسول، وجبال ومساجد من فجر الإسلام."
+   "Makkah, the direction of prayer for Muslims, and Madinah, the city of the Prophet: journeys of a lifetime.",
+   "مكة المكرمة قبلة المسلمين والمدينة المنورة مدينة الرسول: رحلات العمر."
   ],
   "arc": [
-   "The Nabataean tombs of Hegra and the caravan cities of Faw and Tayma.",
-   "مدافن الأنباط في الحِجر ومدن القوافل في الفاو وتيماء."
+   "Be among the first to see the carved mountains of AlUla.",
+   "كن من أوائل من يرى جبال العُلا المنحوتة."
   ],
   "des": [
-   "The Tuwaiq cliffs, the Empty Quarter and the sandstone valleys of AlUla.",
-   "جرف طويق والربع الخالي وأودية العلا الرملية."
+   "Cliffs at the edge of the world and dunes without end.",
+   "جروف على حافة العالم وكثبان بلا نهاية."
   ],
   "sea": [
-   "The islands and reefs of a long Red Sea coast.",
-   "جزر وشعاب ساحل البحر الأحمر الطويل."
+   "A Red Sea coast still waiting to be discovered.",
+   "ساحل على البحر الأحمر ما زال ينتظر من يكتشفه."
   ],
   "nat": [
-   "A great crater, the green heights of Asir and the palm oasis of Al-Ahsa.",
-   "فوهة الوعبة ومرتفعات عسير الخضراء وواحة الأحساء."
+   "Volcanic craters, misty highlands and a sea of palms.",
+   "فوهات بركانية ومرتفعات ضبابية وبحر من النخيل."
   ],
   "urb": [
-   "Riyadh, Jeddah and the rose city of Taif.",
-   "الرياض وجدة والطائف مدينة الورد."
+   "Cities moving fast, with souqs and sea breeze close by.",
+   "مدن متسارعة وأسواقها ونسيم بحرها على مقربة."
   ]
  },
  "sites": [
@@ -37,8 +37,8 @@
     "قرية رجال ألمع، عسير"
    ],
    "d": [
-    "Rijal Almaa or Rijal Almaʽa is a village located in the Asir province, Saudi Arabia. It is about 50 km (31 mi) west of Abha, in the southwest of Saudi Arabia. The village is more than 900 years old. The village had an ideal location through which it linked the people coming from Yemen and the Levant through the Holy City of Mecca and Medina. As a result, it became a regional trade center. Rijal Almaa contains around 60 multi-story buildings made of stone, clay and wood.",
-    "رجال ألمع محافظة وقبيله من عسير في اصدار عسير، تقع في سفوح الجبال ومنحدرات السروات وهي درع فاصل بين سراة وتهامة عسير، المملكة العربية السعودية."
+    "A mountain village whose tall houses and painted interiors celebrate the artistry of Asir.",
+    "قرية جبلية ببيوت شاهقة وداخل مزخرف يحتفي بفن عسير."
    ],
    "g": [
     {
@@ -67,9 +67,10 @@
     }
    ],
    "h": [
-    "Tall stone tower houses with bright windows in the green southern mountains.",
-    "بيوت حجرية شاهقة بنوافذ ملوّنة في جبال الجنوب الخضراء."
+    "Stone towers with windows of every colour",
+    "أبراج حجرية بنوافذ ملونة"
    ],
+   "own": 1,
    "c": [
     18.2125,
     42.2736
@@ -86,8 +87,8 @@
     "البلد، جدة التاريخية"
    ],
    "d": [
-    "Al-Balad, also known as Jeddah Historic District, is the historical area of Jeddah, the second largest city of Saudi Arabia. Al-Balad can literally be translated to \"The Town\". Al-Balad is the historic center of the City of Jeddah. Traditional Hijazi houses are characterized by their wooden Roshan windows, and wooden mushrabiyas. In May 2019, Crown Prince Mohammed bin Salman announced a multi-billion dollar restoration of 56 historical building in Al-Balad.",
-    "جدة التاريخية، وتعرف محلياً باسم جدة البلد، تقع في وسط مدينة جدة، ويعود تاريخها -حسب بعض المصادر- إلى عصور ما قبل الإسلام، وأن نقطة التحول في تاريخها كانت في عهد الخليفة الراشد عثمان بن عفان عندما اتخذها ميناءً لمكة المكرمة في عام 26 هـ الموافق 647، تضم جدة التاريخية عدداً من المعالم والمباني الأثرية والتراثية، مثل آثار سور جدة وحاراتها التاريخية: حارة المظلوم، وحارة الشام، وحارة اليمن، وحارة البحر، كما يوجد بها عدد من المساجد التاريخية أبرزها: مسجد عثمان بن عفان، ومسجد الشافعي، ومسجد الباشا، ومسجد عكاش، ومسجد المعمار، وجامع الحنفي، إضافة إلى الأسواق التاريخية، وفي 21 يونيو 2014 أدرجت ضمن مواقع التراث العالمي."
+    "Wander lanes where pilgrims and merchants arrived for centuries, fragrant with coffee and spice.",
+    "تجول في أزقة استقبلت الحجاج والتجار قروناً تعبق بالقهوة والتوابل."
    ],
    "g": [
     {
@@ -124,9 +125,10 @@
     }
    ],
    "h": [
-    "Coral-stone houses with carved roshan balconies along the pilgrim route.",
-    "بيوت من الحجر المرجاني برواشين منقوشة على طريق الحجاج."
+    "Coral houses with carved wooden balconies",
+    "بيوت من الحجر المرجاني برواشين خشبية"
    ],
+   "own": 1,
    "c": [
     21.4833,
     39.1833
@@ -143,8 +145,8 @@
     "الدرعية"
    ],
    "d": [
-    "Diriyah is a town and governorate in Saudi Arabia. Located on the northwestern outskirts of the Saudi capital, Riyadh, Diriyah was the original home of the House of Saud, and served as the capital of the Emirate of Diriyah under the first Saudi dynasty from 1727 to 1818. Today, the town is the seat of the Diriyah Governorate, which also includes the villages of Uyayna, Jubayla, and Al-Ammariyyah, among others—and is part of Riyadh Province. At-Turaif District, the first capital of Saudis in Diriyah, was declared a UNESCO World Heritage Site in 2010.",
-    "الدِّرْعِيَّة مدينة تقع في وسط السعودية، وهي العاصمة التاريخية للدولة السعودية الأولى تقع في إقليم عارض اليمامة التاريخي في نجد، وتتبع إدارياً منطقة الرياض، وهي عاصمة لـمحافظة الدرعية، فيما تبعد عن العاصمة السعودية الرياض حوالي 20 كلم. يحدها من الشمال محافظة حريملاء، ومن الجنوب محافظة ضرما، ومدينة الرياض، ومن الشرق مدينة الرياض، ومن الغرب حريملاء ومحافظة ضرما. الدرعية إحدى أكثر مُحافظات المملكة العربية السعودية تقدماً والأسرع تطوراً. تبلغُ مساحتُها نحو (2020 كم²)، ويقطنها 73,668 نسمة، حسب إحصائية الهيئة العامة للإحصاء لعام 2017، وتبلغُ نِسبة السعوديين من إجمالي عددِ السكان في الدرعية نحو 65% فيما يشكلُ غير السعوديين ما نسبته 35%."
+    "Restored mud-brick palaces of At-Turaif glow at night above palm gardens on the edge of Riyadh.",
+    "قصور الطريف الطينية المرممة تتلألأ ليلاً فوق بساتين النخيل على أطراف الرياض."
    ],
    "g": [
     {
@@ -172,6 +174,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/3.0/"
     }
    ],
+   "h": [
+    "Where the Saudi story began",
+    "من هنا بدأت الحكاية السعودية"
+   ],
+   "own": 1,
    "c": [
     24.7333,
     46.5756
@@ -188,8 +195,8 @@
     "المسجد الحرام، مكة المكرمة"
    ],
    "d": [
-    "Masjid al-Haram, also known as the Great Mosque of Mecca, is a mosque in Mecca, Saudi Arabia, serving as the holiest and most important mosque in Islam. As of 2026, the Great Mosque is the largest mosque in the world. The Great Mosque is considered, alongside the Quba Mosque in Medina, among the earliest mosques in Islam. According to Islamic scholars, Abraham is seen as having built the Kaaba in Mecca, and consequently its sanctuary, which according to the Muslim view is seen as the first mosque that ever existed.",
-    "المَسْجِدُ الحَرَام هو أعظم مسجد في الإسلام ويقع في قلب مدينة مكة غرب المملكة العربية السعودية، تتوسطه الكعبة المشرفة التي هي أول بيت وضع للناس على وجه الأرض ليعبدوا الله فيه تبعاً للعقيدة الإسلامية، وهذه هي أعظم وأقدس بقعة على وجه الأرض عند المسلمين. والمسجد الحرام هو قبلة المسلمين في صلاتهم، وإليه يحجون. سمي بالمسجد الحرام لحرمة القتال فيه منذ دخول النبي محمد إلى مكة المكرمة منتصراً. ويؤمن المسلمون أن الصلاة فيه تعادل مئة ألف صلاة. ذكر في القرآن: ﴿إِنَّ أَوَّلَ بَيْتٍ وُضِعَ لِلنَّاسِ لَلَّذِي بِبَكَّةَ مُبَارَكًا وَهُدًى لِلْعَالَمِينَ ۝٩٦﴾(1) (سورة آل عمران، الآية 96)."
+    "Around the Kaaba, pilgrims from every nation move as one. The holiest mosque of Islam welcomes Muslim visitors day and night.",
+    "حول الكعبة المشرفة يطوف الحجاج من كل الأمم كأنهم واحد. أقدس مساجد الإسلام يستقبل المسلمين ليلاً ونهاراً."
    ],
    "g": [
     {
@@ -226,9 +233,10 @@
     }
    ],
    "h": [
-    "The Kaaba, the qibla of Muslims everywhere and the heart of Hajj and Umrah. Entry to Makkah is for Muslims only.",
-    "الكعبة المشرفة قبلة المسلمين في كل مكان وقلب الحج والعمرة. دخول مكة المكرمة مقصور على المسلمين."
+    "The heart toward which millions turn",
+    "القلب الذي تتوجه إليه الملايين"
    ],
+   "own": 1,
    "c": [
     21.4225,
     39.8261
@@ -236,16 +244,7 @@
    "s": [
     "Masjid al-Haram",
     "المسجد الحرام"
-   ],
-   "v": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/f4/Great_Mosque_of_Mecca_%284k_video%29_-_May_27%2C_2014.webm/Great_Mosque_of_Mecca_%284k_video%29_-_May_27%2C_2014.webm.480p.vp9.webm",
-    "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Great_Mosque_of_Mecca_%284k_video%29_-_May_27%2C_2014.webm/960px-Great_Mosque_of_Mecca_%284k_video%29_-_May_27%2C_2014.webm.jpg",
-    "d": 60,
-    "f": "Great Mosque of Mecca (4k video) - May 27, 2014.webm",
-    "a": "SHeGaRDeQ8i",
-    "l": "CC BY 3.0",
-    "lu": "https://creativecommons.org/licenses/by/3.0"
-   }
+   ]
   },
   {
    "k": "rel",
@@ -254,8 +253,8 @@
     "المسجد النبوي الشريف، المدينة المنورة"
    ],
    "d": [
-    "The Prophet's Mosque is the second mosque built by the Islamic prophet Muhammad in Medina, after the Quba Mosque, as well as the second largest mosque and holiest site in Islam, after the Masjid al-Haram in Mecca, in the Saudi region of the Hejaz. The mosque is located at the heart of Medina, and is a major site of pilgrimage that falls under the purview of the Custodian of the Two Holy Mosques. Muhammad himself was involved in the construction of the mosque.",
-    "ٱلْمَسْجِدُ ٱلنَّبَوِيّ أو ٱلْحَرَمُ ٱلنَّبَوِيّ أو مَسْجِدُ ٱلنَّبِيّ أحد أكبر المساجد في العالم وثاني أقدس موقع في الإسلام (بعد المسجد الحرام في مكة المكرمة)، وهو المسجد الذي بناه النبي محمد في المدينة المنورة بعد هجرته سنة 1 هـ الموافق 622 بجانب بيته بعد بناء مسجد قباء. مرّ المسجد بعدّة توسعات عبر التاريخ، مروراً بعهد الخلفاء الراشدين والدولة الأموية والعباسية والعثمانية، وأخيراً في عهد الدولة السعودية حيث تمت أكبر توسعة له عام 1994. ويعتبر المسجد النبوي أول مكان في شبه الجزيرة العربية يتم فيه الإضاءة عن طريق استخدام المصابيح الكهربائية عام 1327 هـ الموافق 1909."
+    "Great umbrellas open over marble courts in a city known for its calm. A visit Muslims treasure for life.",
+    "مظلات عظيمة تنفتح فوق ساحات رخامية في مدينة عُرفت بالطمأنينة. زيارة يعتز بها المسلم عمره كله."
    ],
    "g": [
     {
@@ -292,9 +291,10 @@
     }
    ],
    "h": [
-    "Founded by the Prophet in 622, crowned by the Green Dome and shaded by giant umbrellas.",
-    "أسسه النبي ﷺ سنة 622م، تعلوه القبة الخضراء وتظلل ساحاته المظلات العملاقة."
+    "Serenity beneath the green dome",
+    "سكينة تحت القبة الخضراء"
    ],
+   "own": 1,
    "c": [
     24.4683,
     39.6108
@@ -311,8 +311,8 @@
     "جبل النور وغار حراء"
    ],
    "d": [
-    "Jabal al-Nour is a mountain near Mecca in the Hejaz region of Saudi Arabia. The mountain houses the grotto or cave of Hira. It is here where the Islamic prophet Muhammad is said to have received his first revelation of the Quran from the angel Jibra'il, which consists of the first five ayat of Surah Al-Alaq. The mountain itself is 642 m (2,106 ft) tall; with 1750 steps to the top that can take anywhere between half an hour and three hours to ascend. Jabal al-Nour is a major tourist destination for visitors and pilgrims.",
-    "جبل النور من أهم الأماكن في تاريخ الإسلام وسيرة نبيه محمد صلى الله عليه وسلم؛ يقع شمال شرقي المسجد الحرام على مسافة أربعة كيلومترات، وفي أعلى قمة الجبل من الناحية الجنوبية الغربية يقع غار حراء الذي كان النبي صلى الله عليه وسلم يخلو فيه بنفسه ليتعبد قبل البعثة؛ وفيه نزل عليه الوحي بأول آية في القرآن: ﴿اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ ۝١﴾."
+    "A steep climb before dawn leads to the small cave where the first verses of the Quran were revealed.",
+    "صعود شاق قبل الفجر يقود إلى الغار الصغير حيث نزلت أولى آيات القرآن."
    ],
    "g": [
     {
@@ -349,9 +349,10 @@
     }
    ],
    "h": [
-    "The mountain above Makkah where the first revelation came in 610.",
-    "الجبل المطل على مكة حيث نزل الوحي أول مرة سنة 610م."
+    "The mountain of the first revelation",
+    "جبل الوحي الأول"
    ],
+   "own": 1,
    "c": [
     21.4581,
     39.8614
@@ -368,8 +369,8 @@
     "مسجد قباء"
    ],
    "d": [
-    "The Quba Mosque is a mosque located in Medina in the Hejaz region of Saudi Arabia, first built in the lifetime of the Islamic prophet Muhammad in the 7th century. It is thought to be the first mosque in the world, established on the first day of Muhammad's emigration to Medina. Its first stone is said to have been laid by the prophet, and the structure completed by his companions. The mosque was subsequently modified across the centuries until the 1980s, when it was completely replaced by a new building that stands today.",
-    "مَسْجِدُ قُبَاءٍ أول مسجد بُني في الإسلام، وأول مسجد بُني في المدينة النبوية، ومن حيثُ الأوليةُ فإن المسجد الحرام أول بيت وُضِعَ للناس ومسجد قُباء أول مسجد بناه المسلمون، وهو أيضًا أكبر مساجد المدينة بعد المسجد النبوي. يقع المسجد إلى الجنوب من المدينة المنورة، وبناه النبي محمد صلى الله عليه وسلم حين هاجر من مكة متوجهًا إلى المدينة، وقد اهتمَّ المسلمون من بعده بعِمارة المسجد في العصور التالية، فجدَّده عثمان بن عفان، ثم عمر بن عبد العزيز في عهد الوليد بن عبد الملك، وتتابع الخلفاءُ من بعدهم على توسيعه وتجديد بنائه؛ ووسَّعه السلطان قايتباي، ثم تبعه السلطان العثماني محمود الثاني وابنه السلطان عبد المجيد الأول، حتى كانت التوسعة الأخيرة في عهد الدولة السعودية."
+    "White domes and palm courtyards mark the place where the Prophet laid the foundations on arriving in Madinah.",
+    "قباب بيضاء وأفنية نخيل في الموضع الذي وضع فيه النبي أساسه عند قدومه المدينة."
    ],
    "g": [
     {
@@ -405,6 +406,11 @@
      "lu": "https://creativecommons.org/licenses/by/2.0"
     }
    ],
+   "h": [
+    "The first mosque of Islam",
+    "أول مسجد في الإسلام"
+   ],
+   "own": 1,
    "c": [
     24.4392,
     39.6172
@@ -421,8 +427,8 @@
     "جبل عرفة"
    ],
    "d": [
-    "Mount Arafat is a granodiorite hill about 20 km (12 mi) southeast of Mecca, in the province of the same name in Saudi Arabia. It is approximately 70 m (230 ft) in height, with its highest point sitting at an elevation of 454 metres (1,490 ft). The Islamic prophet Muhammad, before becoming a prophet, would break the tradition of his tribe, the Quraysh, by standing at Arafat with the other Arabs, much to the shock of his fellow Qurayshite Jubayr ibn Mut'im who highlighted that he was a part of the Hums and questioning what business he had there.",
-    "عَرَفَةُ هوَ جبل في المملكة العربية السُعودية يقع على الطَريق بين مكة وَالطائف، حيث يَبعُد عن مكة حوالي 22 كيلومترا وعلى بُعد 10 كيلومترات من منى و 6 كيلومترات من مزدلفة. تُقام عنده أَهم مناسك الحج، والتي تسمى بوقفة عرفة وذلك في يوم التاسع من شهر ذي الحجة. وتعد الوقفة بعرفة أهم مناسك الحج كما قال الرسول محمد: «الحَجُّ عَرَفَةُ». يصل طول جبل عرفة إلى 300 متر، ووسط قمته شاخص طوله سبعة أمتار ليميزه عن بقية الجبال."
+    "On the day of Arafah the plain turns white with pilgrims in prayer.",
+    "في يوم عرفة يبيضّ السهل بالحجاج في ثياب الإحرام والدعاء."
    ],
    "g": [
     {
@@ -458,6 +464,11 @@
      "lu": "https://creativecommons.org/licenses/by/3.0"
     }
    ],
+   "h": [
+    "Where the pilgrimage reaches its summit",
+    "حيث يبلغ الحج ذروته"
+   ],
+   "own": 1,
    "c": [
     21.3547,
     39.9839
@@ -474,8 +485,8 @@
     "الحِجر، العلا"
    ],
    "d": [
-    "Hegra, also known as Mada'in Salih, is an archaeological site located in the area of Al-'Ula within Medina Province in the Hejaz region, Saudi Arabia. A majority of the remains date from the time of the Nabataean Kingdom, when the city was founded. The site constituted the kingdom's southernmost and second largest city after its capital, Petra (modern-day Jordan). Traces of Lihyanite and Roman occupation before and after the Nabataean rule, respectively, can also be found.",
-    "مَدَائِن صَالِح كانت تعرف قديماً بـ الحِجْر، هي موقع أثري يقع في إقليم الحجاز في شبه الجزيرة العربية، شمال غرب المملكة العربية السعودية وتحديداً في محافظة العُلا التابعة لمنطقة المدينة المنورة. يحتل المكان موقعاً إستراتيجياً على الطريق الذي يربط جنوب شبه الجزيرة العربية ببلاد الرافدين وبلاد الشام ومصر، كما أن للمكان شهرته التاريخية التي استمدّها من موقعه على طريق التجارة القديم الذي يربط جنوب شبه الجزيرة العربية والشام، والحجر اسم ديار ثمود بوادي القرى بين المدينة المنورة وتبوك."
+    "The Nabataeans cut monumental façades into lone sandstone rocks, still crisp after two thousand years.",
+    "نحت الأنباط واجهات مهيبة في صخور رملية منفردة ما زالت واضحة بعد ألفي عام."
    ],
    "g": [
     {
@@ -512,9 +523,10 @@
     }
    ],
    "h": [
-    "Monumental Nabataean tombs carved into lone sandstone hills.",
-    "مقابر نبطية ضخمة منحوتة في جبال رملية منفردة."
+    "Tombs carved into golden mountains",
+    "مقابر منحوتة في جبال ذهبية"
    ],
+   "own": 1,
    "c": [
     26.7917,
     37.9528
@@ -531,8 +543,8 @@
     "قرية الفاو"
    ],
    "d": [
-    "Qaryat Al Faw, also known as Qaryat Dhat Kahil, was once the capital of the Kingdom of Kinda, now an archaeological site. It is located about 100 km south of Wadi ad-Dawasir, and about 700 km southwest of Riyadh, the capital city of Saudi Arabia. The archeological site reveals various features such as residential houses, markets, roads, cemeteries, temples, and water wells. The tutelary deity of Qaryat al-Faw is thought to have been Kahl. The pantheon of the city also included other deities, such as Shams.",
-    "قرية الفاو الأثرية عاصمة مملكة كندة الأولى أحد الممالك العربية القديمة في نجد، ومن أهم المواقع الأثرية في شبه الجزيرة العربية؛ لأنها عبارة عن تجسيد متكامل للمدن العربية قبل الإسلام، وتقع في المملكة العربية السعودية، في الجنوب الغربي من العاصمة الرياض بمسافة 700 كم، وتحديدا جنوب غرب محافظة السليل بحوالي 100 كم، وجنوب محافظة وادي الدواسر بنفس المسافة تقريبا، وبالتحديد في المنطقة التي يتداخل ويتقاطع فيها وادي الدواسر مع جبال طويق عند فوهة مجرى قناة تسمى «الفاو» والتي استمدت القرية اسمها الحديث منها تعريفاً وتمييزا لها عن باقي القرى المجاورة لها، وتشرف قرية الفاو على الحافة الشمالية الغربية للربع الخالي في السعودية، وتبعد قرابة 300 كم شمال نجران، تُعد من أكبر وأشهر المواقع الأثرية في السعودية، كانت تعرف في العصور الغابرة باسم «ذات كهل» نسبة للتمثال…"
+    "At the edge of the Empty Quarter lie the markets, temples and paintings of an ancient Arab kingdom.",
+    "على حافة الربع الخالي أسواق ومعابد ورسوم لمملكة عربية قديمة."
    ],
    "g": [
     {
@@ -568,6 +580,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    ],
+   "h": [
+    "A lost caravan capital",
+    "عاصمة قوافل مفقودة"
+   ],
+   "own": 1,
    "c": [
     19.7649,
     45.1634
@@ -584,8 +601,8 @@
     "تيماء"
    ],
    "d": [
-    "Tayma, also spelled Tema, is a Saudi city and governorate, in Tabuk Province, and major oasis with a long history of habitation. It is located in northwestern Saudi Arabia at the point where the trade route between Medina and Dumah (Sakaka) begins to cross in the western portion of the Nafud desert. Tayma lies about 264 km (164 mi) southeast of Tabuk and approximately 400 km (250 mi) north of Medina.",
-    "تيماء إحدى مدن المملكة العربية السعودية، تقع تاريخيًا وجغرافيًا في الجزء الشمالي الغربي من جزيرة العرب حيث استوطنها وبناها العرب القدماء من الثموديين والعماليق وغيرهم من الأقوام القدماء في قديم الزمان. وهي حاليًا إحدى مدن السعودية المركز وتقع بالتحديد بين المدينة المنورة ومدينة تبوك وهي تابعة لمنطقة تبوك إداريًا، حيث كانت قديما تابعة إدارياٌ لمنطقة حائل."
+    "Ancient ramparts and a great well tell of a crossroads of the incense routes.",
+    "أسوار عتيقة وبئر عظيمة تحكي عن ملتقى طرق البخور."
    ],
    "g": [
     {
@@ -605,6 +622,11 @@
      "lu": ""
     }
    ],
+   "h": [
+    "An oasis with walls older than empires",
+    "واحة بأسوار أقدم من الإمبراطوريات"
+   ],
+   "own": 1,
    "c": [
     27.6297,
     38.5439
@@ -621,8 +643,8 @@
     "حافة العالم، جبل طويق"
    ],
    "d": [
-    "Jabal Tuwaiq or Tuwaiq Escarpment is a narrow escarpment that cuts through the plateau of Najd in central Arabia, running approximately 800 km (500 miles) from the southern border of Al-Qasim in the north to the northern edge of the Rub' al Khali desert near Wadi ad-Dawasir in the south. It is 600 m (2,000 ft) high and also has a Middle Jurassic stratigraphic section. The eastern side slopes downwards gradually whilst the western side ends in an abrupt manner.",
-    "جبل طويق أحد أهم المعالم الجغرافية في الجزيرة العربية، وأحد أبرز المعالم الطوبوغرافية التي يمكن رؤيتها من الفضاء الخارجي، يقع في المملكة العربية السعودية، وهو قلب إقليم اليمامة التاريخي وإقليم نجد. اسم الجبل طويق تصغير لكلمة طوق وتصغير الأسماء لتمليحها عادة قديمة عند العرب. طويق من أقدم الآثار في نجد التي عرفها شعوب الجزيرة العربية منذ زمنٍ طويل فالحفريات الأثرية العالمية الجارية اليوم تحت إشراف الهيئة العامة للسياحة والتراث الوطني تغوص عميقًا حتى ما قبل التاريخ، لتكشف عن الكثير من التفاصيل المثيرة التي تتعلق بالهجرات الإنسانية القديمة، وتؤكد وجود قرى قديمة على امتداد جبال طويق."
+    "Cliffs drop to a plain that runs to the horizon. Come for sunset and bring a blanket.",
+    "جروف تهوي إلى سهل يمتد حتى الأفق. تعال عند الغروب وأحضر بساطاً."
    ],
    "g": [
     {
@@ -659,9 +681,10 @@
     }
    ],
    "h": [
-    "Cliffs drop suddenly to an endless plain northwest of Riyadh.",
-    "جروف تنحدر فجأة إلى سهل لا نهاية له شمال غرب الرياض."
+    "Where the land simply stops",
+    "حيث تنتهي الأرض فجأة"
    ],
+   "own": 1,
    "s": [
     "Tuwaiq",
     "جبل طويق"
@@ -674,8 +697,8 @@
     "الربع الخالي"
    ],
    "d": [
-    "The Rub' al Khali is a desert encompassing most of the southern third of the Arabian Peninsula. The desert covers some 650,000 km2 (250,000 sq mi), including parts of Saudi Arabia, Oman, the United Arab Emirates, and Yemen. It is part of the larger Arabian Desert.",
-    "الرُّبع الخالي أكبر صحراء رملية (متّصلة) في العالم، وهي جزء من الصحراء العربية رابع أكبر صحراء في العالم. وتحتل الثلث الجنوبي الشرقي من شبه الجزيرة العربية، ويتجزء الربع الخالي حالياً بين أربع دول هي السعودية واليمن وعُمان والإمارات، ويقع الجزء الأعظم منه داخل الأراضي السعودية. تبلغ مساحتها 430,000 كيلو متر مربع، وتمثل 67,7% من مجمل التجمعات الرملية في المملكة، فتمتد ألف كيلو متر طولاً وخمس مائة كيلو متر عرضاً. وترتفع فيها كثبان رملية ثلاث مائة متر وتتحرك باستمرار جاعلة الربع الخالي منعدم المعالم الثابتة."
+    "The greatest continuous sand desert on earth, with dunes in shades of apricot and rose.",
+    "أعظم صحراء رملية متصلة على الأرض بكثبان بلون المشمش والورد."
    ],
    "g": [
     {
@@ -703,6 +726,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
     }
    ],
+   "h": [
+    "The Empty Quarter",
+    "الربع الخالي"
+   ],
+   "own": 1,
    "c": [
     20,
     50
@@ -719,8 +747,8 @@
     "العلا"
    ],
    "d": [
-    "al-Ula, officially AlUla, is an ancient Arabian oasis city and governorate located in Medina Province, Saudi Arabia, 350 kilometres (220 miles) northwest of the city of Medina. Situated in the Hejaz, a region that features prominently in the history of Islam as well as several pre-Islamic Semitic civilizations, al-Ula was a market city on the historic incense trade route that linked India and the Persian Gulf to the Levant and Europe.",
-    "العلا إحدى مدن المملكة العربية السعودية، تقع شمال غرب المملكة العربية السعودية وتقع ضمن نطاق هضبة حسمى الجغرافية شمالي الحجاز وتتبع إدارياً لإمارة منطقة المدينة المنورة، وتبعد عن مركز الإمارة تقريبًا 300 كيلو متر شمالًا، وعاصمة لمحافظة العلا. يصل عمر الاستيطان البشري فيها إلى نحو 4000 عام، وهي أحد أهم الوجهات السياحية في السعودية وتعد من أقدم المناطق التي شهدت على قيام حضارات كثيرة مثل حضارة الأنباط والقيداريون واللحيانييون. ذكر ياقوت الحموي العلا في معجمه، بضم أوله، والقصر، وهو جمع العليا، وهو اسم لموضع من ناحية وادي القرى بينها وبين الشام، نزل بها النبي محمد صلى الله عليه وسلم في طريقه إلى غزوة تبوك، وحدد بها مكانًا لمسجد وضع حدوده بالعظام فبناه أهلها بعد ذلك وأسموه مسجد العظام."
+    "Sandstone giants, an old mud town, a palm oasis and concerts under the stars.",
+    "عمالقة من الحجر الرملي وبلدة طينية عتيقة وواحة نخيل وحفلات تحت النجوم."
    ],
    "g": [
     {
@@ -756,6 +784,11 @@
      "lu": "https://creativecommons.org/licenses/by/2.0"
     }
    ],
+   "h": [
+    "An open-air gallery of rock and sky",
+    "معرض مفتوح من صخر وسماء"
+   ],
+   "own": 1,
    "c": [
     26.6089,
     37.9236
@@ -772,8 +805,8 @@
     "جزر فرسان"
    ],
    "d": [
-    "The Farasan Islands, are an archipelago in the Red Sea, located some 40 km off the coast of Jizan. Most of the archipelago falls within Saudi Arabia, although its southern extension is Yemeni. The Islands have since Roman times constituted a stopping-off point for maritime activity and, at times, a base for naval forces in the southern Red Sea region. Administratively, the islands form the Farasan Islands Governorate of Jazan Province. The governorate's capital is the city of Farasan, on Great Farasan Island.",
-    "جزر فرسان هي أرخبيل جزر تقع في جنوب البحر الأحمر تابعة لمنطقة جازان جنوب غرب المملكة العربية السعودية، تتكون من عدة جزر أهمها جزيرة فرسان والسقيد وقماح ودمسك وزفاف ودوشك وكيرة وجزيرة سلوبة. كما أن فرسان تحتوي على آثار عديدة من أبرزها؛ القلعة البرتغالية ومباني غرين ومسجد النجدي ووادي مطر ومنزل الرفاعي و بيت الجرمل والكدمي وقلعة لقمان والعرضي."
+    "White beaches, mangroves and gazelles, surrounded by rich coral waters.",
+    "شواطئ بيضاء وأشجار قرم وغزلان تحيط بها مياه غنية بالمرجان."
    ],
    "g": [
     {
@@ -810,9 +843,10 @@
     }
    ],
    "h": [
-    "Coral gardens, mangroves and gazelles in the southern Red Sea.",
-    "حدائق مرجانية وأشجار قرم وغزلان في جنوب البحر الأحمر."
+    "Unspoilt islands of the south",
+    "جزر الجنوب البكر"
    ],
+   "own": 1,
    "c": [
     16.8,
     41.85
@@ -829,8 +863,8 @@
     "محافظة أملج"
    ],
    "d": [
-    "Umluj is a governorate in the Tabuk Province of Saudi Arabia. Its administrative seat is the city of Umluj.",
-    "محافظة أملج هي إحدى محافظات منطقة تبوك في السعودية، وعاصمتها الإدارية مدينة أملج."
+    "Turquoise shallows and scattered sandy islands a short boat ride from shore.",
+    "مياه فيروزية ضحلة وجزر رملية متناثرة على مسافة قصيرة بالقارب."
    ],
    "g": [
     {
@@ -842,6 +876,11 @@
      "lu": "https://creativecommons.org/licenses/by/2.0"
     }
    ],
+   "h": [
+    "The Red Sea as you dreamed it",
+    "البحر الأحمر كما حلمت به"
+   ],
+   "own": 1,
    "c": [
     25.3333,
     37.4167
@@ -858,8 +897,8 @@
     "البحر الأحمر"
    ],
    "d": [
-    "The Red Sea is a mediterranean sea lying between the Arabian Peninsula and Africa. It is an inlet of the Indian Ocean. Its connection to the ocean is in the south, through the Bab-el-Mandeb Strait and the Gulf of Aden. To the north of the Red Sea lies the Sinai Peninsula, the Gulf of Aqaba, and the Gulf of Suez, which leads to the Suez Canal. It is underlain by the Red Sea Rift, which is part of the Great Rift Valley. The Red Sea has a surface area of roughly 438,000 km2 (169,000 sq mi), is about 2,250 km (1,400 mi) long, and 355 km (221 mi) across at its widest point.",
-    "البحر الأحمر أو بحر القُلزُم أو بحر الحبشة يعدّ هو والخليج العربي مدخل مياه بحر المحيط الهندي، الواقع بين إفريقيا وآسيا. والاتصال مع المحيط في الجنوب من خلال مضيق باب المندب وخليج عدن. وفي الشمال يحدّه شبه جزيرة سيناء وخليج العقبة وخليج السويس (الذي يؤدي إلى قناة السويس). البحر الأحمر أحد المحميات البيئية التي حدّدها الصندوق العالمي للحياة البرية وعددها 200. يقع على جزء من الوادي المُتصدّع الكبير، تبلغ مساحة البحر الأحمر تقريبًا 438,000 كيلومترًا مُربّعًا."
+    "Dive or snorkel among bright coral along a long and quiet coastline.",
+    "اغطس بين مرجان زاهٍ على ساحل طويل هادئ."
    ],
    "g": [
     {
@@ -895,6 +934,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
     }
    ],
+   "h": [
+    "Reefs that have barely been touched",
+    "شعاب تكاد لم تُمس"
+   ],
+   "own": 1,
    "c": [
     22,
     38
@@ -911,8 +955,8 @@
     "فوهة الوعبة"
    ],
    "d": [
-    "Al Wahbah Crater, also Maqlaʿ Ṭamiyyah, is a volcanic crater, which is about 250 kilometres (160 miles) away from Ta'if on the western edge of the Harrat Kishb basalt plateau in the Hejazi region of Saudi Arabia (lat. 22.90632, lon. 41.13849). The Harrat Kishb plateau contains many volcanic cones. It is 250 m (820 ft) deep and two kilometres (1+1⁄4 miles) in diameter. The bottom of the crater is covered with white sodium phosphate crystals.",
-    "فوهة الوعبة (محلياً: مقلع طمية) حفرة عميقة في الأرض بقطر دائري يبلغ 3 كيلومترات وبعمق 380 مترا، وهي الأكبر من نوعها في الشرق الأوسط. تقع على بعد 254 كم من مدينة الطائف. يكسو وسط الفوهة طبقة ملحية بيضاء اللون ويعتقد أن سبب تكونها يرجع إلى أن مياه الأمطار تتجمع في قاع الفوهة مكونة بحيرة صغيرة ضحلة لاتتسرب إلى باطن الأرض. اختيرت فوهة الوعبة ضمن أفضل 100 موقع للتراث الجيولوجي في العالم لعام 2024، من قبل الاتحاد الدولي للعلوم الجيولوجية IUGS ومنظمة الأمم المتحدة للتربية والعلم والثقافة (اليونيسكو)."
+    "Walk the rim of a vast volcanic crater, then climb down to the gleaming salts.",
+    "امشِ على حافة فوهة بركانية هائلة ثم انزل إلى أملاحها اللامعة."
    ],
    "g": [
     {
@@ -941,9 +985,10 @@
     }
    ],
    "h": [
-    "A volcanic bowl about 2 km wide with a floor of white salt.",
-    "فوهة بركانية قطرها نحو كيلومترين بقاع من الملح الأبيض."
+    "A perfect bowl with a white floor",
+    "فوهة مستديرة بقاع أبيض"
    ],
+   "own": 1,
    "c": [
     22.9,
     41.1389
@@ -960,8 +1005,8 @@
     "متنزه عسير الوطني"
    ],
    "d": [
-    "Asir National Park is a national park in Saudi Arabia's Asir Province. It was established in 1981.",
-    "متنزه عسير الوطني، أحد المتنزهات الوطنية في المملكة العربية السعودية، وقد شُرع في إعداد الدراسات والتصاميم لهذا المتنزه في عام 1976م وبعد ثلاث سنوات (1979) بدأ تنفيذ المشروع، وأفتتح المتنزه أبوابه للزوار عام 1981م."
+    "Juniper forests, terraced villages and cool mist when the lowlands bake.",
+    "غابات عرعر وقرى مدرجة وضباب بارد حين تشتد حرارة السهول."
    ],
    "g": [
     {
@@ -973,6 +1018,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    ],
+   "h": [
+    "Green Arabia above the clouds",
+    "الجزيرة الخضراء فوق الغيم"
+   ],
+   "own": 1,
    "c": [
     17.9222,
     42.2278
@@ -989,8 +1039,8 @@
     "واحة الأحساء"
    ],
    "d": [
-    "Al-Ahsa Oasis, also known as al-Ḥasāʾ or Hajar, is an oasis and historical region in eastern Saudi Arabia. Al-Ahsa Governorate, which makes up much of the country's Eastern Province, is named after it. The oasis is located about 60 km (37 miles) inland from the coast of the Persian Gulf. Al-Ahsa Oasis comprises four main cities and 22 villages. The cities include Al-Mubarraz and Al-Hofuf, two of the largest cities in Saudi Arabia.",
-    "واحة الْأَحْسَاء؛ المعروفة أيضًا باسم الْحَسَاء أو هَجَر، هي منطقة تاريخية تقليدية في شرق المملكة العربية السعودية، تقع في محافظة الأحساء وهي تشكل معظم المنطقة الشرقية. تقع الواحة على بعد حوالي 60 كلومتر (37 ميل) من ساحل الخليج العربي. تُعد واحة الأحساء أكبر واحة في العالم، حيث تبلغ مساحتها حوالي 85.4 كلومتر مربع (33.0 ميلمتر مربع). تتوفر على أكثر من 2.5 مليون شجرة نخيل بما في ذلك نخيل التمر، التي تتغذى من طبقة مياه جوفية ضخمة ومروية من خلال تدفق أكثر من 280 بئرًا أرتوازيًا، مما يسمح بالزراعة على مدار السنة في منطقة صحراوية رملية."
+    "One of the largest oases on earth, famed for dates, springs and pottery.",
+    "من أكبر الواحات على الأرض تشتهر بالتمر والعيون والفخار."
    ],
    "g": [
     {
@@ -1002,6 +1052,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
     }
    ],
+   "h": [
+    "Millions of palms and hidden caves",
+    "ملايين النخيل ومغارات خفية"
+   ],
+   "own": 1,
    "c": [
     25.4294,
     49.6219
@@ -1018,8 +1073,8 @@
     "الرياض"
    ],
    "d": [
-    "Riyadh is the capital and largest city of Saudi Arabia, as well as the largest city on the Arabian Peninsula. It serves as the administrative capital of both the Riyadh Province and the Riyadh Governorate. It has been the Saudi capital since 1824, when it was designated as the seat of the Second Saudi State; the current form of the metropolis largely emerged in the 1950s as an expansion of the 18th-century walled town, following the dismantling of its defensive fortifications.",
-    "الرِّيَاض هي عاصمة المملكة العربية السعودية، وأكبر مدنها وثالث أكبر عاصمة عربية من حيث عدد السكان. تقع الرياض وسط شبه الجزيرة العربية في هضبة نجد، على ارتفاع 600 متر فوق مستوى سطح البحر. وهي مقر إمارة منطقة الرياض حسب التقسيم الإداري للمناطق السعودية. يسكن مدينة الرياض 7.009.120 مليون نسمة وفق إحصائيات تعداد السعودية 2022. وتعتبر العاصمة السعودية إحدى أسرع مدن العالم توسعًا، فخلال نصف قرن من نشأتها اتسعت مساحة المدينة الصغيرة إلى 1800 كيلو متر مربع، حتى بلغت 3.115 كم2."
+    "Sky bridges and galleries on one side, old souqs and Najdi feasts on the other.",
+    "جسور معلقة وصالات فن من جهة، وأسواق قديمة وولائم نجدية من أخرى."
    ],
    "g": [
     {
@@ -1056,9 +1111,10 @@
     }
    ],
    "h": [
-    "Kingdom Centre's sky bridge and the souqs of Al-Zal in one evening.",
-    "جسر برج المملكة المعلّق وأسواق الزل في أمسية واحدة."
+    "Ambition in glass, heritage in clay",
+    "طموح من زجاج وتراث من طين"
    ],
+   "own": 1,
    "c": [
     24.6383,
     46.715
@@ -1075,8 +1131,8 @@
     "جدة"
    ],
    "d": [
-    "Jeddah is the largest city in Mecca Province, the second-largest city in Saudi Arabia after Riyadh, and the country's main commercial center. It is in the Hejaz region on the Red Sea coast. The city's metropolitan area is coterminous with Jeddah Governorate. Its prominence grew in 647 CE when the Caliph Uthman of the Rashidun Caliphate designated it as the main port serving travelers to Mecca. Jeddah is the largest city in Hejaz and the ninth-largest in the Middle East.",
-    "جَدَّة أو جِدَّة أو جُدَّة هي مدينة ومركز محافظة جدة إحدى محافظات منطقة مكة المكرمة، وتقع في غرب المملكة العربية السعودية على ساحل البحر الأحمر."
+    "A long corniche, a towering fountain, street art and the best seafood.",
+    "كورنيش طويل ونافورة شاهقة وفن في الشوارع وأطيب المأكولات البحرية."
    ],
    "g": [
     {
@@ -1112,6 +1168,11 @@
      "lu": "https://creativecommons.org/licenses/by/2.0"
     }
    ],
+   "h": [
+    "The gateway with a sea breeze",
+    "البوابة ذات النسيم البحري"
+   ],
+   "own": 1,
    "c": [
     21.5433,
     39.1728
@@ -1128,8 +1189,8 @@
     "الطائف"
    ],
    "d": [
-    "Taif is a city and governorate in Mecca Province in Saudi Arabia. Located at an elevation of 1,879 m (6,165 ft) in the slopes of the Hijaz Mountains, which themselves are part of the Sarat Mountains, the city has a population of 563,282 people in 2022, making it one of the most populous cities in the kingdom. There is a belief that Taif is indirectly referred to in Quran 43:31. The city was visited by the Islamic prophet Muhammad, sometime in the early 7th century, and was inhabited by the tribe of Banu Thaqif.",
-    "الطائف هي مدينة سعودية تقع في الغرب من المملكة العربية السعودية، تابعة لـمنطقة مكة المكرمة على جانبي وادي «وج»، وتبعد عن مدينة مكة المكرمة 75 كم تقريباً وتحيط بها الجبال من جميع الجهات، وترتفع عن سطح البحر بمسافة تتدرج ما بين 1700 م إلى 2500 م، مما أكسبها جواً لطيفاً، ومصيفاً قديماً للأهالي وللمدن الحجازية السعودية القريبة كمكة المكرمة وجدة، وقد أكسبها الموقع مميزات عدة، حيث إنها تُعتبر البوابة الشرقية للحرمين الشريفين عبر مكة المكرمة، كما أنها نقطة التقاء الطرق المتصلة بجميع مناطق المملكة العربية السعودية عبر مناطق ومدن أخرى، كما تضم الطائف ميقاتين من مواقيت الإحرام لأهل نجد وهما: السيل الكبير، للقادمين من المنطقة الوسطى، ووادي محرم، للقادمين من الجنوب."
+    "Cool mountain air, fragrant rose farms in spring and winding roads with grand views.",
+    "هواء جبلي عليل ومزارع ورد فواحة في الربيع وطرق ملتوية بإطلالات خلابة."
    ],
    "g": [
     {
@@ -1165,6 +1226,11 @@
      "lu": "https://creativecommons.org/licenses/by/2.0"
     }
    ],
+   "h": [
+    "The city of roses",
+    "مدينة الورد"
+   ],
+   "own": 1,
    "c": [
     21.2751,
     40.4062
@@ -1173,6 +1239,64 @@
     "Taif",
     "الطائف"
    ]
+  }
+ ],
+ "reels": [
+  {
+   "k": "rel",
+   "t": [
+    "Pilgrims around the Kaaba",
+    "المعتمرون حول الكعبة"
+   ],
+   "hd": "https://videos.pexels.com/video-files/38255868/16243381_1920_1080_60fps.mp4",
+   "max": "https://videos.pexels.com/video-files/38255868/16243383_3840_2160_60fps.mp4",
+   "q": "4K",
+   "v": false,
+   "poster": "https://images.pexels.com/videos/38255868/devotion-eid-faith-grand-mosque-38255868.jpeg",
+   "a": "Yusufsomewhere",
+   "page": "https://www.pexels.com/video/38255868/"
+  },
+  {
+   "k": "arc",
+   "t": [
+    "AlUla old town",
+    "البلدة القديمة في العلا"
+   ],
+   "hd": "https://videos.pexels.com/video-files/18819906/18819906-hd_1920_1080_30fps.mp4",
+   "max": "https://videos.pexels.com/video-files/18819906/18819906-uhd_3840_2160_30fps.mp4",
+   "q": "4K",
+   "v": false,
+   "poster": "https://images.pexels.com/videos/18819906/al-ula-ancient-city-al-ula-ancient-civilization-al-ula-archaeological-sites-al-ula-historical-sites-18819906.jpeg",
+   "a": "Aamirsomewhere",
+   "page": "https://www.pexels.com/video/18819906/"
+  },
+  {
+   "k": "rel",
+   "t": [
+    "The Kaaba at Masjid al-Haram",
+    "الكعبة المشرفة في المسجد الحرام"
+   ],
+   "hd": "https://videos.pexels.com/video-files/35098658/14869469_1920_1080_60fps.mp4",
+   "max": "https://videos.pexels.com/video-files/35098658/14869477_3840_2160_60fps.mp4",
+   "q": "4K",
+   "v": false,
+   "poster": "https://images.pexels.com/videos/35098658/4k-asia-islam-kaaba-35098658.jpeg",
+   "a": "Earth Photart",
+   "page": "https://www.pexels.com/video/35098658/"
+  },
+  {
+   "k": "rel",
+   "t": [
+    "Outside the Grand Mosque of Makkah",
+    "في رحاب المسجد الحرام بمكة"
+   ],
+   "hd": "https://videos.pexels.com/video-files/31673508/13493888_1920_1080_60fps.mp4",
+   "max": "https://videos.pexels.com/video-files/31673508/13493893_3840_2160_60fps.mp4",
+   "q": "4K",
+   "v": false,
+   "poster": "https://images.pexels.com/videos/31673508/al-haram-makkah-kaaba-kaaba-makkah-makkah-city-31673508.jpeg",
+   "a": "Aamirsomewhere",
+   "page": "https://www.pexels.com/video/31673508/"
   }
  ]
 }

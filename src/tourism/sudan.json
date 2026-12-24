@@ -1,32 +1,32 @@
 {
  "intro": {
   "cul": [
-   "Coral-stone Suakin, the National Museum in Khartoum and the Nubian heritage of the Nile.",
-   "سواكن المبنية بالحجر المرجاني والمتحف القومي بالخرطوم وتراث النوبة على النيل."
+   "Legendary hospitality and the living heritage of the Nile.",
+   "كرم ضيافة مشهود وتراث النيل الحي."
   ],
   "rel": [
-   "Omdurman's Sufi life and Mahdist landmarks, and the old Nubian capital of Dongola.",
-   "الحياة الصوفية ومعالم المهدية في أم درمان، ودنقلا العجوز عاصمة النوبة القديمة."
+   "Drums at dusk and the domed memory of old Nubia.",
+   "طبول الغروب وذاكرة النوبة تحت القباب."
   ],
   "arc": [
-   "The pyramids of Meroe, sacred Jebel Barkal, Kerma and the temples of Naqa.",
-   "أهرامات مروي وجبل البركل المقدس وكرمة ومعابد النقعة."
+   "Pyramids and temples where you may be the only visitor.",
+   "أهرامات ومعابد قد تكون فيها الزائر الوحيد."
   ],
   "des": [
-   "The Bayuda and Nubian deserts, crossed by ancient caravan routes.",
-   "صحراء بيوضة والصحراء النوبية التي عبرتها قوافل التجارة القديمة."
+   "Real expedition country between the river and the sea.",
+   "بلاد الرحلات الحقيقية بين النهر والبحر."
   ],
   "sea": [
-   "Coral atolls and clear diving waters off Port Sudan.",
-   "حِلَق مرجانية ومياه صافية للغوص قبالة بورتسودان."
+   "Pristine reefs for those who dive beyond the crowds.",
+   "شعاب بكر لمن يغوص بعيداً عن الزحام."
   ],
   "nat": [
-   "The volcanic massif of Jebel Marra and the wildlife of Dinder.",
-   "كتلة جبل مرة البركانية والحياة البرية في الدندر."
+   "Green volcanic heights rising from the plains.",
+   "مرتفعات بركانية خضراء تنهض من السهول."
   ],
   "urb": [
-   "Khartoum at the meeting of the two Niles, and Kassala below its granite peaks.",
-   "الخرطوم عند ملتقى النيلين، وكسلا تحت جبال التاكا الجرانيتية."
+   "Where two Niles meet and coffee is poured beneath granite peaks.",
+   "حيث يلتقي النيلان وتُسكب القهوة تحت قمم الغرانيت."
   ]
  },
  "sites": [
@@ -37,8 +37,8 @@
     "سواكن"
    ],
    "d": [
-    "Suakin or Sawakin is a port city in northeastern Sudan, on the west coast of the Red Sea. It was formerly the region's chief port, but is now secondary to Port Sudan, about 50 kilometres (30 mi) north. Suakin used to be considered the height of medieval luxury on the Red Sea, but the old city built of coral is now in ruins. In 1983, the adjacent historic mainland town, known as the Geyf, had a population of 18,030. In 2008, Suakin had a population of 82,150 according to the census of the same year.",
-    "سَواكِنْ مدينة تاريخية تقع في شمال شرق السودان، على الساحل الغربي للبحر الأحمر على ارتفاع 66 متراً (216.6 قدماً) فوق سطح البحر، وتبعد عن العاصمة الخرطوم حوالي 642 كيلومتراً (398.9 ميلاً) إلى الشرق، وعن مدينة بورتسودان 54 كيلومتراً (33.5 ميلاً). تضم سواكن منطقة أثرية غنية، وكانت تاريخياً الميناء البحري الرئيسي للسودان ولحجاج إفريقيا المتوجهين إلى الحجاز، وقد شُيدت المدينة القديمة فوق جزيرة مرجانية محاطة بسور تاريخي."
+    "The carved ruins of merchants' houses built from coral stone still recall the days when ships from across the world anchored here.",
+    "أطلال بيوت التجار المنحوتة من الحجر المرجاني ما زالت تستعيد أياماً كانت فيها سفن العالم ترسو هنا."
    ],
    "g": [
     {
@@ -75,9 +75,10 @@
     }
    ],
    "h": [
-    "An old Red Sea port built of coral stone, once a gateway for pilgrims.",
-    "مرفأ قديم على البحر الأحمر بُني من الحجر المرجاني وكان بوابة للحجاج."
+    "A coral city on the Red Sea",
+    "مدينة من المرجان على البحر الأحمر"
    ],
+   "own": 1,
    "c": [
     19.1025,
     37.33
@@ -94,8 +95,8 @@
     "نوبيون"
    ],
    "d": [
-    "Nubians are an ethnic group indigenous to the Nubia region, which stretches from southern Egypt to northern Sudan. They originate from the early inhabitants of the central Nile valley, believed to be one of the earliest cradles of civilization. In the southern valley of Egypt, Nubians differ culturally and ethnically from Egyptians. They speak the Nilo-Saharan Nubian languages as their mother tongue, which are part of the Northern Eastern Sudanic languages, and Arabic as a second language.",
-    "النوبيون هم مجموعة عرقية ناطقة باللغة النيلية الصحراوية، وهم من السكان الأصليين للمنطقة الواقعة حاليًا شمال السودان وجنوب مصر. يعود أصلهم إلى السكان الأوائل في وادي النيل الأوسط، الذي يعتقد أنه واحد من أوائل مهود الحضارات في العالم. يختلف النوبيون ثقافيًا وعرقيًا في وادي مصر الجنوبي عن المصريين على الرغم من تزاوجهم مع أفراد من جماعات إثنية أخرى، وخصوصًا من العرب. يتحدث النوبيون اللغة النوبية لغةً أم، وهي جزء من لغات شمال شرق السودان، بالإضافة إلى اللغة العربية لغةً ثانية."
+    "Painted gateways, warm welcomes and songs in Nubian languages: along the river, one of the valley's oldest cultures is very much alive.",
+    "بوابات ملونة وترحيب دافئ وأغانٍ بلغات النوبة: على ضفاف النهر تعيش إحدى أعرق ثقافات الوادي."
    ],
    "g": [
     {
@@ -107,6 +108,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    ],
+   "h": [
+    "Meet the people of the ancient Nile",
+    "تعرّف على أهل النيل القدماء"
+   ],
+   "own": 1,
    "s": [
     "Nubians",
     "نوبيون"
@@ -119,8 +125,8 @@
     "حلقات الذكر عند ضريح حمد النيل، أم درمان"
    ],
    "d": [
-    "Omdurman is a major city in Sudan. It is the second most populous city in the country, located in the State of Khartoum. Omdurman lies on the west bank of the River Nile, opposite and northwest of the capital city of Khartoum. The city acts as an important road hub, with the Nile boosting transportation even further.",
-    "مدينة أم درمان هي ثاني أكبر مدينة في السودان، وتشكّل الجزء الكبير من ولاية الخرطوم عاصمة البلاد تقع على طول الضفة الغربية لكل من نهر النيل والنيل الأبيض قبالة مدينة الخرطوم ومدينة الخرطوم بحري حيث تبعد عن مدينة الخرطوم حوالي 5 كم عبر جسر الفتيحاب وعن مدينة الخرطوم بحري حوالي 3 كم عبر جسر الحلفايا، ويبلغ عدد سكانها حوالي 1 مليون نسمة (يوليو / تموز 2001 م). وبها أهم المراكز التجارية. وتشكل مع كل من الخرطوم والخرطوم بحري تكتلاً حضرياً يبلغ إجمالي عدد سكانه 7.830.479 نسمة (2006)."
+    "Green robes, swirling devotees and chanting fill the space beside a shrine at sunset. Visitors are welcomed to watch with respect.",
+    "جلابيب خضراء ومريدون يدورون وأناشيد تملأ الساحة عند الضريح وقت الغروب. ويُرحَّب بالزائر أن يشاهد باحترام."
    ],
    "g": [
     {
@@ -141,9 +147,10 @@
     }
    ],
    "h": [
-    "On Friday evenings, drums and chanting fill the air as followers in green and white circle in remembrance.",
-    "في أمسيات الجمعة تعلو الطبول والإنشاد ويدور المريدون بثياب خضراء وبيضاء في حلقات الذكر."
+    "When the drums begin on Friday",
+    "حين تبدأ الطبول يوم الجمعة"
    ],
+   "own": 1,
    "c": [
     15.6403,
     32.4828
@@ -160,8 +167,8 @@
     "دنقلا العجوز"
    ],
    "d": [
-    "Old Dongola is a deserted Nubian town in what is now Northern State, Sudan, located on the east bank of the Nile opposite the Wadi Howar. An important city in medieval Nubia, and the departure point for caravans west to Darfur and Kordofan, from the 4th to the 14th century, Old Dongola was the capital of the Makurian state. A Polish archaeological team has been excavating the town since 1964. The urban centre moved downstream 80 km (50 miles) to the opposite side of the Nile during the 19th century, becoming the modern Dongola.",
-    "دنقلا العجوز هي بلدة سودانية تقع على الضفة الشرقية لنهر النيل، في الولاية الشمالية بالسودان، وكانت مركزا هاما في بلاد النوبة في العصور الوسطى حيث كانت عاصمة مملكة المقرة النوبية. وهي مدينة مهمة في التاريخ الإسلامي في السودان ويسميها بعض العلماء من المسلمين بعروس القرآن ويعتبر المسجد المقام بها من أقدم المساجد في أفريقيا. وانتقل المركز الحضري للمدينة شمالاً خلال القرن التاسع عشر إلى الجانب الآخر من نهر النيل، ليصبح مدينة دنقلا الحديثة."
+    "Domed tombs and ancient walls above the Nile tell of a kingdom that stood firm for centuries.",
+    "قباب أضرحة وأسوار عتيقة فوق النيل تحكي عن مملكة صمدت قروناً."
    ],
    "g": [
     {
@@ -197,6 +204,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/2.0"
     }
    ],
+   "h": [
+    "A deserted capital of Christian Nubia",
+    "عاصمة مهجورة للنوبة المسيحية"
+   ],
+   "own": 1,
    "c": [
     18.2231,
     30.7439
@@ -213,8 +225,8 @@
     "أهرامات مروي"
    ],
    "d": [
-    "The Pyramids of Meroë are a large number of Nubian pyramids, encompassing three cemeteries near the ancient city of Meroë. They are located in Sudan, approximately 200 kilometres (120 mi) northeast of Khartoum, near the village of Bagrawiya. The three cemeteries (Bagrawiya North, South, and West) are spread across low hills covering roughly a quarter of a square kilometre. The Meroë pyramids date to the later stage of the Kingdom of Kush (3rd century BC–4th century AD) and were burial places for Kushite monarchs, other members of the royal family, and important officials and dignitaries.",
-    "تعد أهرامات مروي جزء من مجموعة أكبر من الأهرامات النوبية، التي بنيت في زمن المملكة الكوشية على مدى فترة قريبة من الألفية. بالقرب من مروي، تم بناء ثلاث مقابر ملكية. مقبرة الجنوب تضم تسعة أهرامات ملكية. تنتمي أربعة من الأهرامات إلى الملوك وخمسة من الملكات. مائة وخمسة وتسعون مقبرة أخرى تكمل المقبرة. تحتوي المقبرة الشمالية على واحد وأربعين هرمًا ملكيًا. ينتمي ثلاثون إلى الملوك، ستة إلى ملكات وخمسة إلى أفراد العائلة المالكة الأخرى. تحتوي المقبرة على ثلاثة مقابر غير ملكية ليصبح المجموع أربعة وأربعين."
+    "Slender Kushite pyramids rise from orange dunes where queens and kings were buried. At dawn you may be the only visitor.",
+    "أهرامات كوشية رشيقة تنهض من الكثبان البرتقالية حيث دُفن ملوك وملكات. قد تكون الزائر الوحيد عند الفجر."
    ],
    "g": [
     {
@@ -251,9 +263,10 @@
     }
    ],
    "h": [
-    "Some 200 steep pyramids of the Kushite kingdom stand in the sand, more than in Egypt.",
-    "نحو مئتي هرم شديدة الانحدار من مملكة كوش تقف بين الرمال، أكثر مما في مصر."
+    "More pyramids than you imagined, almost to yourself",
+    "أهرامات أكثر مما تتخيل، ولك وحدك تقريباً"
    ],
+   "own": 1,
    "c": [
     16.9383,
     33.7492
@@ -270,8 +283,8 @@
     "جبل البركل وصحراء النوبة"
    ],
    "d": [
-    "Jebel Barkal or Gebel Barkal is a mesa located 400 km north of Khartoum, next to Karima in Northern State in Sudan, and near the Nile River in Nubia. The Jebel is 104 meters tall, has a flat top, and came to have religious significance for both ancient Kush and ancient Egyptian occupiers. In 2003, the mountain, together with the extensive archaeological site at its base, were named as a World Heritage Site by UNESCO. The area houses the Jebel Barkal Museum.",
-    "جبل البركل جبل صغير جداً بارتفاع 98 متر، يقع علي بعد 400 كيلو متر شمال العاصمة السودانية في الولاية الشمالية جوار مدينة كريمة عند الانحناء النيلي الكبير، ويتميز بقمته المسطحة. وكان من المعالم الأساسية في الطرق التجارية بين وسط إفريقيا والجزيرة العربية ومصر حيث أن مكانه هو المكان الأفضل لعبور النيل إلى كلتا الضفتين، وكذلك لكونه يشكل جزءً أساسياً من حضارة نبتة الدولة المدينة التي نشأت على سفوحه، وقد تم إعلان الموقعين نبتة وجبل البركل كأحد مواقع التراث العالمي الإنساني التابعة لليونسكو في عام 2003 م."
+    "Climb the flat-topped rock above the temple ruins and watch the Nile, palms and pyramids spread out below.",
+    "اصعد الصخرة المسطحة فوق أطلال المعابد وشاهد النيل والنخيل والأهرامات تمتد أسفلك."
    ],
    "g": [
     {
@@ -308,9 +321,10 @@
     }
    ],
    "h": [
-    "A sacred flat-topped mountain with temples at its foot, listed by UNESCO.",
-    "جبل مقدس مسطّح القمة تقوم المعابد عند سفحه، ضمن التراث العالمي."
+    "The holy mountain of the pharaohs",
+    "جبل الفراعنة المقدس"
    ],
+   "own": 1,
    "c": [
     18.5367,
     31.8283
@@ -327,8 +341,8 @@
     "كرمة"
    ],
    "d": [
-    "Kerma was the capital city of the Kingdom of Kerma, which had its roots in the pre-Kerma culture in present-day Sudan from 3500 BC. Kerma is one of the largest archaeological sites in ancient Nubia. It has produced decades of extensive excavations and research, including thousands of graves and tombs and the residential quarters of the main city surrounding the Western, or Lower, Deffufa. The locale that is now Kerma was first settled by hunter-gatherers around 8350 BC, during the Mesolithic.",
-    "هذه المقالة عن مدينة كرمة التاريخية في السودان، هناك مقالة أخرى عن نبات الكرمة. مدينة كرمة (كوش) من أقدم المدن التاريخية التي أثبت علماء الآثار أن هذه المدينة عمرها أكثر من 9500 عام، واسمها النوبي هو دكي قيل وهي كلمة تعني التل الأحمر (حتى اليوم) باللغة النوبية المعاصرة. وكانت عاصمة الكوشيين، تقع في الولاية الشمالية من السودان على الضفة الشرقية لنهر النيل وتبعد حوالي 700 كيلو متر إلى الجنوب من مدينة أسوان."
+    "A massive mud-brick temple and a fine museum reveal a power that rivalled Egypt thousands of years ago.",
+    "معبد ضخم من الطوب اللبن ومتحف جميل يكشفان قوة نافست مصر قبل آلاف السنين."
    ],
    "g": [
     {
@@ -356,6 +370,11 @@
      "lu": "https://creativecommons.org/licenses/by/2.0"
     }
    ],
+   "h": [
+    "Where a great African kingdom began",
+    "حيث بدأت مملكة إفريقية عظيمة"
+   ],
+   "own": 1,
    "c": [
     19.6008,
     30.4097
@@ -372,8 +391,8 @@
     "النقعة"
    ],
    "d": [
-    "Naqa or Naga'a is a ruined ancient city of the Kushite Kingdom of Meroë in modern-day Sudan. The ancient city lies about 170 km (110 miles) north-east of Khartoum, and about 50 km (31 miles) east of the Nile River. Here smaller wadis meet the Wadi Awateib coming from the center of the Butana plateau region, and further north at Wad ban Naqa from where it joins the Nile. Naqa was only a camel or donkey's journey from the Nile, and could serve as a trading station on the way to the east; thus it had strategic importance.",
-    "النقعة أو نقعة مدينة اثرية سودانية قديمة كانت أحد مدن المملكة الكوشية في مروي، تبعد حوالي 170 كيلو متر شمال شرق العاصمة السودانية الخرطوم و 50 كيلو متر إلى الشرق من نهر النيل، وإلى الشمال من منطقة ود بانقا ويكون الموقع تحديداً عند التقاء وادي العوتيب الرئيسي القادم من منطقة البطانة بالأودية الصغيرة المتجهة لنهر النيل تعتبر المنطقة محطة تجارية وموقع إستراتيجي ويتضح هذا جلياً من كميات الآثار الهائلة التي وجدت أن المنطقة كانت أحد مداخل مملكة كرمة[ ؟ ] التي كانت بدورها تلعب دور الجسر[ ؟ ] بين دول العالم الوسيط وأفريقيا في ذلك الزمان، وبالموقع آثار جديرة بالملاحظة مثل معبد أباداماك ومعبد آمون المعبد الروماني."
+    "Kushite temples stand alone in open country, their reliefs of royals and the lion god still crisp.",
+    "معابد كوشية منفردة في العراء، ونقوش ملوكها والإله الأسد ما زالت واضحة."
    ],
    "g": [
     {
@@ -401,6 +420,11 @@
      "lu": "https://creativecommons.org/licenses/by/3.0"
     }
    ],
+   "h": [
+    "Lions and gods carved in the desert",
+    "أسود وآلهة منقوشة في الصحراء"
+   ],
+   "own": 1,
    "c": [
     16.2694,
     33.275
@@ -417,8 +441,8 @@
     "صحراء بيوضة"
    ],
    "d": [
-    "The Bayuda Desert, located at 18°N 33°E, is in the eastern region of the Sahara Desert, spanning approximately 100,000 km2 of northeast Sudan north of Omdurman and south of Korti, embraced by the great bend of the Nile in the north, east, and south and limited by the Wadi Muqaddam in the west. The north-to-south-aligned Wadi Abu Dom divides the Bayuda Desert into the eastern Bayuda Volcanic Field and the western ochre-colored sand-sheets scattered with rocky outcrop.",
-    "صحراء بيوضة تقع شمال مدينة الخرطوم عاصمة السودان، وإلى الغرب من بلدة كدباس السودانية، وإلى الجنوب من صحراء النوبة، مما يجعلهما (صحراء النوبة، وصحراء بيوضة) معا جزء من مسمى صحراء الجناح الشرقي."
+    "Cross stony plains and black cones inside the great bend of the Nile, camping far from any road.",
+    "اعبر سهولاً صخرية ومخاريط سوداء داخل انحناءة النيل الكبرى، وخيّم بعيداً عن أي طريق."
    ],
    "g": [
     {
@@ -430,6 +454,11 @@
      "lu": ""
     }
    ],
+   "h": [
+    "Volcanic craters and nomad wells",
+    "فوهات بركانية وآبار البدو"
+   ],
+   "own": 1,
    "s": [
     "Bayuda Desert",
     "صحراء بيوضة"
@@ -442,8 +471,8 @@
     "صحراء النوبة"
    ],
    "d": [
-    "The Nubian Desert is in the eastern region of the Sahara Desert, spanning approximately 400,000 km2 (150,000 sq mi) of northeastern Sudan and northern Eritrea, between the Nile and the Red Sea. The arid region is rugged and rocky and contains some dunes, and many wadis that die out before reaching the Nile. The average annual rainfall in the Nubian Desert is less than 5 inches (130 mm). The native inhabitants of the area are the Nubians. The River Nile goes through most of its cataracts while traveling through the Nubian Desert, before the Great Bend of the Nile.",
-    "صحراء النوبة تقع في المنطقة الشرقية من الصحراء الكبرى، والتي تغطي حوالي 50,000 كيلومتر مربع شمال شرق السودان بين نهر النيل والبحر الأحمر، تعتبر الصحراء منطقة قاحلة، وبها هضبة رملية حجرية، تملك صحراء النوبة الكثير من الأودية التي تتدفق نحو نهر النيل، ليس هناك عمليا أي أمطار في صحراء النوبة، وليس بها أيضا أي من الواحات، ويعتبر سكان صحراء النوبة التقليديين هم النوبيون، بلدة العبيدية السودانية تعتبر أقرب بلدة لصحراء النوبة."
+    "Wide gravel plains, granite hills and starry nights for travellers who want the real desert.",
+    "سهول حصوية فسيحة وتلال غرانيت وليالٍ مرصعة بالنجوم لمن يريد الصحراء الحقيقية."
    ],
    "g": [
     {
@@ -479,6 +508,11 @@
      "lu": "https://creativecommons.org/licenses/by/4.0"
     }
    ],
+   "h": [
+    "Silence between the Nile and the Red Sea",
+    "صمت بين النيل والبحر الأحمر"
+   ],
+   "own": 1,
    "c": [
     20.5,
     33
@@ -486,16 +520,7 @@
    "s": [
     "Nubian Desert",
     "صحراء النوبة"
-   ],
-   "v": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/86/Nature_of_Sudan_by_The_Nubian_Gate_channel_on_Youtube.webm/Nature_of_Sudan_by_The_Nubian_Gate_channel_on_Youtube.webm.480p.vp9.webm",
-    "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Nature_of_Sudan_by_The_Nubian_Gate_channel_on_Youtube.webm/960px-Nature_of_Sudan_by_The_Nubian_Gate_channel_on_Youtube.webm.jpg",
-    "d": 15,
-    "f": "Nature of Sudan by The Nubian Gate channel on Youtube.webm",
-    "a": "The Nubian Gate البوابة النوبية",
-    "l": "CC BY 3.0",
-    "lu": "https://creativecommons.org/licenses/by/3.0"
-   }
+   ]
   },
   {
    "k": "sea",
@@ -504,8 +529,8 @@
     "بورتسودان"
    ],
    "d": [
-    "Port Sudan is a major port city on the Red Sea in eastern Sudan, and the capital of Red Sea State. Port Sudan is Sudan's main seaport and the source of 90% of the country's international trade. The population of Port Sudan was estimated in the 2008 Census of Sudan to be 394,561 people. Port Sudan has historically been a centre for commercial activity, particularly in the shipping industry.",
-    "بورتسودان مدينة ساحلية تقع شمال شرق السودان على الساحل الغربي للبحر الأحمر على ارتفاع مترين (6.6 قدم) فوق سطح البحر، وتبعد عن العاصمة الخرطوم مسافة 675 كيلومتر (419 ميلاً). وهي الميناء البحري الرئيسي في السودان وحاضرة ولاية البحر الأحمر السودانية. يصل تعداد السكان فيها إلى 579,942 نسمة (تقديرات عام 2011 م). وهي واحدة من المدن الكبيرة بالسودان وبمنطقة البحر الأحمر، وتعتبر البوابة الشرقية للسودان."
+    "From the harbour, boats head to some of the clearest and least crowded diving in the Red Sea.",
+    "من الميناء تنطلق القوارب إلى مواقع غوص من أصفى ما في البحر الأحمر وأقلها زحاماً."
    ],
    "g": [
     {
@@ -541,6 +566,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    ],
+   "h": [
+    "Gateway to untouched reefs",
+    "بوابة إلى شعاب لم تُمس"
+   ],
+   "own": 1,
    "c": [
     19.6019,
     37.2075
@@ -557,8 +587,8 @@
     "جبل مرة"
    ],
    "d": [
-    "The Marrah Mountains or Marra Mountains are a range of volcanic peaks in a massif that rises up to 3,042 metres (9,980 ft). They are the highest mountains in Sudan.",
-    "جبل مرة جبل مرة، أحد أبرز المعالم الطبيعية والتراثية في إقليم دارفور غربي السودان، وهو من أعلى القمم الجبلية في البلاد هي مجموعة قمم بركانية، ترتفع إلى 3،000 متر. تقع في ولاية وسط دارفور في إقليم دارفور في السودان تسكنها قبائل الفور. يعتبر المناخ فيها معتدل وتتوفر فيها مياه الأمطار والينابيع بصورة شبه دائمة."
+    "Crater lakes, orchards and waterfalls rise high above the plains of Darfur, a cool and surprising world.",
+    "بحيرات فوهات وبساتين وشلالات تعلو سهول دارفور في عالم بارد ومدهش."
    ],
    "g": [
     {
@@ -594,6 +624,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    ],
+   "h": [
+    "Green volcanic highlands",
+    "مرتفعات بركانية خضراء"
+   ],
+   "own": 1,
    "c": [
     12.95,
     24.27
@@ -610,8 +645,8 @@
     "المقرن، ملتقى النيلين"
    ],
    "d": [
-    "Khartoum, also spelled Khartum, is the capital and most populous city of Sudan as well as Khartoum State. With an estimated population of 7.1 million people, Greater Khartoum is the largest urban area in Sudan. Khartoum is located at the confluence of the White Nile – flowing north from Lake Victoria – and the Blue Nile, flowing west from Lake Tana in Ethiopia. Divided by these two parts of the Nile, the Khartoum metropolitan area is a tripartite metropolis consisting of Khartoum proper and linked by bridges to Khartoum North and Omdurman to the west.",
-    "الْخَرْطُوْم هيَ عاصمة السُّودان وحاضرة ولاية الخرطُوم، تقع عند نقطة التقاء النّيل الأبيض بالنّيل الأزرق (المقرن)، ليُشكلا معاً نهر النيل. وهي مركز الحكم في السُّودان حيث يوجد فيها مقر رئيس الجمهورية والحكومة، ورئاسة الوزارات المركزية المختلفة وقيادة القوات المسلحة السودانية والبعثات الدبلوماسية الأجنبية من سفارات وقنصليات، ومقر بعض المنظمات الإقليمية العربية والإفريقية ومعظم المؤسسات السياسية للدولة. وهي قلب إفريقيا بالنسبة لخطوط الطيران، وذلك لمرور خطوط الطيران التي تقطع شمال القارة تجاه جنوبها وتلك التي تمر عبر غرب القارة وشرقها."
+    "At the confluence the Blue and White Niles run side by side before they merge and head north to Egypt.",
+    "عند المقرن يجري النيلان الأزرق والأبيض جنباً إلى جنب قبل أن يمتزجا ويتجها شمالاً إلى مصر."
    ],
    "g": [
     {
@@ -648,9 +683,10 @@
     }
    ],
    "h": [
-    "The Blue and White Niles flow side by side before becoming one river.",
-    "يجري النيلان الأزرق والأبيض متجاورين قبل أن يصيرا نهرًا واحدًا."
+    "Watch two rivers become one",
+    "شاهد نهرين يصيران واحداً"
    ],
+   "own": 1,
    "c": [
     15.6,
     32.5
@@ -658,16 +694,7 @@
    "s": [
     "Khartoum",
     "الخرطوم"
-   ],
-   "v": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/69/%D9%86%D9%87%D8%B1_%D8%A7%D9%84%D9%86%D9%8A%D9%84_%D8%A7%D9%84%D9%86%D9%8A%D9%84_%D8%A7%D9%84%D8%A3%D8%B2%D8%B1%D9%82.webm/%D9%86%D9%87%D8%B1_%D8%A7%D9%84%D9%86%D9%8A%D9%84_%D8%A7%D9%84%D9%86%D9%8A%D9%84_%D8%A7%D9%84%D8%A3%D8%B2%D8%B1%D9%82.webm.480p.vp9.webm",
-    "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/%D9%86%D9%87%D8%B1_%D8%A7%D9%84%D9%86%D9%8A%D9%84_%D8%A7%D9%84%D9%86%D9%8A%D9%84_%D8%A7%D9%84%D8%A3%D8%B2%D8%B1%D9%82.webm/960px-%D9%86%D9%87%D8%B1_%D8%A7%D9%84%D9%86%D9%8A%D9%84_%D8%A7%D9%84%D9%86%D9%8A%D9%84_%D8%A7%D9%84%D8%A3%D8%B2%D8%B1%D9%82.webm.jpg",
-    "d": 12,
-    "f": "نهر النيل النيل الأزرق.webm",
-    "a": "Mojtaba Abdlbagi",
-    "l": "CC BY-SA 4.0",
-    "lu": "https://creativecommons.org/licenses/by-sa/4.0"
-   }
+   ]
   },
   {
    "k": "urb",
@@ -676,8 +703,8 @@
     "كسلا"
    ],
    "d": [
-    "Kassala is the capital of the state of Kassala in eastern Sudan. In 2003 its population was recorded to be 530,950. Built on the banks of the Gash River, it is a market city and is famous for its fruit gardens. Many of its inhabitants are from the Hadendawa sub-tribe of the Beja ethnic group. The city was formerly a railroad hub, however, as of 2006 there was no operational railway station in Kassala and much of the track leading to and from the city has been salvaged or fallen into disrepair.",
-    "كَسَلا مدينة تقع في شرق السودان على ارتفاع 496 متراً (1627 قدماً) فوق سطح البحر، وعلى بعد 480 كيلومتراً (298 ميلاً) من العاصمة الخرطوم. وهي عاصمة ولاية كسلا، وتتميز بموقعها على رأس دلتا نهر القاش وعلى سفوح كتلة جبلية تُعرف باسم جبال التاكا قريبة من الحدود الدولية بين السودان وإريتريا مما أكسبها أهمية اقتصادية واستراتيجية، وجعل منها قطباً حضرياً جذب العديد من الجماعات المهاجرة من أقاليم السودان المختلفة ومن البلدان المجاورة."
+    "Rounded peaks glow above fruit gardens and markets. Sit for a strong spiced coffee at the foot of the Taka mountains.",
+    "قمم مستديرة تتوهج فوق البساتين والأسواق. اجلس لفنجان قهوة متبلة عند سفح جبال التاكا."
    ],
    "g": [
     {
@@ -713,6 +740,11 @@
      "lu": "https://creativecommons.org/licenses/by/3.0"
     }
    ],
+   "h": [
+    "Coffee beneath the granite domes",
+    "قهوة تحت قباب الغرانيت"
+   ],
+   "own": 1,
    "c": [
     15.45,
     36.4

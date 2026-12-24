@@ -1,32 +1,32 @@
 {
  "intro": {
   "cul": [
-   "Wind-tower quarters of old Dubai, the Louvre Abu Dhabi and the Qasr Al Hosn fort.",
-   "أحياء البراجيل في دبي القديمة ومتحف اللوفر أبوظبي وقصر الحصن."
+   "World-class art beside lanes that remember the pearl trade.",
+   "فن عالمي إلى جوار أزقة تذكر تجارة اللؤلؤ."
   ],
   "rel": [
-   "The white domes of the Sheikh Zayed Grand Mosque and the small old mosque of Al Bidya.",
-   "قباب جامع الشيخ زايد الكبير البيضاء ومسجد البدية التاريخي الصغير."
+   "Marble splendour and humble earth, both open to you.",
+   "أبهة الرخام وتواضع الطين، وكلاهما يرحب بك."
   ],
   "arc": [
-   "Bronze Age tombs at Jebel Hafit and Mleiha, and the Al Jahili Fort of Al Ain.",
-   "مدافن العصر البرونزي في جبل حفيت ومليحة وقلعة الجاهلي في العين."
+   "Older than you think: tombs and forts beneath the mountains.",
+   "أقدم مما تظن: مدافن وحصون تحت الجبال."
   ],
   "des": [
-   "High dunes of Liwa at the edge of the Empty Quarter.",
-   "كثبان ليوا العالية على أطراف الربع الخالي."
+   "Red dunes, oryx and nights of silence.",
+   "كثبان حمراء ومها وليالٍ ساكنة."
   ],
   "sea": [
-   "Island wildlife, cultural beaches and the city shore of Jumeirah.",
-   "حياة برية على الجزر وشواطئ السعديات وساحل جميرا."
+   "Warm water all winter, with islands of wildlife.",
+   "مياه دافئة طوال الشتاء وجزر للحياة البرية."
   ],
   "nat": [
-   "The country's highest mountains, Hatta's pools and the oases of Al Ain.",
-   "أعلى جبال الدولة وبرك حتا وواحات العين."
+   "Mountain roads, jade-coloured water and palm shade.",
+   "طرق جبلية وماء بلون اليشم وظلال النخيل."
   ],
   "urb": [
-   "Dubai Creek, the world's tallest tower and the heritage city of Sharjah.",
-   "خور دبي وأطول برج في العالم ومدينة الشارقة التراثية."
+   "The future and the old creek, a short ride apart.",
+   "المستقبل والخور العتيق، تفصلهما رحلة قصيرة."
   ]
  },
  "sites": [
@@ -37,8 +37,8 @@
     "حي الفهيدي، دبي القديمة"
    ],
    "d": [
-    "Al Fahidi Historical Neighbourhood is a historic district in Dubai, United Arab Emirates.",
-    "البستكية حي تاريخي من أحياء دبي. حالياً تعرف باسم: «حي الفهيدى التاريخي» شرقي المدينة في بر دبي. « البستكية » تمثل أحد المعالم التاريخية التي تميز مدينة دبي، وتمتد محاذية للخور لمسافة 300 م وبعمق 200م نحو الجنوب، وتبلغ مساحتها حالياً 38000 م مربع، وتحتوي على مبان تقليدية من طابق أو طابقين ذات قيمة تاريخية."
+    "Step back before the skyscrapers into courtyards, galleries and Arabic coffee.",
+    "عد إلى ما قبل ناطحات السحاب بين الأفنية وصالات الفن والقهوة العربية."
    ],
    "g": [
     {
@@ -75,9 +75,10 @@
     }
    ],
    "h": [
-    "Wind-tower houses and courtyards from before the skyscrapers.",
-    "بيوت البراجيل وأفنيتها من زمن ما قبل ناطحات السحاب."
+    "Wind towers and quiet lanes by the creek",
+    "براجيل وأزقة هادئة على الخور"
    ],
+   "own": 1,
    "c": [
     25.2639,
     55.3
@@ -94,8 +95,8 @@
     "اللوفر أبوظبي"
    ],
    "d": [
-    "The Louvre Abu Dhabi is an art museum located on Saadiyat Island in Abu Dhabi, United Arab Emirates. It runs under an agreement between the UAE and France, signed in March 2007, that allows it to use the Louvre's name until 2047, and has been described by the Louvre as \"France's largest cultural project abroad\". It is approximately 24,000 square metres (260,000 ft2) in size, with 8,000 square metres (86,000 ft2) of galleries, making it the largest art museum in the Arabian Peninsula.",
-    "متحف اللوفر أبوظبي هو متحف فني بُنيَ في مدينة أبوظبي في دولة الإمارات العربية المتحدة. صممه المهندس المعماري الفرنسي جان نوفيل وافتتح في 8 نوفمبر 2017 وفتح أبوابه للزوار في 11 نوفمبر 2017. وقد شارك الرئيس الفرنسي إيمانويل ماكرون في افتتاح متحف اللوفر في أبو ظبي اُنشأ المتحف الذي عُقدت النية لبنائه بموجب الاتفاقية الموقّعة بين مدينة أبوظبي مع الحكومة الفرنسية، والمتداولة لمدة ثلاثين عاماً على مساحة تصل لـ 24 ألف متر مربع تقريباً في جزيرة السعديات، وذلك بتكلفة تُقّدر ما بين 83 و 108 مليون يورو."
+    "A vast lattice dome scatters sunbeams over galleries that float beside the sea.",
+    "قبة شبكية هائلة تنثر أشعة الشمس على قاعات تطفو إلى جوار البحر."
    ],
    "g": [
     {
@@ -123,6 +124,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    ],
+   "h": [
+    "Masterpieces under a rain of light",
+    "روائع تحت مطر من الضوء"
+   ],
+   "own": 1,
    "c": [
     24.533,
     54.4
@@ -139,8 +145,8 @@
     "قصر الحصن"
    ],
    "d": [
-    "The Qasr Al Hosn is a historical landmark and the oldest stone building in the city of Abu Dhabi, the capital of the United Arab Emirates. Its construction was supervised by Mohammed Al Bastaki in 1761.",
-    "قصر الحصن أقدم بناء تاريخي في مدينة أبوظبي، ويعتبر أحد أهم معالمها التراثية، ويعكس التاريخ والإنجازات في أبوظبي بصورة متواصلة منذ القرن الثامن عشر ولغاية اليوم. تم ترميمه والحفاظ عليه ليكون مفتوحا للزوار من قبل دائرة الثقافة والسياحة بأبوظبي. تسمى المنطقة بأكملها منطقة الحصن الثقافية، وتضم إلى جانب الحصن المجمع الثقافي وبيت للحرفيين. يبلغ عمر أقدم قطعة في القصر 3000 عام، ويحتوي على مقتنيات تخص بعض أفراد عائلة آل نهيان، ومقتنيات تعود لعصر الشيخ زايد الأول. أطلق على الحصن اسم القلعة البيضاء لأنه مغطى بجص مصنوع من الحجر الجيري والرمال وأصداف البحر التي تلمع في ضوء الشمس."
+    "The city's oldest stone building stands among towers, telling how a fishing settlement became a capital.",
+    "أقدم مبنى حجري في المدينة يقف بين الأبراج ويروي كيف صارت قرية صيد عاصمة."
    ],
    "g": [
     {
@@ -176,6 +182,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    ],
+   "h": [
+    "The fort where Abu Dhabi began",
+    "الحصن الذي بدأت منه أبوظبي"
+   ],
+   "own": 1,
    "s": [
     "Qasr Al Hosn",
     "قصر الحصن"
@@ -188,8 +199,8 @@
     "جامع الشيخ زايد الكبير، أبوظبي"
    ],
    "d": [
-    "The Sheikh Zayed Grand Mosque is a mosque located in Abu Dhabi, the capital city of the United Arab Emirates. It is the country's largest mosque, and is the key place of worship for daily Islamic prayers. There is a smaller replica of this mosque in Surakarta, a city in Indonesia. The Grand Mosque was constructed between 1994 and 2007 and was inaugurated in December 2007. The building complex measures approximately 290 by 420 m (950 by 1,380 ft), covering an area of more than 12 hectares (30 acres), excluding exterior landscaping and vehicle parking.",
-    "جامع الشيخ زايد بن سلطان آل نهيان صرح إسلامي بارز في دولة الإمارات. يقع المسجد في العاصمة الإماراتية أبو ظبي ويعرف محليا بمسجد الشيخ زايد أو المسجد الكبير أو مسجد الشيخ زايد الكبير. ويعد سادس أكبر مسجد في العالم من حيث المساحة الكلية بعد المسجد الحرام في مكة المكرمة والمسجد النبوي في المدينة المنورة والمسجد الأعظم في الجزائر العاصمة والجامع الأموي في دمشق و مسجد السنة في الرباط بمساحة تبلغ 412,22 مترا مربعا بدون البحيرات العاكسة حوله، وأحد أكبر عشرة مساجد في العالم من حيث حجم المسجد."
+    "Dozens of domes, reflecting pools and a magnificent carpet welcome visitors of all faiths.",
+    "عشرات القباب وبرك عاكسة وسجادة بديعة تستقبل الزوار من كل الأديان."
    ],
    "g": [
     {
@@ -226,9 +237,10 @@
     }
    ],
    "h": [
-    "White domes mirrored in pools; visitors of all faiths are welcome.",
-    "قباب بيضاء تنعكس في أحواض المياه، ويستقبل الزوار من جميع الأديان."
+    "White marble that glows at every hour",
+    "رخام أبيض يتوهج في كل ساعة"
    ],
+   "own": 1,
    "c": [
     24.412,
     54.474
@@ -245,8 +257,8 @@
     "مسجد البدية، الفجيرة"
    ],
    "d": [
-    "Al Bidya Mosque is a historical mosque in the village of Al Bidya Emirate of Fujairah, the U.A.E. At some 500 years old, it is the oldest mosque in the country, although ruins of a 1,000 year-old mosque have been found in Al Ain, in Abu Dhabi. It is located in the small village of Al-Badiyah or Al-Bidiyah, about 40 km (25 miles) north of the Emirate's capital city, and is also known as the \"Ottoman Mosque\".",
-    "مسجد البديَّة مسجد أثري يقع في قرية البديّة في إمارة الفجيرة بدولة الإمارات العربية المتحدة، أقدم مسجد ماثل بدولة الإمارات العربية المتحدة ومازالت تقام فيه الصلاة حتى الآن. تم بناؤه بحدود العام 1446 للميلاد تقريبا. بُني المسجد من مواد محلية صرفة، فقد بني من الحجارة الكبيرة والصغيرة المسماة (بازلت)، واستخدم الطين المحروق كمادة رابطة للبناء، وقد سُقِّف بأربع قباب تستند على عمود وسطي واحد. تحتوي قاعة الصلاة على محراب ومنبر صغيرين."
+    "Regarded as the oldest in the Emirates still in use, set beneath watchtowers and mountains.",
+    "يُعد أقدم مسجد لا يزال قائماً في الإمارات تحت أبراج المراقبة والجبال."
    ],
    "g": [
     {
@@ -283,9 +295,10 @@
     }
    ],
    "h": [
-    "The oldest standing mosque in the country, small, earthen and four-domed.",
-    "أقدم مسجد قائم في الدولة، صغير طيني بأربع قباب."
+    "A small mud mosque with four humble domes",
+    "مسجد طيني صغير بأربع قباب متواضعة"
    ],
+   "own": 1,
    "c": [
     25.4391,
     56.3539
@@ -302,8 +315,8 @@
     "مسجد جميرا"
    ],
    "d": [
-    "Jumeirah Mosque is a mosque in Dubai, Emirate of Dubai, United Arab Emirates. Construction began in 1975 and the mosque opened in 1979; the mosque is built in a combination of historical Islamic architectural styles, including Fatimid and Mamluk. It was a gift from the late Sheikh Rashid bin Saeed Al Maktoum, the former Ruler of Dubai to his son and heir, Sheikh Mohammed bin Rashid Al Maktoum. The mosque is overseen by the Sheikh Mohammed Centre for Cultural Understanding (SMCCU), a tourist outreach organization founded by the Sheikh Mohammed.",
-    "مسجد الجميرا هو مسجد رئيسي يقع في مدينة دبي، في منطقة الجميرا ويقال إنه أكثر المساجد تصويرا في كل إمارة دبي. يعتبر مسجد جميرا من أقدم مساجد المنطقة حيث بدأت عملية بناء المسجد عام 1975 بأمر من الشيخ راشد بن سعيد آل مكتوم، وتم افتتاحه بشكل رسمي في العام 1978، ويمتد المسجد على مساحة 3000 متر مربع كما يتسع لحوالي 1500 مصلٍ، ويستقبل الزوار من المسلمين وغير المسلمين للتعرف على الحضارة والديانة الإسلامية حيث يستطيع الزوار غير المسلمين الراغبين بالتعرف على الثقافة الإسلامية التسجيل في جولات منظمة لزيارة المسجد خارج أوقات الصلاة، ليستقبلهم علماء مؤهلون للتعامل مع الزوار ويتحدثون بلغات مختلفة، ويتولى تنظيم هذه الجولات مركز الشيخ محمد بن راشد آل مكتوم للتواصل الحضاري والذي يرفع شعار(أبواب مفتوحة.."
+    "Guided visits built on open doors and open minds in a graceful stone mosque.",
+    "زيارات مرشدة بشعار الأبواب المفتوحة والعقول المفتوحة في مسجد حجري أنيق."
    ],
    "g": [
     {
@@ -339,6 +352,11 @@
      "lu": "https://creativecommons.org/licenses/by/2.0"
     }
    ],
+   "h": [
+    "Come in, ask anything",
+    "تفضل واسأل عما تشاء"
+   ],
+   "own": 1,
    "c": [
     25.234,
     55.2655
@@ -355,8 +373,8 @@
     "مدافن جبل حفيت"
    ],
    "d": [
-    "Jabal Hafeet is a mountain in the region of Tawam, on the border of the United Arab Emirates and Oman. It is often considered an outlier of the Hajar Mountains in Eastern Arabia due to its proximity to the main range. To the north is the UAE city of Al Ain, in the Eastern Region of the Emirate of Abu Dhabi, and the adjacent Omani town of Al-Buraimi. The sole mountain in the Emirate of Abu Dhabi, and one of the highest mountains in the country, it has given its name to a period in UAE history, the Hafit Period of the Bronze Age (3200 to 2600 BCE), because of the discovery of a cluster of important beehive tombs at its foothills.",
-    "جبل حفيت جبل تابع لسلسلة جبال الحجر، يقع جبل حفيت في الحدود بين سلطنة عمان ودولة الإمارات حيث يتبع لسلطنة عمان الثلثان الشرقي والجنوبي الغربي أما الجزء الشمالي فيتبع لدولة الإمارات. يرتفع جبل حفيت 1,240 متر فوق سطح البحر. ويقع إلى الجنوب مباشرة من مدينة العين راسماً الحدود بين الإمارات وسلطنة عمان. من الأسفل يبدو الجبل للناظر مثل «حوت على الشاطئ» حسب وصف ويلفريد ثيسيجر في كتابه الرمال العربية. ترتفع قمة جبل حفيت 1240 متراً فوق سطح البحر لتحتل المركز الأول من حيث الارتفاع في إمارة أبو ظبي والمركز الخامس في الإمارات العربية المتحدة بعد جبل جيس وجبل مبرح وجبل الرحبة وجبل الاحقب على التوالي."
+    "Rounded cairns sit at the foot of a mountain with a spectacular road to the summit.",
+    "مدافن مستديرة عند سفح جبل بطريق مذهل إلى قمته."
    ],
    "g": [
     {
@@ -393,9 +411,10 @@
     }
    ],
    "h": [
-    "Stone tombs about 5,000 years old beneath the mountain at Al Ain.",
-    "مدافن حجرية عمرها نحو خمسة آلاف عام عند سفح الجبل في العين."
+    "Stone tombs from the dawn of the Bronze Age",
+    "قبور حجرية من فجر العصر البرونزي"
    ],
+   "own": 1,
    "c": [
     24.0586,
     55.7775
@@ -403,16 +422,7 @@
    "s": [
     "Jebel Hafeet",
     "جبل حفيت"
-   ],
-   "v": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/3/3b/Dschabal_Hafit_2016-01-19.webm/Dschabal_Hafit_2016-01-19.webm.480p.vp9.webm",
-    "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Dschabal_Hafit_2016-01-19.webm/960px-Dschabal_Hafit_2016-01-19.webm.jpg",
-    "d": 119,
-    "f": "Dschabal Hafit 2016-01-19.webm",
-    "a": "Pristurus",
-    "l": "CC BY-SA 3.0",
-    "lu": "https://creativecommons.org/licenses/by-sa/3.0"
-   }
+   ]
   },
   {
    "k": "arc",
@@ -421,8 +431,8 @@
     "مركز مليحة للآثار"
    ],
    "d": [
-    "Mleiha Archaeological Centre is a visitor centre and exhibition based around the history and archaeology of the areas surrounding the village of Mileiha in the Emirate of Sharjah, in the United Arab Emirates. It sits at the centre of the Paleolandscape of Faya, designated a UNESCO World Heritage Site in 2025. Built around a preserved Umm Al Nar era tomb, the Centre details the excavations and discoveries made over the past 40 years at Mleiha and surrounding areas (including Al Thuqeibah, Jebel Faya, Al Faya, Al Madam and Jebel Al-Buhais), particularly the important Faya North East find, which provides evidence that anatomically modern humans were in the Mleiha area between 130,000 and 120,000 years ago.",
-    "مركز مليحة للآثار هو جزء من مشروع مليحة للسياحة البيئية والأثرية في إمارة الشارقة، الذي يجمع بين التاريخ والطبيعة والثقافة ويشكل نقطة جذب للسياح، اُفتتح عام 2016 في منطقة مليحة الشارقة التي تبعد 20 كم جنوب مدينة الذيد، وعلى بعد 50 كم إلى الشرق من مدينة الشارقة، ويتواجد المركز بالقرب من ضريح أم النار، وهو قبر دائري ضخم يعود تاريخه إلى العصر البرونزي."
+    "Desert trails, ancient tombs and stargazing nights with expert guides.",
+    "مسارات صحراوية ومدافن قديمة وليالي رصد النجوم مع مرشدين خبراء."
    ],
    "g": [
     {
@@ -458,6 +468,11 @@
      "lu": "https://creativecommons.org/licenses/by/2.0"
     }
    ],
+   "h": [
+    "Dig into 130,000 years",
+    "ابحث في 130 ألف عام"
+   ],
+   "own": 1,
    "c": [
     25.1264,
     55.8575
@@ -474,8 +489,8 @@
     "قلعة الجاهلي"
    ],
    "d": [
-    "Al-Jahili Fort is a 19th-century fort in Al Ain, United Arab Emirates (UAE). The fort was built in 1891 in Al-Jahili Oasis by Sheikh Zayed bin Khalifa Al Nahyan for the protection of date palm farmers. In 1955, it served as a base for the Trucial Oman Scouts. Since 1971, it is a tourist attraction in Al Ain.",
-    "قلعة الجاهلي في مدينة العين في الامارات العربية المتحدة. أنشئت عام هو 1316 هـ الموافق 1891 حول واحة الجاهلي للدفاع عن المدينة وحماية مزارع النخيل الثمينة. اتّخذتها كشافة ساحل عمان مقرّاً سابقاً لمهماتها التي قضت بحماية الممرّات الجبليّة والمحافظة على السلم بين القبائل."
+    "One of the country's grandest forts, with a shady courtyard and stories of desert explorers.",
+    "من أعظم قلاع البلاد بفناء ظليل وحكايات رحالة الصحراء."
    ],
    "g": [
     {
@@ -511,6 +526,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    ],
+   "h": [
+    "Round towers beside an oasis",
+    "أبراج مستديرة إلى جوار الواحة"
+   ],
+   "own": 1,
    "c": [
     24.2161,
     55.7525
@@ -527,8 +547,8 @@
     "ليوا والربع الخالي"
    ],
    "d": [
-    "The Liwa Oasis is a large oasis area in the Western Region of the Emirate of Abu Dhabi, the United Arab Emirates.",
-    "واحة ليوا تعتبر الواحة الأكبر من نوعها في الجزيرة العربية والمدخل إلى الربع الخالي وهناك يمكن أن تشاهد مدينة ليوا القديمة و مدينة زايد الحديثة. التابعة لإمارة أبو ظبي في دولة الإمارات العربية المتحدة المنطقة الغربية ومحاضر ليوا تقع على بعد نحو 200 كيلومتر إلى الغرب من العين وتضم الآن أكثر من 60 قرية، إضافة إلى المراعي الخصبة الموجودة في مناطق الظفرة التي يتوفر فيها المياه الجوفية. ويكون الطريق إليها على طريق السلع حتى تجد محطة أدنوك الجديدة عند مفترق الجسر تجد المنطقة الغربية تأخذك باتجاه الجنوب الغربي.."
+    "Drive into an ocean of red sand and sleep where the only sound is the wind.",
+    "انطلق في محيط من الرمل الأحمر ونم حيث لا صوت إلا الريح."
    ],
    "g": [
     {
@@ -565,9 +585,10 @@
     }
    ],
    "h": [
-    "Some of the tallest dunes in the Emirates, around a crescent of oases.",
-    "من أعلى كثبان الإمارات حول هلال من الواحات."
+    "Dunes as tall as towers",
+    "كثبان بعلو الأبراج"
    ],
+   "own": 1,
    "c": [
     23.1323,
     53.7966
@@ -584,8 +605,8 @@
     "الربع الخالي"
    ],
    "d": [
-    "The Rub' al Khali is a desert encompassing most of the southern third of the Arabian Peninsula. The desert covers some 650,000 km2 (250,000 sq mi), including parts of Saudi Arabia, Oman, the United Arab Emirates, and Yemen. It is part of the larger Arabian Desert.",
-    "الرُّبع الخالي أكبر صحراء رملية (متّصلة) في العالم، وهي جزء من الصحراء العربية رابع أكبر صحراء في العالم. وتحتل الثلث الجنوبي الشرقي من شبه الجزيرة العربية، ويتجزء الربع الخالي حالياً بين أربع دول هي السعودية واليمن وعُمان والإمارات، ويقع الجزء الأعظم منه داخل الأراضي السعودية. تبلغ مساحتها 430,000 كيلو متر مربع، وتمثل 67,7% من مجمل التجمعات الرملية في المملكة، فتمتد ألف كيلو متر طولاً وخمس مائة كيلو متر عرضاً. وترتفع فيها كثبان رملية ثلاث مائة متر وتتحرك باستمرار جاعلة الربع الخالي منعدم المعالم الثابتة."
+    "Sunrise here turns ridge after ridge from violet to gold.",
+    "الشروق هنا يحوّل الأعراف واحداً بعد آخر من البنفسجي إلى الذهبي."
    ],
    "g": [
     {
@@ -613,6 +634,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
     }
    ],
+   "h": [
+    "Infinity in sand",
+    "اللانهاية من رمل"
+   ],
+   "own": 1,
    "c": [
     20,
     50
@@ -629,8 +655,8 @@
     "محمية دبي الصحراوية"
    ],
    "d": [
-    "The Dubai Desert Conservation Reserve, DDCR, is a 225-square-kilometre (87 sq mi) natural reserve in the emirate of Dubai in the United Arab Emirates. It was established by Emiri decree on 9 January 2002 and comprises some 5% of the Emirate of Dubai's total landmass. It is home to the Al Maha Desert Resort and Spa. Now it has been became one of the most popular activity all across the world and been visited every season and been practiced [1] in Red Sand Dunes of Dubai by thousands of visitors came from all across the world.",
-    "محمية دبي الصحراوية هي محمية طبيعية في إمارة دبي بدولة الإمارات العربية المتحدة. تأسست بموجب مرسوم أميري في 9 يناير 2002، تبلغ مساحتها 225 كيلومتر مربع ( حوالي 5٪ من إجمالي مساحة إمارة دبي) وتبعد 60 كم عنها. تأسست المحمية في عام 2004 وهي تضم حوالي 50 نوعاً من النباتات و120 نوعاً من الطيور و43 نوعاً من الثدييات والزواحف. تتبوأ المحمية أيضاً مكاناً في الاتحاد الدولي لحفظ الطبيعة وذلك بعد ما تلقته من إشادة دولية للجهود المبذولة في سبيل حماية الطبيعة والحياة البرية فيها."
+    "A protected desert where you can ride, walk and watch wildlife minutes from the city.",
+    "صحراء محمية تتجول فيها وتراقب الحياة البرية على دقائق من المدينة."
    ],
    "g": [
     {
@@ -666,6 +692,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    ],
+   "h": [
+    "Oryx on the dunes",
+    "المها على الكثبان"
+   ],
+   "own": 1,
    "c": [
     24.827,
     55.641
@@ -682,8 +713,8 @@
     "جزيرة صير بني ياس"
    ],
    "d": [
-    "Sir Bani Yas is a natural island located 170 km (110 mi) southwest of Abu Dhabi, the capital of the United Arab Emirates. It lies 9 km (5.6 mi) offshore from Jebel Dhanna, which serves as a crossing point to other islands, such as Dalma. Sir Bani Yas is 17.5 km (10.9 mi) from north to south and 9 km (5.6 mi) from east to west, making it the largest natural island in the United Arab Emirates. Located just off the shore of the western region of Abu Dhabi, Sir Bani Yas is home to a wildlife reserve that was once Arabia's largest.",
-    "صير بني ياس جزيرة طبيعية وتعدّ من أكبر الجزر في الإمارات العربية المتحدة، تقع على بعد 250 كيلومتراً جنوب غرب أبوظبي، كما أنها تقع على بعد 9 كم من جبل الظنة، وتمتد محمية الحياة البرية على مساحة 1400 هكتار، وتعدّ نقطة عبور إلى جزر أخرى مثل جزيرة دلما. تقع صير بني ياس قبالة شاطئ المنطقة الغربية من أبو ظبي، وكانت في الأصل موطنا لأكبر محمية للحياة البرية في الجزيرة العربية. تمتد المحمية على مساحة 87 كم مربع (34 ميل مربع)، وتأسست في عام 1977 من قبل الشيخ زايد بن سلطان آل نهيان."
+    "Giraffes, gazelles and Arabian oryx roam an island of nature reserves and beaches.",
+    "زرافات وغزلان ومها عربي تسرح في جزيرة محميات وشواطئ."
    ],
    "g": [
     {
@@ -720,9 +751,10 @@
     }
    ],
    "h": [
-    "A wildlife island with Arabian oryx and the remains of an early monastery.",
-    "جزيرة للحياة الفطرية فيها المها العربي وبقايا دير قديم."
+    "A safari surrounded by sea",
+    "سفاري يحيط بها البحر"
    ],
+   "own": 1,
    "c": [
     24.3333,
     52.6
@@ -739,8 +771,8 @@
     "جزيرة السعديات"
    ],
    "d": [
-    "Saadiyat Island is a natural island and a tourism-cultural environmentally friendly project for Emirati heritage and culture that is located in Abu Dhabi, United Arab Emirates. The project is located in a large, low-lying island, 500 metres (1,600 ft) off the coast of Abu Dhabi island. A mixed commercial, residential, and leisure project is currently under construction on the island. When completed, Saadiyat Island is expected to become Abu Dhabi's cultural centre, anchored by the Saadiyat Cultural District, which groups major museums, galleries and cultural institutions.",
-    "جزيرة السعديات هي جزيرة طبيعية ضخمة تبعد 500 متر عن ساحل أبوظبي، في الإمارات العربية المتحدة، وهي مشروع قيد التطوير. يمتد على مساحة 27 كم2، وهو عبارة عن مشروع تجاري وسكني وترفيهي وثقافي ضخم، تشرف عليه شركة التطوير والاستثمار السياحي، ويتوقع أن يكون جاهزاً بالكامل سنة 2020. ووفقا لحكومة أبوظبي، فإن جزيرة السعديات ستكون مشروع الإمارة الثقافي. يجري تطوير الجزيرة، وفق رؤية ونهج يقومان على القيم البيئية وبموجب خطة رئيسية تستند في محاورها على الكثافة السكانية المنخفضة."
+    "Swim where turtles nest, then walk to world-class museums.",
+    "اسبح حيث تعشش السلاحف ثم امشِ إلى متاحف عالمية."
    ],
    "g": [
     {
@@ -776,6 +808,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    ],
+   "h": [
+    "Soft white sand and culture next door",
+    "رمل أبيض ناعم والثقافة بجواره"
+   ],
+   "own": 1,
    "s": [
     "Saadiyat Island",
     "جزيرة السعديات"
@@ -788,8 +825,8 @@
     "جميرا"
    ],
    "d": [
-    "Jumeirah is a coastal residential area of Dubai, United Arab Emirates mainly comprising low rise private dwellings and hotel developments. It has both large expensive detached properties and more modest town houses built in a variety of architectural styles. The area is popular with expatriates working in Dubai and is familiar to many visiting tourists.",
-    "جميرا حي من أحياء مدينة دبي بدولة الإمارات العربية المتحدة، يقع في جزء من دبي يعرف ببر دبي. وجميرا أحد أحياء دبي القديمة الراقية يمر عبره شارع الشاطئ أو شارع جميرا، ومن أبرز معالمه الدينية والسياحية هو مسجد جميرا. يمتاز هذا الحي بعدم ارتفاع المباني فيه وتكثر فيه المقاهي والمطاعم والعيادات الخاصة وبعض من مراكز التسوق الأنيقة مثل ميركاتو، وتاون سنتر جميرا، ومركز الشاطئ. وقد كان هذا الحي سابقاً قرية للصيادين، الذين عند عودنهم من صيد السمك ليلاً تتراءى لهم أضواء قريتهم وكأنها جمرات من نار تدلهم إلى طريق الأمان."
+    "Warm water, long sands and sunsets beside Dubai's most famous silhouettes.",
+    "مياه دافئة ورمال طويلة وغروب إلى جوار أشهر معالم دبي."
    ],
    "g": [
     {
@@ -825,6 +862,11 @@
      "lu": "https://creativecommons.org/licenses/by/3.0"
     }
    ],
+   "h": [
+    "The beach with the skyline",
+    "شاطئ وأفق المدينة"
+   ],
+   "own": 1,
    "c": [
     25.202,
     55.244
@@ -841,8 +883,8 @@
     "جبل جيس، رأس الخيمة"
    ],
    "d": [
-    "Jebel Jais is a mountain of the North-Western Hajar range in the Musandam Governorate of Oman and also in Ras Al Khaimah, United Arab Emirates. The summit has an elevation of 1,934 m (6,345 ft). The summit is located on the Omani side, but a high point west of this peak is considered the highest point in the United Arab Emirates, at 1,892 m (6,207 ft) above sea level, and with around 10m of prominence. Since the summit is on the Omani side, Jabal ar Raḩraḩ, at 1,691 m (5,548 ft), is the highest peak in the UAE, with significant prominence.",
-    "جبل جيس هو أعلى جبل في دولة الإمارات العربية المتحدة؛ حيث يرتفع قرابة 1900 متر فوق سطح البحر. جبل جيس هو أحد الجبال التي تتكوّن منها سلسلة جبال الحجر. ويقع جبل جيس في إمارة رأس الخيمة. وتنخفض فيه درجة الحرارة كثيراً عن ما هي عليه في الأسفل."
+    "Switchbacks climb to cool air, mountain views and one of the longest ziplines anywhere.",
+    "منعطفات تصعد إلى هواء عليل وإطلالات جبلية وواحد من أطول خطوط الانزلاق في العالم."
    ],
    "g": [
     {
@@ -879,9 +921,10 @@
     }
    ],
    "h": [
-    "The country's highest mountain road, cool air and a very long zipline.",
-    "أعلى طرق الدولة الجبلية بهواء عليل ومسار انزلاق طويل جدًا."
+    "The highest road in the Emirates",
+    "أعلى طريق في الإمارات"
    ],
+   "own": 1,
    "c": [
     25.9531,
     56.1842
@@ -898,8 +941,8 @@
     "حتا"
    ],
    "d": [
-    "Hatta is an inland exclave of the emirate of Dubai in the United Arab Emirates.",
-    "حَتّا أو حَتّى و تُعْرَفُ سابِقًا بِاسْمِ الحَجَرَيْنِ (باللهجة الإماراتية: الحيريين) هي مدينةٌ إماراتيةٌ تتبعُ إمارةَ دبي إداريًّا، وتقع ضمنَ النطاقِ الجغرافيِّ لدولةِ الإماراتِ العربيّةِ المتّحدة، حيثُ تتميّزُ بموقعِها القريبِ من حدودِ الإماراتية العمانية. وتُعدُّ جزءًا من الامتدادِ العمرانيِّ للإمارة، وتسهمُ في النّشاطِ السّكّانيِّ والاقتصاديِّ للمنطقة، شأنَها شأنَ باقي المدنِ التابعةِ لإمارةِ دبي. تربطُ حتّا بين الجبالِ الشّاهقة، ويُعدُّ جبلُ أم النّسور من أشهرِها، إذ يُعتبر أعلى قمّةٍ في إمارةِ دبي."
+    "Kayak on a dam lake, cycle rugged trails and visit a restored heritage village.",
+    "جدّف في بحيرة السد وقُد دراجتك في المسالك الوعرة وزر القرية التراثية."
    ],
    "g": [
     {
@@ -935,6 +978,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
     }
    ],
+   "h": [
+    "Mountain water the colour of jade",
+    "ماء جبلي بلون اليشم"
+   ],
+   "own": 1,
    "c": [
     24.7967,
     56.1175
@@ -951,8 +999,8 @@
     "واحة العين"
    ],
    "d": [
-    "Al-Ain Oasis is the largest oasis in the city of Al Ain, within the Eastern Region of the Emirate of Abu Dhabi, the United Arab Emirates.",
-    "واحة العين هي أكبر واحة في مدينة العين، إمارة أبوظبي، الإمارات العربية المتحدة. تقع في الجهة الجنوبية الشرقية للمدينة، وعلى مقربة من متحف العين الوطني، وتضمّ عددًا كبيرًا من مزارع النخيل التي ما يزال يعمل معظمها إلى الآن. ويتم الري في الواحة باستخدام نظام أفلاج يبلغ عمره حواليّ 3000 عام، حيث يغذي الواحة فلجان أحدهما لم تجف مياهه إلى الآن وهو الداوودي وينبع من منطقة المراغ شرق مدينة العين ويصل طوله إلى 5100 متر، أما الفلج الثاني وهو العيني فيعتبر من أطول الأفلاج في مدينة العين ويبلغ طوله 8300 متر ويصل عمقه إلى 90 قدماً تحت الأرض، ويتدرج باتجاه الواحة حتى يصل إلى مستوى سطح الأرض."
+    "Ancient irrigation channels still water quiet paths in the garden city.",
+    "أفلاج عتيقة ما زالت تسقي دروباً هادئة في المدينة الحديقة."
    ],
    "g": [
     {
@@ -988,6 +1036,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    ],
+   "h": [
+    "Walk in the shade of 147,000 palms",
+    "تمشَّ في ظل آلاف النخيل"
+   ],
+   "own": 1,
    "c": [
     24.217,
     55.762
@@ -1004,8 +1057,8 @@
     "خور دبي وأسواقه"
    ],
    "d": [
-    "Dubai Creek is a natural saltwater inlet of the Persian Gulf in Dubai. It extends about 9 miles (14 km) inwards and forms a natural port that has traditionally been used for trade and transport. The creek ranges from 200 to 1,200 metres (660 to 3,940 ft) in width while the average depth is about 6.5 to 7 metres (21 to 23 ft). Previously, it extended to Ras Al Khor Wildlife Sanctuary but as part of the new Business Bay Canal and Dubai Canal, it extends a further 13 km (8.1 mi) to the Persian Gulf.",
-    "خور دبي مجرى مائي ومدخل طبيعي لمياه البحر المالحة في دبي، الإمارات العربية المتحدة. يقسم مدينة دبي إلى ضفتي ديرة وبر دبي، ويمتد نحو 15 كم إلى الداخل ويشكل ميناءً طبيعيًا يستخدم تقليديًا للتجارة والنقل. يتراوح عرض الخور من 200 إلى 1200 متر (660 إلى 3940 قدمًا) بينما يبلغ متوسط العمق حوالي 6.5 إلى 7 أمتار (21 إلى 23 قدمًا). كان الخور في الأصل يصل إلى محمية رأس الخور للحياة البرية، وقد وسعت التطورات الأخيرة بما في ذلك قناة الخليج التجاري وقناة دبي نطاقه لمسافة إضافية تبلغ 13 كم (8.1 ميل) باتجاه الخليج العربي."
+    "Ride a wooden abra to the gold and spice souqs where the city's trade began.",
+    "اركب العبرة الخشبية إلى سوقي الذهب والتوابل حيث بدأت تجارة المدينة."
    ],
    "g": [
     {
@@ -1042,9 +1095,10 @@
     }
    ],
    "h": [
-    "Cross by wooden abra to the gold and spice souqs.",
-    "اعبر بالعبرة الخشبية إلى سوقي الذهب والتوابل."
+    "Cross the water for one dirham",
+    "اعبر الماء بدرهم"
    ],
+   "own": 1,
    "c": [
     25.2558,
     55.3167
@@ -1052,16 +1106,7 @@
    "s": [
     "Dubai Creek",
     "خور دبي"
-   ],
-   "v": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/4d/Dubai_creek.webm/Dubai_creek.webm.480p.vp9.webm",
-    "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Dubai_creek.webm/960px-Dubai_creek.webm.jpg",
-    "d": 8,
-    "f": "Dubai creek.webm",
-    "a": "Iyhab1994",
-    "l": "CC BY-SA 4.0",
-    "lu": "https://creativecommons.org/licenses/by-sa/4.0"
-   }
+   ]
   },
   {
    "k": "urb",
@@ -1070,8 +1115,8 @@
     "برج خليفة"
    ],
    "d": [
-    "The Burj Khalifa (previously known as Burj Dubai prior to inauguration) is a megatall skyscraper in Dubai, United Arab Emirates. Designed by Skidmore, Owings & Merrill, it is the world's tallest structure, with a total height of 829.8 m (2,722 ft, or just over half a mile) and a roof height (excluding the antenna, but including a 242.6 m spire) of 828 m (2,717 ft). It has been the tallest building in the world since its complete inauguration in 2011, surpassing Taipei 101, which had held the record since 2004.",
-    "بُرج خليفة (المعروف باسم برج دبي قبل افتتاحه في عام 2010) ناطحة سحاب في إمارة دبي في دولة الإمارات العربية المتحدة. يبلغ ارتفاعه الإجمالي 829.8 مترًا (2,722 قدمًا، ما يزيد قليلاً عن نصف ميل) وارتفاعه بدون الهوائي 828 متراً. يُعَدُّ بُرج خليفة أعلى بناء شيّده الإنسان وأطول برج في العالم بعد أن تجاوز برج تايبيه 101 في تايوان في عام 2009. بدأ بناؤه في إمارة دبي بالإمارات العربية المتحدة في 6 يناير 2004، واكتمل الهيكل الخارجي له بعد خمس سنوات (في الأول من أكتوبر عام 2009)، وافتُتح في 4 يناير 2010م كجزء من مشروع جديد أُطلق عليه آنذاك تطوير وسط مدينة دبي."
+    "Lifts whisk you up the world's tallest building for a view from desert to sea.",
+    "مصاعد تحملك في أعلى مبنى في العالم لترى من الصحراء إلى البحر."
    ],
    "g": [
     {
@@ -1099,6 +1144,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
     }
    ],
+   "h": [
+    "Stand above the clouds",
+    "قف فوق الغيوم"
+   ],
+   "own": 1,
    "c": [
     25.1972,
     55.2742
@@ -1115,8 +1165,8 @@
     "الشارقة"
    ],
    "d": [
-    "Sharjah is a major port city and the third-most populous city in the United Arab Emirates, after Dubai and Abu Dhabi. It is the capital of the Emirate of Sharjah and forms part of the Dubai-Sharjah-Ajman metropolitan area. The emirate shares legal, political, military and economic functions with the other emirates of the UAE within a federal framework. Each emirate has jurisdiction over some functions such as civil law enforcement and provision and upkeep of local facilities.",
-    "الشارقة و باللهجة المحلية (الشارجة) هي ثالث أكبر مدينة من حيث عدد السكان في دولة الإمارات العربية المتحدة، بعد دبي و أبوظبي. وهي عاصمة إمارة الشارقة وتشكل جزءاً من منطقة دبي-الشارقة-عجمان الحضرية. الشارقة هي عاصمة الإمارة التي تحمل اسمها وفيها ديوان الحاكم ومقره. تحكم أسرة القاسمي الشارقة منذ القرن الثامن عشر. تعتبر المدينة مركزاً للثقافة والصناعة، وتساهم وحدها بنسبة 7.4% من الناتج المحلي الإجمالي لدولة الإمارات العربية المتحدة. تبلغ مساحة المدينة حوالي 235 كيلومتر مربع ويبلغ عدد سكانها أكثر من 1,800,000 نسمة (2022-2023)."
+    "Museums of Islamic civilisation, a restored heart of coral houses and lively art quarters.",
+    "متاحف للحضارة الإسلامية وقلب تراثي مرمم من البيوت المرجانية وأحياء فنية نابضة."
    ],
    "g": [
     {
@@ -1152,6 +1202,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    ],
+   "h": [
+    "The Emirates' cultural capital",
+    "عاصمة الثقافة الإماراتية"
+   ],
+   "own": 1,
    "c": [
     25.3575,
     55.3908
@@ -1160,6 +1215,50 @@
     "Sharjah",
     "الشارقة"
    ]
+  }
+ ],
+ "reels": [
+  {
+   "k": "rel",
+   "t": [
+    "Sheikh Zayed Grand Mosque",
+    "جامع الشيخ زايد الكبير"
+   ],
+   "hd": "https://videos.pexels.com/video-files/16998220/16998220-hd_1920_1080_30fps.mp4",
+   "max": "https://videos.pexels.com/video-files/16998220/16998220-uhd_3840_2160_30fps.mp4",
+   "q": "4K",
+   "v": false,
+   "poster": "https://images.pexels.com/videos/16998220/abu-dhabi-mosque-sheikh-zayed-grand-mosque-16998220.jpeg",
+   "a": "Atifdar",
+   "page": "https://www.pexels.com/video/16998220/"
+  },
+  {
+   "k": "rel",
+   "t": [
+    "The mosque in white marble",
+    "الجامع بالرخام الأبيض"
+   ],
+   "hd": "https://videos.pexels.com/video-files/29114919/12577893_1080_1920_60fps.mp4",
+   "max": "https://videos.pexels.com/video-files/29114919/12577895_2160_3840_60fps.mp4",
+   "q": "4K",
+   "v": true,
+   "poster": "https://images.pexels.com/videos/29114919/a-mosque-abu-dhabi-architecture-culture-29114919.jpeg",
+   "a": "Travel With Mac",
+   "page": "https://www.pexels.com/video/29114919/"
+  },
+  {
+   "k": "urb",
+   "t": [
+    "Dubai skyline in motion",
+    "أفق دبي المتحرك"
+   ],
+   "hd": "https://videos.pexels.com/video-files/32200811/13733230_1080_1920_60fps.mp4",
+   "max": "https://videos.pexels.com/video-files/32200811/13733232_2160_3840_60fps.mp4",
+   "q": "4K",
+   "v": true,
+   "poster": "https://images.pexels.com/videos/32200811/architecture-burj-khalifa-city-lights-cityscape-32200811.jpeg",
+   "a": "Nelemson",
+   "page": "https://www.pexels.com/video/32200811/"
   }
  ]
 }

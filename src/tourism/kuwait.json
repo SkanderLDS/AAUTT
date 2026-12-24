@@ -1,28 +1,28 @@
 {
  "intro": {
   "cul": [
-   "Bedouin weaving at Sadu House, a great cultural centre and a museum of Islamic art.",
-   "نسيج السدو في بيت السدو ومركز الشيخ جابر الأحمد الثقافي ومتحف طارق رجب."
+   "Weaving, calligraphy and a proud seafaring memory.",
+   "نسيج وخط وذاكرة بحرية عزيزة."
   ],
   "rel": [
-   "The Grand Mosque, the country's largest place of prayer.",
-   "المسجد الكبير أكبر مساجد البلاد."
+   "Light and calligraphy beneath a soaring dome.",
+   "ضوء وخط تحت قبة شاهقة."
   ],
   "arc": [
-   "Failaka's Bronze Age and Greek remains, the Red Fort of Jahra and ancient Kazma.",
-   "آثار جزيرة فيلكا من العصر البرونزي والإغريقي والقصر الأحمر في الجهراء وكاظمة."
+   "Sail to an island layered with ancient peoples.",
+   "أبحر إلى جزيرة تعاقبت عليها أمم قديمة."
   ],
   "sea": [
-   "Wooden dhows and coral islands.",
-   "السفن الخشبية التقليدية والجزر المرجانية."
+   "Wooden dhows and quiet sandy isles.",
+   "سفن خشبية وجزر رملية هادئة."
   ],
   "nat": [
-   "Protected wetlands at Jahra and Bubiyan.",
-   "أراضٍ رطبة محمية في الجهراء وبوبيان."
+   "A stopover for migrating birds in their thousands.",
+   "محطة لآلاف الطيور المهاجرة."
   ],
   "urb": [
-   "Kuwait Towers, Souq Al-Mubarakiya and the sculpted Al Hamra tower.",
-   "أبراج الكويت وسوق المباركية وبرج الحمراء."
+   "The blue spheres over the Gulf and a souq full of flavour.",
+   "الكرات الزرقاء فوق الخليج وسوق عامر بالنكهات."
   ]
  },
  "sites": [
@@ -33,8 +33,8 @@
     "بيت السدو"
    ],
    "d": [
-    "Sadu House is an artistic house and museum in Kuwait City, Kuwait, located near the Kuwait National Museum.",
-    "بيت السدو هو بيت تراثي كويتي أسس عام 1979 ليحافظ على صناعة السدو التقليدية والتي تشمل نسيج وحياكة الصوف وصناعة الخيام وبيوت الشعر. كما تقام فيه عدد من المعارض الفنية السنوية والدورات التدريبية."
+    "Watch Bedouin women keep alive a craft of bold geometric patterns.",
+    "شاهد نساء البادية يحفظن حياة حرفة بزخارف هندسية جريئة."
    ],
    "g": [
     {
@@ -47,9 +47,10 @@
     }
    ],
    "h": [
-    "Bedouin weaving kept alive by the women who teach it.",
-    "نسيج السدو البدوي تحييه النساء اللواتي يعلّمنه."
+    "Weaving the colours of the desert",
+    "نسج ألوان الصحراء"
    ],
+   "own": 1,
    "c": [
     29.3744,
     47.9672
@@ -66,8 +67,8 @@
     "متحف طارق رجب"
    ],
    "d": [
-    "The Tareq Rajab Museum is located in Kuwait and houses an extensive collection of artefacts accumulated over a fifty-year period commencing in the 1950s. The Museum is housed at two separate locations in Jabriya, Kuwait: the Tareq Rajab Museum, which was founded in 1980, and the Tareq Rajab Museum of Islamic Calligraphy in 2007. The Tareq Rajab Museum includes collections of manuscripts and miniatures, ceramics, metalwork, glass, arms and armour as well as textiles, costumes and jewellery.",
-    "متحف طارق رجب هو متحف كويتي يقع في منطقة الجابرية تم افتتاحه عام 1980. يضم المتحف مجموعات نادرة من المصاحف ومخطوطات عربية وفخاريات إسلامية وادوات موسيقية واثاث عربي إسلامي قديم. هذا بالإضافة إلى المجوهرات الذهبية منها والفضية والمشغولات المعدنية والمطرزات والازياء العربية القديمة والسيراميك والمنمنمات والدروع وكلها تعود إلى عصر الحضارة الإسلامية ومن ضمن تلك المجموعات النادرة والقيمة: نسخة من القرآن الكريم تعتبر الوحيدة من نوعها حيث تعود إلى القرن الرابع هجري / الحادي عشر ميلادي وقد كتب بالخط الكوفي."
+    "Calligraphy, jewellery, ceramics and dress gathered over half a century.",
+    "خط وحلي وخزف وأزياء جُمعت على مدى نصف قرن."
    ],
    "g": [
     {
@@ -103,6 +104,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    ],
+   "h": [
+    "A private treasury of Islamic art",
+    "خزانة خاصة للفن الإسلامي"
+   ],
+   "own": 1,
    "s": [
     "Tareq Rajab Museum",
     "متحف طارق رجب"
@@ -115,8 +121,8 @@
     "المسجد الكبير"
    ],
    "d": [
-    "The Grand Mosque, located in Kuwait City, is the largest mosque in Kuwait and 8th largest in the world. The mosque can host upto 150,000 worshippers during the month of Ramadan. Its area spans 45,000 square metres (480,000 sq ft), out of which the building itself covers 20,000 square metres (220,000 sq ft). The main prayer hall is 72 metres (236 ft) wide on all sides, and has teakwood doors. Natural lighting is provided by 144 windows.",
-    "مسجد الدولة الكبير مسجدٌ يقع في مدينة الكويت قرب شاطئ الخليج العربي. اُفتتح عام 1986 بطلبٍ من الشيخ جابر الأحمد الصباح. بدأ بنائه عام 1979 واكتمل عام 1986. صممه المهندس المعماري محمد صالح مكية واختار تصميمه على الطراز الأندلسي الفاخر وتبلغ مساحة المسجد 45 ألف مترًا مربعًا، منها 25 ألف مترًا مربعًا مبنية، وأيضًا 20 ألف مترًا مربعًا مكشوفةً تشكل متنزه وممرات المسجد الخارجية. يعد أكبر مسجد في دولة الكويت حيثُ يصلي في ساحاته حوالي 170,000 شخص في ليلة 27 من رمضان."
+    "Andalusian touches and fine calligraphy in the country's largest mosque.",
+    "لمسات أندلسية وخط بديع في أكبر مساجد البلاد."
    ],
    "g": [
     {
@@ -153,9 +159,10 @@
     }
    ],
    "h": [
-    "The largest mosque in the country, with hand-worked domes and tiles.",
-    "أكبر مساجد الدولة بقبابه وزخارفه المشغولة يدويًا."
+    "Light through a sky-high dome",
+    "ضوء من قبة شاهقة"
    ],
+   "own": 1,
    "c": [
     29.3789,
     47.9747
@@ -172,8 +179,8 @@
     "جزيرة فيلكا"
    ],
    "d": [
-    "Failaka Island is a Kuwaiti Island in the Persian Gulf. The island is 20 km off the coast of Kuwait City in the Persian Gulf. Failaka Island is located 50 km southeast of the spot where the Tigris and Euphrates Rivers empty into the Persian Gulf. For thousands of years, the island has been a strategic prize to control the lucrative trade that passed up and down the Persian Gulf. Failaka Island has been a strategic location since the rise of the Sumerian city-state of Ur.",
-    "جزيرة فَيْلَكَا (باللهجة الكويتية: فيلچه)، هي جزيرة كويتية تقع في الركن الشمالي الغربي من الخليج العربي على بعد 20 كيلومتر من سواحل مدينة الكويت. يبلغ طول جزيرة فيلكا نحو 12 كيلومترا وعرضها 6 كيلومترات وتبلغ مساحتها الإجمالية 43 كيلومترا2 وأعلى ارتفاع للجزيرة هو 10 أمتار، ويبلغ طول الشريط الساحلي للجزيرة 38 كيلومترا. كانت الجزيرة محطة تجارية مهمة على الطريق البحري بين حضارات بلاد ما بين النهرين والحضارات المنتشرة على ساحل الخليج العربي، اعتبرت الجزيرة مركزا دينيا قديما ذا شأن مهم في الخليج في العصور القديمة."
+    "Bronze Age and Greek remains lie on a quiet island off the capital.",
+    "آثار من العصر البرونزي والإغريق على جزيرة هادئة قبالة العاصمة."
    ],
    "g": [
     {
@@ -202,9 +209,10 @@
     }
    ],
    "h": [
-    "Dilmun and Greek settlements on an island off Kuwait City.",
-    "مستوطنات دلمونية وإغريقية في جزيرة قبالة مدينة الكويت."
+    "A ferry ride into antiquity",
+    "رحلة بحرية إلى القدم"
    ],
+   "own": 1,
    "c": [
     29.4389,
     48.3333
@@ -221,8 +229,8 @@
     "السفن الشراعية ومياه الجزر"
    ],
    "d": [
-    "Before oil, Kuwait lived from the sea through pearling, trade and boatbuilding. Wooden dhows such as the boom and the sambuk sailed from its harbour to India and East Africa, and the craft is still remembered along the waterfront.",
-    "قبل النفط عاشت الكويت من البحر: الغوص على اللؤلؤ والتجارة وصناعة السفن. أبحرت السفن الخشبية مثل البوم والسنبوك من مينائها إلى الهند وشرق أفريقيا، وما زالت هذه الحرفة حاضرة على الواجهة البحرية."
+    "Wooden dhows recall the age of pearling and voyages to India and East Africa.",
+    "السفن الخشبية تستعيد زمن الغوص ورحلات الهند وشرق إفريقيا."
    ],
    "g": [
     {
@@ -259,8 +267,8 @@
     }
    ],
    "h": [
-    "Wooden dhows recall the pearling and trading fleets of old.",
-    "سفن البوم الخشبية تذكّر بأساطيل الغوص والتجارة."
+    "Sail as the pearl divers sailed",
+    "أبحر كما أبحر الغواصون"
    ],
    "own": 1,
    "s": [
@@ -275,8 +283,8 @@
     "كبر"
    ],
    "d": [
-    "Kubbar is a sandy island of Kuwait in the Persian Gulf, covered with shrub. It is located roughly 30 kilometers off the southern coast of Kuwait and 29 kilometres off the coast of Failaka. The island is nearly circular, with a diameter of 370 to 380 meters, corresponding to an area of about 11 ha.",
-    "كبّر هي جزيرة كويتية رملية سواحلها منخفضة، وهي الجزيرة الثالثة من الجنوب بعد جزيرة أم المرادم وجزيرة قاروه. وهي جزيرة صغيرة الحجم تبلغ مساحتها 140 ألف متر مربع وطولها من الشرق إلى الغرب 370 مترا ومن الشمال إلى الجنوب 290 مترا وهي غير مأهولة وخالية من السكان. تبعد الجزيرة عن الفحيحيل 34 كيلو متر وعن ساحل الزور 30 كيلو متر وعن رأس السالمية (رأس الأرض) 49 كيلو متر، كما تبعد عن جزيرة أم المرادم 40 كيلو متر، وعن جزيرة فيلكا 29 كيلو متر جنوباً، وتبعد 33 كيلو متر شمال غربي جزيرة قاروه."
+    "A favourite for boat trips, swimming and snorkelling.",
+    "مقصد محبب لرحلات القوارب والسباحة والغوص."
    ],
    "g": [
     {
@@ -312,6 +320,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    ],
+   "h": [
+    "A speck of sand with clear water",
+    "جزيرة رملية بماء صافٍ"
+   ],
+   "own": 1,
    "c": [
     29.0718,
     48.4925
@@ -328,8 +341,8 @@
     "الجزيرة الخضراء"
    ],
    "d": [
-    "The Green Island is an artificial island in Kuwait, off the Kuwait City waterfront. It was opened in 1988 and became a tourist attraction. It is the first artificial island in the Persian Gulf region. It is also a waterside park with picnic areas. In 2023 Kuwait announced the Green Island Season in celebration of the 62nd National Day and 32nd Liberation Day. The Season was developed by the Touristic Enterprise Company (TEC). The Season opened its doors on 12 February 2023.",
-    "الجزيرة الخضراء هي جزيرة اصطناعية أسست في عام 1988 من قِبَل شركة المشروعات السياحية قرب أبراج الكويت على مساحة بحرية بلغت 785 ألف مترًا مربعًا، وهي الجزيرة الصناعية الأولى في الخليج. وقطرها يبلغ حوالي نصف كيلو متر، ومحيط يبلغ 3140 مترًا، ويربطها بالبر ممر طوله 134 مترًا وهي تضم برجًا سياحيًا يبلغ ارتفاعه 35 مترًا، وقلعة ترويجية للأطفال مجهزة بخنادق وشلالات مائية صغيرة، وملف حلزوني على شكل تل دائري صغير يخترقه طريق لولبي، بالإضافة إلى مطاعم ومراكز خدمات أخرى على شكل مدرج روماني."
+    "Gardens and calm water linked to the city by a bridge.",
+    "حدائق ومياه هادئة يصلها بالمدينة جسر."
    ],
    "g": [
     {
@@ -341,6 +354,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    ],
+   "h": [
+    "A picnic island off the corniche",
+    "جزيرة للنزهة قبالة الكورنيش"
+   ],
+   "own": 1,
    "c": [
     29.3646,
     48.0302
@@ -357,8 +375,8 @@
     "محمية الجهراء"
    ],
    "d": [
-    "Jahra Nature Reserve also known as Al-Khuwaisat Natural Reserve is a nature reserve located in Al Jahra, Kuwait. Established in 1987, under the supervision of the Environment Public Authority, to provide a safe area for resident and migratory birds and to protect the environment and its biodiversity.",
-    "محمية الجهراء أو محمية بركة الطيور هي محميةٌ طبيعيةٌ ضمن منطقة التحريج شرق مدينة الجهراء في الكويت. تبلغ مساحتها حوالي 17.91 كيلومتر مربع، وهي منطقةٌ ساحليةٌ مالجة، تتجمع فيها مياه السيول وتجذب بذلك العديد من الطيور المهاجرة، كما توجد فيها بعض الأشجار المزروعة مثل الأثل والصفصاف. تتقاسم إدارة حماية البيئة الكويتية والهيئة العامة لشؤون الزراعة والثروة السمكية الإشراف على المحمية."
+    "Wetland hides bring you close to hundreds of passing bird species.",
+    "مخابئ المراقبة تقربك من مئات أنواع الطيور العابرة."
    ],
    "g": [
     {
@@ -379,9 +397,10 @@
     }
    ],
    "h": [
-    "Pools that draw migrating birds to the head of Kuwait Bay.",
-    "برك تستقطب الطيور المهاجرة عند رأس جون الكويت."
+    "Flocks on migration",
+    "أسراب في طريق الهجرة"
    ],
+   "own": 1,
    "c": [
     29.3625,
     47.6936
@@ -398,8 +417,8 @@
     "أبراج الكويت وسوق المباركية"
    ],
    "d": [
-    "The Kuwait Towers are a group of three thin towers in Kuwait City, standing on a promontory into the Persian Gulf. They were the sixth, and last, group in the larger Kuwait Water Towers system of 34 towers, and were built in a style considerably different from the other five groups. The Kuwait Towers were officially inaugurated in March 1979 and are regarded as a landmark and symbol of modern Kuwait. The towers were closed for maintenance from March 2012 to 8 March 2016, with a massive fireworks festival commemorating the re-opening.",
-    "أبراج الكويت هي ثلاثة أبراج على ساحل الخليج العربي في مدينة الكويت في منطقة تسمى رأس عجوزة، تقع على شاطئ الخليج العربي مقابل قصر دسمان في منطقة شرق بمدينة الكويت. تعتبر من أبرز معالم العمارة الكويتية وتمثل رمز من رموز النهضة المعاصرة ودليل تقدمها وارتقائها. صمم الأبراج مكتب ليندستروم الهندسي في السويد ونفذت المشروع شركة انيرجوبروجيكت اليوغوسلافية. بنيت في عام 1975 وافتتحت رسميًا في 1 مارس من عام 1979، ويصل ارتفاع البرج الرئيسي إلى 187 مترا. في عام 1980 فازت الأبراج بجائزة آغا خان للعمارة الإسلامية، وقد شرحت اللجنة التي اختارت الأبراج ذلك بأن بناء هذه الأبراج هي محاولة دمج التقنيات الحديثة والقيم الجمالية والاحتياجات الوظيفية والخدمات الاجتماعية في منشأة واحدة."
+    "Ride up the country's emblem for a turning view over city and sea.",
+    "اصعد رمز البلاد لترى المدينة والبحر في مشهد دوار."
    ],
    "g": [
     {
@@ -436,9 +455,10 @@
     }
    ],
    "h": [
-    "A modern icon by the sea and the city's oldest market.",
-    "أيقونة حديثة على البحر وأقدم أسواق المدينة."
+    "Blue-studded spheres above the Gulf",
+    "كرات مرصعة بالأزرق فوق الخليج"
    ],
+   "own": 1,
    "c": [
     29.39,
     48.0031
@@ -455,8 +475,8 @@
     "سوق المباركية"
    ],
    "d": [
-    "Souq Al-Mubarakiya is a historic souq in Kuwait City, Kuwait. It is one of the oldest souqs in Kuwait, and was a center of trade prior to the discovery of oil. This popular traditional market is located in Kuwait City, between Abdullah Al-Mubarak, Abdullah Al-Salem & Palestine Streets. This market has been around for at least 200 years. Vendors sell goods such as Persian silk carpets, antiques, perfumes like musk and oud, gold and silver jewelry, and traditional costumes.",
-    "سوق المباركية هو سوق كويتي تراثي يقع في منطقة القبلة، سمي نسبة إلى الشيخ مبارك الصباح، ويتميز السوق بتصميمه الذي يشبه الأسواق القديمة. وهو من المعالم التراثية لدولة الكويت هذا السوق يزخر بأنواع وفيرة من اللحوم والاسماك والمواد الغذائية والاستهلاكية والحلويات الشعبية والتمور والعسل ومحلات العطارة والملبوسات الرجالية والنسائية، إضافة إلى مجموعة من محلات أكسسوارات والسلع التراثية والتحف والخزفيات والتذكارات وكلها بأسعار مناسبة كما يوجد به سوق لبيع وشراء المصوغات الذهبية والمجوهرات."
+    "Dates, spices, perfume and grills served in shaded lanes.",
+    "تمر وبهارات وعطور ومشاوٍ في أزقة ظليلة."
    ],
    "g": [
     {
@@ -484,6 +504,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/3.0/"
     }
    ],
+   "h": [
+    "Old Kuwait still trading",
+    "الكويت القديمة ما زالت تتاجر"
+   ],
+   "own": 1,
    "s": [
     "Souq Al-Mubarakiya",
     "سوق المباركية"
@@ -496,8 +521,8 @@
     "برج الحمراء"
    ],
    "d": [
-    "The Al Hamra Tower is a skyscraper in Kuwait City, Kuwait. It is the tallest building in Kuwait. Construction of the skyscraper started in 2005. It was completed in 2011. Designed by architectural firms Skidmore, Owings & Merrill and Ramshir and Callison, it is the tallest curved concrete skyscraper in the world, and the 40th tallest building in the world at 414 m (1,358 ft).",
-    "برج الحمراء، او برج الحمرا، هو برج ومجمع تجاري تابع شركة الحمراء العقارية، ويبلغ ارتفاع برج الحمراء نحو 414 مترا. وهو بذلك يعد أطول ناطحة سحاب في الكويت وفي المرتبة 23 على مستوى العالم (إحصائية 2016)."
+    "The country's tallest building, curving like a draped cloak.",
+    "أعلى مبنى في البلاد ينحني كأنه عباءة منسدلة."
    ],
    "g": [
     {
@@ -533,6 +558,11 @@
      "lu": "https://creativecommons.org/licenses/by/2.0"
     }
    ],
+   "h": [
+    "A twist of stone and glass",
+    "التفافة من حجر وزجاج"
+   ],
+   "own": 1,
    "c": [
     29.379,
     47.9932
@@ -541,6 +571,36 @@
     "Al Hamra Tower",
     "برج الحمراء"
    ]
+  }
+ ],
+ "reels": [
+  {
+   "k": "urb",
+   "t": [
+    "Towers of Kuwait City",
+    "أبراج مدينة الكويت"
+   ],
+   "hd": "https://videos.pexels.com/video-files/18338780/18338780-hd_1920_1080_30fps.mp4",
+   "max": "https://videos.pexels.com/video-files/18338780/18338780-uhd_3840_2160_30fps.mp4",
+   "q": "4K",
+   "v": false,
+   "poster": "https://images.pexels.com/videos/18338780/aerial-aerial-footage-alhamra-tower-arabic-architecture-18338780.jpeg",
+   "a": "Obaid Alajmi",
+   "page": "https://www.pexels.com/video/18338780/"
+  },
+  {
+   "k": "urb",
+   "t": [
+    "The Liberation Tower",
+    "برج التحرير"
+   ],
+   "hd": "https://videos.pexels.com/video-files/18338776/18338776-hd_1920_1080_30fps.mp4",
+   "max": "https://videos.pexels.com/video-files/18338776/18338776-uhd_3840_2160_30fps.mp4",
+   "q": "4K",
+   "v": false,
+   "poster": "https://images.pexels.com/videos/18338776/aerial-aerial-footage-alhamra-tower-arabic-architecture-18338776.jpeg",
+   "a": "Obaid Alajmi",
+   "page": "https://www.pexels.com/video/18338776/"
   }
  ]
 }

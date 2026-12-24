@@ -8,7 +8,7 @@ AAUTT stands for Afro-Arab Union for Tourism and Travel. This repository holds i
 - Read each country's overview, history, places and culture, under a banner photo of what the country is known for
 - Watch a silent montage of Giza, Sidi Bou Said, Wadi Rum and Marrakech behind the headline (with a pause button)
 - Browse seven tourism types (cultural, religious, archaeological, desert, coastal, nature, cities and souqs), each with a looping clip, featured places and the countries that offer it
-- On every country page, open the Tourism tab: an introduction to each type that applies there and several places per type, each with a description in English and Arabic, a photo gallery (4K where the original allows), a map link, a source link and, for some places, a short clip
+- On every country page, open the Tourism tab: an introduction to each type that applies there, several places per type (each with a headline, a description in English and Arabic, a photo gallery, a map link and a link to read more) and hand-picked 4K travel clips where free footage exists
 - Watch films for every country
 - Build a personal journey
 - Search, and switch between English and Arabic at any time
@@ -49,8 +49,9 @@ Visitors who ask their device for reduced motion, or who have a data saver on, g
 - **Place photos:** fetched from Wikipedia at runtime.
 - **Films:** YouTube videos, loaded only when clicked, through the youtube-nocookie player. The first film for 21 countries is offered in 4K or higher.
 - **Hero montage and tourism-type loops:** stock clips from Pexels and Pixabay (both licences allow free use and modification without attribution; the creators are credited anyway) plus one Wikimedia Commons photograph (CC BY-SA 3.0) panned for the Sidi Bou Said shot. All clips were re-encoded silent with one shared warm colour grade: the montage at 1280 px wide (and a 640 px version for phones), the loops at 960 px.
-- **Tourism photos and clips:** Wikimedia Commons (free licences only), loaded from Wikimedia at runtime. Photos are filtered by script and then checked by eye; clips are picked by hand (`tools/overrides.json`: `exclude` lists rejected photos, `clips` lists approved clips). The author and licence are shown on each place and in the full-screen view.
-- **Place descriptions:** the opening sentences of the English and Arabic Wikipedia articles (CC BY-SA 4.0), linked from each place.
+- **Tourism photos:** Wikimedia Commons (free licences only), loaded from Wikimedia at runtime. They are filtered by script and then checked by eye (`tools/overrides.json` `exclude` lists rejected photos). The author and licence are shown on each place and in the full-screen view.
+- **Tourism clips:** Pexels (free to use), played directly from Pexels and listed in `tools/reels.json` with their creators. Wide screens get the 4K file; phones and data saver get 1080p with a link to the 4K file. Countries without stock footage show their 4K YouTube film instead.
+- **Tourism texts:** written for the site (`tools/copy/`, `tools/intros.txt`). Each place links to its Wikipedia article for further reading.
 - **Credits:** banners and clips are listed in the footer under "Credits and sources"; tourism photos, clips and texts are credited on each place. `assets/media/` clips are credited in `src/data_types.js`; keep the two together.
 - **Licences:** YouTube and Internet Archive licences in `media-catalog/` are the ones the uploaders declared. Check each clip before using it.
 

@@ -1,32 +1,32 @@
 {
  "intro": {
   "cul": [
-   "Underground homes, a blue-and-white hillside village and one of the world's richest mosaic museums.",
-   "بيوت محفورة تحت الأرض وقرية بيضاء وزرقاء على التل ومتحف من أغنى متاحف الفسيفساء في العالم."
+   "Blue doors, homes inside the earth and mosaics that stop you mid-step.",
+   "أبواب زرقاء وبيوت في باطن الأرض وفسيفساء توقفك في مكانك."
   ],
   "rel": [
-   "Kairouan's ancient mosque, the Zaytuna in Tunis and Djerba's historic synagogue tell of centuries of faith.",
-   "جامع القيروان العتيق وجامع الزيتونة في تونس وكنيس الغريبة في جربة تروي قروناً من الإيمان."
+   "Centuries of faith side by side, from Kairouan to Djerba.",
+   "قرون من الإيمان متجاورة، من القيروان إلى جربة."
   ],
   "arc": [
-   "Carthage, the Roman city of Dougga and the colossal amphitheatre of El Jem.",
-   "قرطاج ومدينة دقة الرومانية ومدرّج الجم الهائل."
+   "Carthage, Dougga and El Jem: stand where Africa's Roman story was written.",
+   "قرطاج ودقة والجم: قف حيث كُتبت قصة إفريقيا الرومانية."
   ],
   "des": [
-   "Mountain oases, a shimmering salt lake and fortified granaries mark the road into the Sahara.",
-   "واحات جبلية وشط ملحي متلألئ وقصور لتخزين الحبوب على الطريق إلى الصحراء."
+   "Waterfalls in the rock, a lake of salt and fortresses of golden earth.",
+   "شلالات في الصخر وبحيرة ملح وحصون بلون الأرض الذهبي."
   ],
   "sea": [
-   "Island beaches, resort bays and a rocky coral coast along the Mediterranean.",
-   "شواطئ جزيرة جربة وخلجان المنتجعات وساحل صخري مرجاني على المتوسط."
+   "Soft sand and calm blue water, a short flight from almost anywhere in Europe and Arabia.",
+   "رمال ناعمة ومياه زرقاء هادئة على مقربة من أوروبا والعالم العربي."
   ],
   "nat": [
-   "Wetlands alive with migrating birds, cork-oak forests and protected steppe.",
-   "أراضٍ رطبة تعج بالطيور المهاجرة وغابات البلوط الفليني وسهوب محمية."
+   "Flamingos, cork forests and even gazelles on the plain.",
+   "نحام وغابات فلين وحتى غزلان في السهول."
   ],
   "urb": [
-   "The souks of the medina of Tunis, the walled city of Sousse and the brick patterns of Tozeur.",
-   "أسواق مدينة تونس العتيقة ومدينة سوسة المسوّرة وزخارف الآجر في توزر."
+   "Perfume souks, sea ramparts and palm-cooled old quarters.",
+   "أسواق العطر وأسوار البحر وأحياء عتيقة يلطفها النخيل."
   ]
  },
  "sites": [
@@ -37,8 +37,8 @@
     "بيوت مطماطة المحفورة"
    ],
    "d": [
-    "Matmata is a small Berber speaking town in southern Tunisia. Some of the local Berber residents live in traditional underground \"troglodyte\" structures. In 2004 it had a population of 2,116. The structures typical for the village are created by digging a large pit in the ground. Around the perimeter of this pit artificial caves are then dug to be used as rooms, with some homes comprising multiple pits, connected by trench-like passageways.",
-    "مَطْمَاطَة منطقة في الجنوب الشرقي التونسي.غرب مدينة قابس، وهي تابعة لولاية قابس. الهياكل النموذجية للقرية يتم بنائها عبر حفر حفرة كبيرة في الأرض. وحول محيط هذه الحفرة توجد كهوف محفورة لاستخدامها كغرف، وكذلك توجد بعض المنازل التي تضم حفرا متعددة ويربط بينها خندق أو ممر تحت الأرض يسمى «السقيفة». هذا النوع من المنازل أصبح شهيرا لأنه كان موقع منزل عائلة لارس: لوك سكايوالكر، وعمته بيرو لارس وعمه أوين لارس في سلسلة أفلام حرب النجوم. منزل عائلة لارس كان في الواقع نزل سيدي إدريس، الذي يوفر منازل حفرية تقليدية أمازيغية."
+    "Courtyards dug deep into the ground keep families cool through the Saharan summer. Visit, share bread and honey, and see why filmmakers thought this was another planet.",
+    "أفنية محفورة في عمق الأرض تحفظ للأسر برودتها في صيف الصحراء. زرها، وشاركهم الخبز والعسل، وستعرف لماذا رآها السينمائيون كوكباً آخر."
    ],
    "g": [
     {
@@ -75,9 +75,10 @@
     }
    ],
    "h": [
-    "Homes dug around sunken courtyards to stay cool, still lived in and famous from the Star Wars films.",
-    "بيوت محفورة حول أفنية غائرة لتبقى رطبة، ما زالت مسكونة واشتهرت في أفلام حرب النجوم."
+    "Step down into a home inside the earth",
+    "انزل إلى بيت في باطن الأرض"
    ],
+   "own": 1,
    "c": [
     33.5426,
     9.9668
@@ -94,8 +95,8 @@
     "سيدي بوسعيد"
    ],
    "d": [
-    "Sidi Bou Saïd is a town in northern Tunisia, located about 20 km northeast of the capital, Tunis. Named after the religious figure Abu Said al-Baji, it was formerly known as Jbel el-Menar. The town is a popular tourist destination, celebrated for its distinctive blue-and-white architecture. It is accessible via the TGM train line, which runs from Tunis to La Marsa. The village was designated by UNESCO as a World Heritage Site in 2026 under the title \"Village of Sidi Bou Saïd\", recognizing its architectural harmony, spiritual heritage, and Mediterranean coastal character.",
-    "سيدي بوسعيد هي ضاحية سياحية تقع 20 كم في شمال شرق تونس العاصمة. تعد ضاحية سيدي بوسعيد أول موقع محمي في العالم ويعود تأسـيسـها إلى القرون الوسطى، وتقع في أعالي المنحدر الصخري المطل على قرطاج وخليج تونس. يقطنها حوالي 5000 شخص. و تمثل مكان سياحيا رائعا وتتميز بفن معماري خاص بها إذ أنك تجد جل البيوت بهذه الضاحية بيضاء ذات أبواب عتيقة يغلب عليها اللون الأزرق. كما تحتوي هذه الأبواب على نقوش وزخارف عتيقة على غاية من الجمال. تنسب المدينة إلى ولي صالح هو أبو سعيد الباجي عاش في فترة معاصرة للشيخ أبي الحسن الشاذلي، وهو مدفون في تونس في ضاحية سيدي بسعيد المسماة باسمه."
+    "Climb cobbled lanes draped in bougainvillea to a café terrace above the Gulf of Tunis, order mint tea with pine nuts and let the afternoon disappear.",
+    "اصعد أزقة مبلطة يكللها الجهنمي إلى مقهى يطل على خليج تونس، واطلب شاياً بالنعناع والصنوبر ودع العصر يمضي كما يشاء."
    ],
    "g": [
     {
@@ -131,6 +132,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/3.0/"
     }
    ],
+   "h": [
+    "White walls, blue doors, endless sea",
+    "جدران بيضاء وأبواب زرقاء وبحر بلا نهاية"
+   ],
+   "own": 1,
    "c": [
     36.8717,
     10.3472
@@ -147,8 +153,8 @@
     "المتحف الوطني بباردو"
    ],
    "d": [
-    "The Bardo National Museum or Bardo Palace is an arts and North African history museum in Le Bardo, Tunis, Tunisia. It is one of the most important museums in the Mediterranean region and the second largest museum in Africa after the Egyptian Museum of Cairo. It traces the history of Tunisia over several millennia and across several civilizations through a wide variety of archaeological pieces. First proposed in the 1860s by Muhammad Khaznadar, the son of the Prime Minister of Tunisia, the museum has been housed in an old beylical palace since 1888.",
-    "المتحف الوطني بباردو (أو اختصارًا متحف باردو) متحف تونسي يقع في مدينة باردو (وهي تبعد 4 كم عن مدينة تونس)، وهو يُعتبر ثاني متحف في العالم بالنسبة إلى فن الفسيفساء الرومانية بعد متحف فسيفساء زيوغما في تركيا. وهو من أهم المتاحف في حوض البحر الأبيض المتوسط وثاني متحف في القارة الأفريقية بعد المتحف المصري بالقاهرة نظرا لثراء مقتنياته. يتتبع تاريخ تونس على مدى عدة آلاف من السنين وعبر العديد من الحضارات من خلال مجموعة واسعة من القطع الأثرية. تم افتتاح متحف باردو الوطني، الذي تم إنشاؤه بموجب مرسوم بيلي بتاريخ 7 نوفمبر 1882، في 7 مايو 1888 بحضور علي الثالث باي؛ تحتل جزءًا من القصر البايلي القديم في باردو."
+    "Room after room of floors and walls shows poets, sea gods and hunting scenes in tiny coloured stones. It is one of the great mosaic collections of the world, inside an old palace.",
+    "قاعة بعد قاعة تعرض شعراء وآلهة بحر ومشاهد صيد مصنوعة من حصى ملونة دقيقة. من أعظم مجموعات الفسيفساء في العالم داخل قصر عريق."
    ],
    "g": [
     {
@@ -184,6 +190,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/2.5"
     }
    ],
+   "h": [
+    "Roman life in dazzling mosaic",
+    "الحياة الرومانية في فسيفساء باهرة"
+   ],
+   "own": 1,
    "c": [
     36.8094,
     10.1344
@@ -200,8 +211,8 @@
     "جامع القيروان الكبير"
    ],
    "d": [
-    "The Great Mosque of Kairouan, also known as the Mosque of Uqba, is a mosque situated in the UNESCO World Heritage town of Kairouan, Tunisia and is one of the largest Islamic monuments in North Africa. Established by the Arab general Uqba ibn Nafi in 50 AH (670/671 CE) at the founding of the city of Kairouan, the mosque occupies an area of over 9,000 square metres (97,000 sq ft). It is one of the oldest places of worship in the Islamic world, and is a model for all later mosques in the Maghreb.",
-    "جامع عقبة بن نافع أو جامع القيروان الكبير هو مسجد بناه عقبة بن نافع في مدينة القيروان التي أسسها بعد فتح إفريقية (تونس حاليًا) على يد جيشه. كان الجامع حين إنشائه على أغلب الظن صغير المساحة تستند أسقفه إلى الأعمدة مباشرة، دون عقود تصل بين الأعمدة والسقف. وحرص الذين جددوا بناءه فيما بعد على هيئته العامة، وقبلته ومحرابه، وتوسع وزيد في مساحتهِ عدة مرات ولقي اهتمام الأمراء والخلفاء والعلماء في شتى مراحل التاريخ الإسلامي، حتى أصبح معلماً تاريخياً بارزاً ومهما. وبناء الجامع في شكلهِ وحجمهِ وطرازهِ المعماري الذي نراه اليوم يعود أساسا إلى عهد الدولة الأغلبية في القرن الثالث هجري أي القرن التاسع ميلادي وقد تواصلت أعمال الصيانة والتحسينات خصوصا في ظل الحكم الصنهاجي ثم في بداية العهد الحفصي."
+    "A vast courtyard, a forest of antique columns and a sturdy square minaret have welcomed worshippers for well over a thousand years. Come in the morning light.",
+    "صحن فسيح وغابة من الأعمدة العتيقة ومئذنة مربعة مهيبة تستقبل المصلين منذ أكثر من ألف عام. تعال مع ضوء الصباح."
    ],
    "g": [
     {
@@ -238,9 +249,10 @@
     }
    ],
    "h": [
-    "Founded in 670 by Uqba ibn Nafi, the mother mosque of the Maghreb. Djerba's El Ghriba synagogue is another pilgrimage landmark.",
-    "أسسه عقبة بن نافع سنة 670، وهو أمّ مساجد المغرب العربي. وتُعدّ كنيس الغريبة في جربة مقصدًا دينيًا آخر."
+    "The ancient heart of Islam in North Africa",
+    "القلب العتيق للإسلام في شمال إفريقيا"
    ],
+   "own": 1,
    "s": [
     "Great Mosque of Kairouan",
     "جامع عقبة بن نافع"
@@ -253,8 +265,8 @@
     "جامع الزيتونة"
    ],
    "d": [
-    "Al-Zaytuna Mosque is a major mosque at the center of the historic medina of Tunis, Tunisia. The mosque is the oldest in the city. It was founded at the end of the 7th century or in the early 8th century, but its current architectural form dates from a reconstruction in the 9th century, including many antique columns reused from Carthage, and from later additions and restorations over the centuries. The mosque developed into a place of higher education, today the University of Ez-Zitouna, which became the most important educational institution in Tunisia from around the 13th century onward.",
-    "جامع الزيتونة أو جامع الزيتونة المعمور أو الجامع الأعظم، هو المسجد الجامع الرئيس في مدينة تونس العتيقة في تونس العاصمة في دولة تونس، وأكبر المساجد فيها وأقدمها، ويرجع لأهل السنَّة على المذهب المالكي. أسِّس في سنة 79هـ/ 698م بأمر من حسان بن النعمان وأتمَّه عبيد الله بن الحبحاب في 732م، ويعد ثانيَ أقدم مسجد في الدولة التونسية بعد جامع عقبة بن نافع في مدينة القيروان. يقع الجامع على مساحة 5000 متر مربع، ولديه تسعة أبواب، وقاعته الداخلية تتكون من 184 عمود، آتية أساسًا من الموقع الأثري بقرطاج."
+    "Step from the noise of the medina into the calm courtyard of the capital's oldest mosque, for centuries one of the great seats of learning in the Arab world.",
+    "انتقل من ضجيج المدينة العتيقة إلى صحن أقدم جامع في العاصمة، الذي ظل قروناً من كبرى منارات العلم في العالم العربي."
    ],
    "g": [
     {
@@ -290,6 +302,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    ],
+   "h": [
+    "Peace at the centre of the Tunis souks",
+    "سكينة في قلب أسواق تونس"
+   ],
+   "own": 1,
    "c": [
     36.7972,
     10.1711
@@ -306,8 +323,8 @@
     "كنيس الغريبة"
    ],
    "d": [
-    "The El Ghriba Synagogue, also known as the Djerba Synagogue, is an ancient Maghrebi Jewish congregation and synagogue, located in the Jewish village of Hara Seghira (currently known as er-Riadh), several kilometres southwest of Houmt El Souk, the main town on the island of Djerba, Tunisia. The synagogue appears to be the oldest synagogue in Africa. Besides being the center of the island's Jewish life, the synagogue is also a Jewish site of pilgrimage. While extensively renovated in the 19th century CE, the buildings may date from the 6th century BCE: one of the legends associated with its founding claims that either a stone or a door from Solomon's Temple or the Second Temple is incorporated in the building.",
-    "كنيس الغريبة أو معبد الغريبة اليهودي هو كنيس يهودي يقع في مدينة الحارة الصغيرة في جزيرة جربة جنوب شرق تونس. يقع الكنيس في قرية صغيرة كانت ذات غالبية يهودية في الماضي وتسمى «الحارة الصغيرة» حاليا يطلق عليها «الرياض»، وهي تبعد عدة كيلومترات جنوب غرب حومة السوق وهي عاصمة جربة."
+    "Blue tiles, painted arches and the glow of lamps fill one of Africa's oldest synagogues, a pilgrimage place that tells of Djerba's long life shared between faiths.",
+    "بلاط أزرق وأقواس ملونة ووهج قناديل تملأ واحداً من أقدم المعابد اليهودية في إفريقيا، مزار يروي عيش جربة الطويل المشترك بين الأديان."
    ],
    "g": [
     {
@@ -343,6 +360,11 @@
      "lu": ""
     }
    ],
+   "h": [
+    "A sanctuary of coexistence on Djerba",
+    "ملاذ للتعايش في جربة"
+   ],
+   "own": 1,
    "c": [
     33.8139,
     10.8594
@@ -359,8 +381,8 @@
     "دقة الأثرية"
    ],
    "d": [
-    "Dougga or Thugga or TBGG was a Berber, Punic and Roman settlement near present-day Téboursouk in northern Tunisia. The current archaeological site covers 75 hectares (190 acres). UNESCO states that Dougga was probably the first capital of the Numidian kingdom, before Cirta became the capital of the unified kingdom. UNESCO's advisory evaluation adds that Masinissa made Thugga one of his capitals in the early second century BC. The Princeton Encyclopedia of Classical Sites describes it as probably a residence of the Numidian kings from just after the Third Punic War until the territory was annexed in 46 BC.",
-    "دُقَّة هي مدينة أثرية تقع في معتمدية تبرسق من ولاية باجة، بالشمال الغربي لتونس، و«ربما» أول عاصمة للمملكة النوميدية حسب اليونسكو، المنظمة التي أدرجتها ضمن قائمة التراث العالمي سنة 1997 والتي إعتبرتها «أفضل مدينة رومانية صغيرة محفوظة في شمال أفريقيا». جعل تموقعها وسط الريف بمنأى عن الزّحف العمراني الحديث، خلافًا على قرطاج مثلا، التي نُهبت وأُعيد بنائها مرات عديدة. تتميّز المدينة بامتدادها على مسافة 70 هكتارا، وبحفظها للآثار، وبثراء تاريخها اللوبي، والبونيقي، والنّوميدي، والروماني الإفريقي والبيزنطي."
+    "Temples, a theatre and paved streets crown a green hillside among olive groves. Sit on the top tier of the theatre and hear only the wind.",
+    "معابد ومسرح وشوارع مبلطة تتوّج تلة خضراء بين أشجار الزيتون. اجلس في أعلى مدرج المسرح ولن تسمع إلا الريح."
    ],
    "g": [
     {
@@ -397,9 +419,10 @@
     }
    ],
    "h": [
-    "A whole Roman hill town, with Capitol and theatre looking over olive fields; one of the best preserved in North Africa.",
-    "مدينة رومانية كاملة على تلّة، بمعبد الكابيتول والمسرح المطلّين على حقول الزيتون، من أفضل المدن المحفوظة في شمال إفريقيا."
+    "A Roman town all to yourself",
+    "مدينة رومانية لك وحدك"
    ],
+   "own": 1,
    "c": [
     36.4222,
     9.2183
@@ -416,8 +439,8 @@
     "قصر الجم"
    ],
    "d": [
-    "The Amphitheatre of El Jem is an oval amphitheatre in the modern-day city of El Djem, Tunisia, formerly Thysdrus in the Roman province of Africa. It has been listed by UNESCO since 1979 as a World Heritage Site.",
-    "قَصْر الجَمّ أو مَسْرَح الجَمّ، اسمه الروماني كُولُوسِّيُومْ تِيسْدْرُوسْ Colosseum Thysdrus، واسمه في بعض الكتابات العربية القديمة قصر الكاهنة، وهو مسرح أثري يقع بمدينة الجم في ولاية المهدية في تونس. أدرج سنة 1979 على لائحة مواقع التراث العالمي من طرف اليونسكو. يقع تحت حلبته رِوَاقَان يصلهما الضوء من الفتحة الوسطى في الحلبة. كما كانت هناك فتحتان من جانبي الحلبة لرفع الوحوش (من أُسُود ونحوها) والمصارعين (من أسرى الحرب والمتجالدين)، حيث كان الوحوش والمصارعون يُأسَرُون في غُرَف تحت الحلبة."
+    "A Roman amphitheatre rivalling the greatest still towers over a small Tunisian town. Walk the underground passages where gladiators waited, then climb to the highest arches.",
+    "مدرج روماني يضاهي أعظم المدرجات ما زال يعلو بلدة تونسية صغيرة. تجوّل في الممرات السفلية حيث انتظر المصارعون، ثم اصعد إلى أعلى الأقواس."
    ],
    "g": [
     {
@@ -453,6 +476,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    ],
+   "h": [
+    "Stand in the arena and look up",
+    "قف في الحلبة وانظر إلى الأعلى"
+   ],
+   "own": 1,
    "c": [
     35.2964,
     10.7069
@@ -460,16 +488,7 @@
    "s": [
     "Amphitheatre of El Jem",
     "قصر الجم"
-   ],
-   "v": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d7/El_Jem_amphitheatre_video_24102020.ogv/El_Jem_amphitheatre_video_24102020.ogv.480p.vp9.webm",
-    "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/El_Jem_amphitheatre_video_24102020.ogv/960px-El_Jem_amphitheatre_video_24102020.ogv.jpg",
-    "d": 44,
-    "f": "El Jem amphitheatre video 24102020.ogv",
-    "a": "Yamen and authors listed in details below",
-    "l": "Public domain",
-    "lu": ""
-   }
+   ]
   },
   {
    "k": "arc",
@@ -478,8 +497,8 @@
     "قرطاج"
    ],
    "d": [
-    "Carthage was an ancient city in northern Africa founded by the legendary Phoenician queen Dido on the eastern side of the Lake of Tunis in what is now Tunisia. Carthage was one of the most important trading hubs of the Ancient Mediterranean and one of the most affluent cities of the classical world. It became the capital city of the civilization of Ancient Carthage and later Roman Carthage. The city developed from a Phoenician colony into the capital of a Punic empire which dominated large parts of the Southwest Mediterranean during the first millennium BC.",
-    "قرطاج تقع قرب مدينة تونس في الجمهورية التونسية. في الشّمال الشّرقي للجمهورية على بعد 15 كلم من العاصمة فوق ربوة ارتفاعها تقريبا 57 م ويمتد شريطها الساحلي على حوالي 3 كلم، ويحدها البحر الأبيض المتوسط شرقا وبلدية سيدي بو سعيد شمالا وبلدية المرسى غربا وبلدية الكرم جنوبا. مساحة المنطقة 640 هكتارا ومساحة المناطق الأثرية 407 هكتار تقريبا 63,58% من المساحة الإجمالية. ويختلف مناخها المتوسّطي عن مناخ العاصمة، بلطف شتائه وبرودة صيفه. وبمقتضى الأمر رقم 1246 لسنة 1985 صنف موقع قرطاج ضمن قائمة التراث العالمي التي وضعتها اليونسكو."
+    "Phoenician harbours, Roman baths beside the sea and hilltop views tell of the city Queen Dido founded and Hannibal defended. History here smells of salt and jasmine.",
+    "مرافئ فينيقية وحمامات رومانية على البحر وإطلالات من التلال تروي قصة مدينة أسستها عليسة ودافع عنها حنبعل. للتاريخ هنا رائحة الملح والياسمين."
    ],
    "g": [
     {
@@ -499,6 +518,11 @@
      "lu": "https://creativecommons.org/licenses/by/2.5"
     }
    ],
+   "h": [
+    "Walk where Rome's great rival stood",
+    "سِر حيث قامت منافسة روما الكبرى"
+   ],
+   "own": 1,
    "c": [
     36.8528,
     10.3233
@@ -515,8 +539,8 @@
     "واحة الشبيكة الجبلية"
    ],
    "d": [
-    "Chebika is a mountain oasis and associated village in western Tunisia, in Tozeur Governorate.",
-    "الشبيكة قرية تقع شمال غربي ولاية توزر من الجنوب الغربي التونسي، جنوب شرقي مدينة تمغزة وجنوب غربي مدينة الرديف وشمال غربي مدينة توزر. وهي قريبة من الحدود التونسية الجزائرية."
+    "Follow a short path past the old village to a ribbon of palms and a cool waterfall tucked into the rock, minutes from the Algerian border.",
+    "اتبع درباً قصيراً بعد القرية القديمة إلى شريط من النخيل وشلال بارد مختبئ في الصخر، على دقائق من الحدود الجزائرية."
    ],
    "g": [
     {
@@ -553,9 +577,10 @@
     }
    ],
    "h": [
-    "Palms and a waterfall hidden in bare rock near Tozeur, where the Atlas meets the Sahara.",
-    "نخيل وشلال مخبّأ بين الصخور الجرداء قرب توزر، حيث يلتقي الأطلس بالصحراء."
+    "A hidden spring between bare mountains",
+    "نبع خفي بين جبال جرداء"
    ],
+   "own": 1,
    "c": [
     34.3167,
     7.9333
@@ -572,8 +597,8 @@
     "شط الجريد"
    ],
    "d": [
-    "Chott el Djerid also spelled Sciott Gerid and Shott el Jerid, is a chott, a large endorheic salt lake in central Tunisia. The name can be translated from the Arabic into English as \"Lagoon of the Land of Palms\".",
-    "شط الجريد هو شط يقع في الصحراء التونسية، وهو يمتد من مدينة قبلي شرقًا إلى مدينة حزوة غربًا، إذ يبلغ عرضه الأقصى 120 كم ويشغل مساحة 7.000 كم2. و منخفض بين 10 و 25 مترا فوق سطح البحر. يعتبر شط الجريد من أهم مميزات الجنوب الغربي التونسي. تتفجر المياه فيه في الشتاء، وفي الصيف تكسوه طبقة من الملح."
+    "A causeway carries you over a huge salt lake where mirages float on the horizon and the crust glitters pink and white at sunrise.",
+    "طريق ممدود يقطع بك سبخة شاسعة يطفو فيها السراب على الأفق وتلمع قشرتها وردية وبيضاء عند الشروق."
    ],
    "g": [
     {
@@ -609,6 +634,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    ],
+   "h": [
+    "Cross a shimmering sea of salt",
+    "اعبر بحراً من الملح المتلألئ"
+   ],
+   "own": 1,
    "c": [
     33.7,
     8.43
@@ -625,8 +655,8 @@
     "قصر أولاد سلطان"
    ],
    "d": [
-    "Ksar Ouled Soltane is a fortified granary, or ksar, located in the Tataouine district in southern Tunisia. The ksar is spread out over two courtyards, each of which has a perimeter of multi-story vaulted granary cellars, or ghorfas. Like other ksour (plural of ksar) built by Berber communities Ksar Ouled Soltane, is located on a hilltop, to help protect it from raiding parties in previous centuries. Kamel Laroussi dates its earliest construction to 1699. Ksar Ouled Soltane is now a tourist destination, with visitors coming to see its well-preserved granary vaults.",
-    "قصر أولاد سلطان، هو أحد أهم قصور الجنوب التونسي ويقع قرب مدينة تطاوين. ينقسم موقع قصر أولاد سلطان إلى ساحتين تحيط بهما غرف مبنية على مستويات مختلفة."
+    "Stacked vaulted granaries curl around two courtyards in golden earth, the Berber answer to drought and raiders, and a photographer's dream in late light.",
+    "غرف تخزين مقببة متراصة تلتف حول ساحتين بلون الأرض الذهبي، جواب أمازيغي على الجفاف والغزاة، وحلم كل مصور عند الأصيل."
    ],
    "g": [
     {
@@ -638,6 +668,11 @@
      "lu": "https://creativecommons.org/licenses/by/4.0"
     }
    ],
+   "h": [
+    "A fortress built to guard the harvest",
+    "حصن بُني لحراسة المحصول"
+   ],
+   "own": 1,
    "c": [
     32.7885,
     10.515
@@ -654,8 +689,8 @@
     "جزيرة جربة"
    ],
    "d": [
-    "Djerba, also transliterated as Jerba or Jarbah, is a Tunisian island and the largest island of North Africa at 514 square kilometers (198 sq mi), in the Gulf of Gabès, off the coast of Tunisia. Administratively, it is part of the Medenine Governorate. The island had a population of 139,544 at the 2004 census, which rose to 163,726 at the 2014 census. Citing its long and unique history, Tunisia has sought UNESCO World Heritage status protections for the island, and, in 2023, Djerba was officially designated a World Heritage Site.",
-    "جِرْبَة (باللغات الأمازيغية: ⵊⵔⴱⴰ) هي جزيرة تونسية تقع في جنوب شرق تونس في خليج قابس. تبلغ مساحتها 514 كم2 وتعد أكبر جزر شمال أفريقيا (شريطها الساحلي طوله 125 كم) وتلقب بـ«جزيرة الأحلام». تتواصل بالقارة عبر طريق يمتد على 7 كم الذي شُيد منذ العهد الروماني والذي يؤدي إلى مدينة جرجيس. كما يمكن العبور من مدينة أجيم إلى الجرف عبر البطاح (العبارة). تمتد انطلاقا من شاطئ قرية مزراية شبه جزيرة رأس الرمل وهي من الأقطاب السياحية المميزة للجزيرة. أعجب بها الأديب التّونسيّ إبراهيم درغوثي أيّما إعجاب فحرّر نصّا غاية في الإبداع تحت عنوان «جربة الّتي في خاطري»."
+    "Sandy beaches, whitewashed mosques, pottery villages and painted street art make Djerba easy to love. Come for the sea and stay for the slow evenings.",
+    "شواطئ رملية ومساجد بيضاء وقرى فخار ورسوم تزين الأزقة تجعل حب جربة سهلاً. تعال من أجل البحر وابقَ من أجل أمسياتها الهادئة."
    ],
    "g": [
     {
@@ -692,9 +727,10 @@
     }
    ],
    "h": [
-    "White mosques, fishing harbours and long sandy beaches on an island listed by UNESCO in 2023.",
-    "مساجد بيضاء ومرافئ صيد وشواطئ رملية طويلة في جزيرة أدرجتها اليونسكو سنة 2023."
+    "The island where time takes its holiday",
+    "جزيرة يأخذ فيها الوقت إجازة"
    ],
+   "own": 1,
    "c": [
     33.8,
     10.8833
@@ -711,8 +747,8 @@
     "الحمامات"
    ],
    "d": [
-    "Hammamet is a town in the Nabeul Governorate of Tunisia. Due to its beaches, it is a popular destination for swimming and water sports and is one of the primary tourist destinations in Tunisia. It is located in the south-eastern section of Cape Bon. The reported number of inhabitants varies from 100,000 to 400,000 and the population quadruples due to tourists' arrival in the summer. It is particularly known for jasmine, which is the namesake of the tourist resort of Yasmine Hammamet.",
-    "الحمامات هي مدينة تونسية تقع على البحر الأبيض المتوسط في الشمال الشرقي للجمهورية التونسية. يبلغ عدد سكانها أكثر من 97579 نسمة (2014). الحمامات زيادة عن كونها موطن للاستجمام والبحث عن الرّاحة والسّكينة، فهي أيضا بلد له أهله بعاداتهم وتقاليدهم المتوارثة في شتّى الميادين الصّناعية والفلاحية. وهذه الصّناعات التّقليدية تعكس ما جلب عليه الأهالي من إتقان ودقة وصبر. فالبحارة قد تناقلوا من جيل إلى جيل طرق صيدهم التّقليدية عبر العصور بكل أمانة. ونسوق على سبيل الذّكر التّقنيات الأكثر استعمالا عند صيادي الحمامات: الصيد بالأضواء للسردينة والسكمري والصيد بالشص للجغالي والدنديق."
+    "Swim in calm turquoise water, wander a little kasbah above the waves and dine as the fishing boats come home. Hammamet is the classic Tunisian summer.",
+    "اسبح في مياه فيروزية هادئة، وتجوّل في قصبة صغيرة فوق الموج، وتعشَّ ساعة عودة قوارب الصيد. الحمامات هي صيف تونس الأصيل."
    ],
    "g": [
     {
@@ -748,6 +784,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
     }
    ],
+   "h": [
+    "Beach days beside a walled medina",
+    "أيام شاطئ إلى جوار مدينة مسورة"
+   ],
+   "own": 1,
    "c": [
     36.4,
     10.6167
@@ -764,8 +805,8 @@
     "طبرقة"
    ],
    "d": [
-    "Tabarka is a coastal town located in north-western Tunisia in the Jendouba Governorate, close to the border with Algeria. Tabarka was occupied at various times by Punics, Greeks, Romans, Arabs, Genoese and Ottomans. The town is dominated by an offshore rock on which there remains a Genoese castle. Nationalist leader Habib Bourguiba, later president of post-independence Tunisia, was exiled on Tabarka by the French colonial authorities in 1952. Tourist attractions include coral fishing, the Coralis Festival of underwater photography, and its annual jazz festival.",
-    "طَبَرْقَة: مدينة تونسية تقع في ولاية جندوبة شمال الجمهورية التونسية تقع على بعد 175 كيلومترا شمال غرب تونس العاصمة عدد سكانها 15,634 نسمة حسب إحصائيات سنة 2004 وهي مدينة سياحية تتميز بخضرة موقعها وإطلالها على البحر. تستمد مدينة طبرقة اسمها من اللغة الفينيقية القديمة وهو تَا برقة Thabraca الفينيقي كنعاني الأصل و هو نسبة لعائلة 'برقة'. وهي شديدة البرودة. تمتاز أيضا بامتزاج المناطق الساحلية مع المناطق ذات الجبال فهي تطللّ على البحر بجبالها العالية. طبرقة مدينة سياحية معروفة بأنشطة الغوص (الغوص في قاع البحر يمارس فيها صيد الأسماك لالوقار وجراد البحر) والشعاب المرجانية المستخدمة في المجوهرات."
+    "A Genoese fort watches over coves, clear diving water and cork forests that run down to the shore. This is the fresher, wilder north.",
+    "حصن جنوي يحرس خلجاناً ومياهاً صافية للغوص وغابات فلين تنحدر إلى الشاطئ. هنا الشمال الأكثر انتعاشاً وبرية."
    ],
    "g": [
     {
@@ -801,6 +842,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    ],
+   "h": [
+    "Where green mountains meet the coral coast",
+    "حيث تلتقي الجبال الخضراء بساحل المرجان"
+   ],
+   "own": 1,
    "c": [
     36.9544,
     8.7581
@@ -817,8 +863,8 @@
     "المحمية الوطنية بإشكل"
    ],
    "d": [
-    "Lake Ichkeul is a lake in northern Tunisia, located 20 kilometres (12 miles) to Bizerte, the northernmost city in Africa on the Mediterranean Sea. The lake and wetlands of Ichkeul National Park are an important stopping-over point for hundreds of thousands of migrating birds each year. Among the lake's visitors are ducks, geese, storks, and pink flamingoes. Dam construction on the lake's feeder rivers has produced major changes to the ecological balance of the lake and wetlands.",
-    "بحيرة إشكل هي بحيرة تقع في محمية إشكل. تتصل بحيرة إشكل بالبحر الأبيض المتوسط عن طريق البحيرة الشاطئية لبنزرت. وتبلغ مساحتها 12600 هكتارًا. تصب في البحيرة ستة أودية لستة أنواع رئيسية من المياه العذبة القادمة من وادي دويميس، وادي سجنان، وادي ملاح، وادي غزالة، وادي جومين ووادي تينجة، مما يتسبب في ارتفاع نسبة الماء في البحيرة وانخفاض في نسبة الملوحة. ترتفع في الصيف درجة ملوحة البحيرة لتفوق نسبة 50 غ/ ل نظرًا لقلة المياه الآتية من الأمطار ونظرًا لارتفاع نسبة التبخر ودخول المياه الـمالحة من جهة بنزرت."
+    "Flamingos, geese and storks gather where a lake and marshes spread beneath a lone mountain. Bring binoculars and walk the quiet trails.",
+    "نحام وإوز ولقالق تجتمع حيث تمتد بحيرة ومستنقعات تحت جبل منفرد. اصحب منظارك وتمشَّ في المسالك الهادئة."
    ],
    "g": [
     {
@@ -855,9 +901,10 @@
     }
    ],
    "h": [
-    "A lake and mountain that shelter great flocks of migrating birds, on the World Heritage List since 1980.",
-    "بحيرة وجبل يأويان أسرابًا كبيرة من الطيور المهاجرة، ضمن التراث العالمي منذ 1980."
+    "A winter refuge for thousands of birds",
+    "ملجأ شتوي لآلاف الطيور"
    ],
+   "own": 1,
    "c": [
     37.1233,
     9.6556
@@ -874,8 +921,8 @@
     "عين دراهم"
    ],
    "d": [
-    "Aïn Draham is a city in northwestern Tunisia in the Jendouba Governorate, situated 25 kilometers south of Tabarka near the border with Algeria. Historically a military outpost, summer resort and souq, today it is a regional economic hub. The city is the capital of a delegation of 40,372 inhabitants. The city itself has an estimated population of 10,843 inhabitants (according to the census of 2004). It is located at an altitude of 800 meters on the slopes of the Djebel Bir (1014 m), one of the Kroumirie mountains.",
-    "عين دراهم إحدى مدن الجمهورية التونسية، تقع في ولاية جندوبة في إقليم الشمال الغربي، وهي مركز معتمدية. تقع في الشمال الغربي للبلاد التونسية. عين دراهم أحد مدن ولاية جندوبـة وثالث أهم موقع سياحي في الولاية بعد مدينة طبرقة الساحلية ومدينة جندوبة مركز الولاية. يصل التّعداد السّكّاني بمدينة عين دراهم إلى 9659 نسمة حسب التّعداد السّكّاني لسنة 2014 بينما يصل عدد سكّان المنطقة البلديّة إلى 20938 نسمة حسب التّعداد السّكّاني لسنة 2024."
+    "Red-tiled roofs, oak forests, mountain air and even winter snow: this hill town is the place to hike, breathe and light a fire in the evening.",
+    "أسطح قرميدية حمراء وغابات بلوط وهواء جبلي وحتى ثلج في الشتاء: بلدة للمشي والتنفس وإشعال النار في المساء."
    ],
    "g": [
     {
@@ -911,6 +958,11 @@
      "lu": "https://creativecommons.org/licenses/by/3.0"
     }
    ],
+   "h": [
+    "The Tunisia nobody expects",
+    "تونس التي لا يتوقعها أحد"
+   ],
+   "own": 1,
    "c": [
     36.7833,
     8.7
@@ -927,8 +979,8 @@
     "الحديقة الوطنية جبل بوهدمة"
    ],
    "d": [
-    "Bou-Hedma National Park is located in both the Gafsa Governorate and Sidi Bouzid Governorate, in Tunisia. The park was created on 18 December 1980, and has been on the UNESCO tentative list of World Heritage Sites since 28 May 2008 The national park is mainly important because of its flora and fauna. Endangered species that have been reintroduced here include scimitar oryx (Oryx dammah), addax (Addax nasomaculatus), North African ostrich (Struthio camelus camelus) and dama gazelle (Gazella dama mhorr).",
-    "الحديقة الوطنية جبل بوهدمة أو الحديقة الوطنية ببوهدمة هي حديقة وطنيّة تونسيّة أنشئت في 18 ديسمبر 1980. تمسح الحديقة 16448 هكتارا، وتعتبر آخر مناطق السافانا في شمال أفريقيا."
+    "Acacia plains hold gazelles, antelopes and ostriches brought back to their old range. A rare safari just a day's drive from the coast.",
+    "سهول السنط تؤوي الغزلان والظباء والنعام التي أُعيدت إلى موطنها القديم. رحلة سفاري نادرة على بعد يوم بالسيارة من الساحل."
    ],
    "g": [
     {
@@ -964,6 +1016,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    ],
+   "h": [
+    "A pocket of African savanna",
+    "قطعة من السافانا الإفريقية"
+   ],
+   "own": 1,
    "c": [
     34.4753,
     9.6492
@@ -980,8 +1037,8 @@
     "أسواق مدينة تونس العتيقة"
    ],
    "d": [
-    "The Medina of Tunis is the medina quarter of Tunis, the capital of Tunisia. It has been a UNESCO World Heritage Site since 1979. The Medina contains some 700 monuments, including palaces, mosques, mausoleums, madrasas and fountains dating from various periods.",
-    "مدينة تونس العتيقة أو مدينة تونس القديمة أو المدينة العربي، هي الجزء العتيق من مدينة تونس وقلب العاصمة التونسية، تقع فوق ربوة تطلّ على البحر وتمتدّ على نحو ثلاث كيلومترات، من باب الفلة وباب عليوة من الجهة الجنوبية، إلى باب سعدون في الجهة الشمالية، ونجد باب العلوج من الجهة الغربية، وباب البحر من الجهة الجنوبية. صُنفت منذ عام 1979 ضمن لائحة مواقع التراث العالمي لليونسكو."
+    "Perfume makers, hat makers and carpet sellers keep their own covered lanes, and behind carved doors wait palaces and courtyard restaurants.",
+    "للعطارين والشواشين وباعة الزرابي أسواقهم المسقوفة، وخلف الأبواب المنقوشة قصور ومطاعم في أفنية الدور."
    ],
    "g": [
     {
@@ -1018,9 +1075,10 @@
     }
    ],
    "h": [
-    "Perfume, chechia and copper souks winding around the Zitouna Mosque.",
-    "أسواق العطّارين والشواشية والنحاس تلتف حول جامع الزيتونة."
+    "Follow your nose through the old city",
+    "دع أنفك يقودك في المدينة العتيقة"
    ],
+   "own": 1,
    "c": [
     36.8167,
     10.1667
@@ -1037,8 +1095,8 @@
     "سوسة"
    ],
    "d": [
-    "Sousse, Sūsah, or Soussa, is a city in Tunisia, capital of the Sousse Governorate. Located 140 km (87 mi) south of the capital Tunis, the city has 271,428 inhabitants (2014). Sousse is in the central-east of the country, on the Gulf of Hammamet, which is a part of the Mediterranean Sea. Its economy is based on transport equipment, processed food, olive oil, textiles, and tourism. It is home to the Université de Sousse.",
-    "سوسة، هي مدينة في تونس، عاصمة ولاية سوسة. تقع على بعد 140 كم (87 ميل) جنوب العاصمة تونس، ويبلغ عدد سكان المدينة 271,428 نسمة (إحصاء 2014). تقع سوسة في وسط شرق البلاد، على خليج الحمامات، وهو جزء من البحر الأبيض المتوسط. يعتمد اقتصادها على معدات النقل والأغذية المصنعة وزيت الزيتون والمنسوجات والسياحة وهي موطن لجامعة سوسة."
+    "Climb the tower of the ribat for a view over the white old town, shop its lively lanes, then walk straight down to the beach.",
+    "اصعد برج الرباط لتطل على المدينة البيضاء، وتسوّق في أزقتها النابضة، ثم انزل مباشرة إلى الشاطئ."
    ],
    "g": [
     {
@@ -1074,6 +1132,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    ],
+   "h": [
+    "Ramparts, medina and the sea in one day",
+    "أسوار ومدينة عتيقة وبحر في يوم واحد"
+   ],
+   "own": 1,
    "c": [
     35.8333,
     10.6333
@@ -1081,16 +1144,7 @@
    "s": [
     "Sousse",
     "سوسة (تونس)"
-   ],
-   "v": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/48/El_Kobba_Museum_%28exterior%29%2C_Sousse_2025.webm/El_Kobba_Museum_%28exterior%29%2C_Sousse_2025.webm.480p.vp9.webm",
-    "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/El_Kobba_Museum_%28exterior%29%2C_Sousse_2025.webm/960px-El_Kobba_Museum_%28exterior%29%2C_Sousse_2025.webm.jpg",
-    "d": 45,
-    "f": "El Kobba Museum (exterior), Sousse 2025.webm",
-    "a": "Habib M'henni",
-    "l": "CC BY-SA 4.0",
-    "lu": "https://creativecommons.org/licenses/by-sa/4.0"
-   }
+   ]
   },
   {
    "k": "urb",
@@ -1099,8 +1153,8 @@
     "توزر"
    ],
    "d": [
-    "Tozeur is a city in southwest Tunisia. The city is located northwest of Chott el Djerid, in between this Chott and the smaller Chott el Gharsa. It is the capital of Tozeur Governorate. It was the site of the ancient city and former bishopric Tusuros, which remains a Latin Catholic titular see.",
-    "توزر هي مدينة تونسية تقع على تخوم سلسلة الأطلس والصحراء الكبرى، وهي أكبر الواحات الخمس في منطقة الجريد. بُنيت تدريجياً حول واحة نخيلها، وتُعد عاصمة الولاية التي تحمل الاسم نفسه. تقع توزر شمال غرب شط الجريد بالقرب من الحدود الجزائرية التونسية، على بُعد 450 كيلومتراً جنوب غرب تونس العاصمة. وقد احتضنت المدينة، ذات الماضي الديني العريق، العديد من العلماء والأدباء؛ إذ ورّثها ابن شباط نظام ريّ واحات النخيل، وفيها نظم الشاعر أبو القاسم الشابي قصيدته الشهيرة إلى طغاة العالم في أوج فترة الحماية الفرنسية."
+    "Geometric brickwork turns the old quarter into art, while hundreds of thousands of date palms cool the oasis around it. Your gateway to the desert.",
+    "يحوّل الآجر المزخرف الحي العتيق إلى لوحة، بينما تلطّف مئات آلاف النخلات جو الواحة من حوله. بوابتك إلى الصحراء."
    ],
    "g": [
     {
@@ -1136,6 +1190,11 @@
      "lu": ""
     }
    ],
+   "h": [
+    "Brick patterns and a sea of palms",
+    "زخارف الآجر وبحر من النخيل"
+   ],
+   "own": 1,
    "c": [
     33.9167,
     8.1333
@@ -1144,6 +1203,22 @@
     "Tozeur",
     "توزر"
    ]
+  }
+ ],
+ "reels": [
+  {
+   "k": "cul",
+   "t": [
+    "Evening in Sidi Bou Said",
+    "مساء في سيدي بوسعيد"
+   ],
+   "hd": "https://videos.pexels.com/video-files/35641699/15104831_1080_1920_30fps.mp4",
+   "max": "https://videos.pexels.com/video-files/35641699/15104831_1080_1920_30fps.mp4",
+   "q": "HD",
+   "v": true,
+   "poster": "https://images.pexels.com/videos/35641699/busy-street-sidi-bou-said-sunlight-35641699.jpeg",
+   "a": "Memory Lane",
+   "page": "https://www.pexels.com/video/35641699/"
   }
  ]
 }

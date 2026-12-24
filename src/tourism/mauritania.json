@@ -1,32 +1,32 @@
 {
  "intro": {
   "cul": [
-   "The ancient caravan towns of Oualata, Tichitt and their painted doorways and libraries.",
-   "مدن القوافل العتيقة ولاتة وتيشيت بأبوابها المزخرفة ومكتباتها."
+   "Painted doors and family libraries at the edge of the sand.",
+   "أبواب مرسومة ومكتبات عائلية على حافة الرمل."
   ],
   "rel": [
-   "The old mosque of Chinguetti, a symbol of the country's Islamic learning.",
-   "مسجد شنقيط العتيق رمز العلم الإسلامي في البلاد."
+   "The desert city where learning was a way of life.",
+   "المدينة الصحراوية التي كان العلم فيها أسلوب حياة."
   ],
   "arc": [
-   "Ruins of the trans-Saharan trade: Ouadane, Koumbi Saleh and Aoudaghost.",
-   "أطلال تجارة القوافل عبر الصحراء: وادان وكمبي صالح وأودغست."
+   "Follow the trails of the gold and salt caravans.",
+   "اتبع دروب قوافل الذهب والملح."
   ],
   "des": [
-   "The long iron-ore train, the Adrar plateau and the palm oasis of Terjit.",
-   "قطار خام الحديد الطويل وهضبة آدرار وواحة ترجيت."
+   "Ride into the Adrar: canyons, oases and a legendary train.",
+   "انطلق إلى آدرار: أخاديد وواحات وقطار أسطوري."
   ],
   "sea": [
-   "A vast bird sanctuary where desert meets ocean, and the fishing port of Nouadhibou.",
-   "محمية طيور شاسعة حيث تلتقي الصحراء بالمحيط، وميناء نواذيبو."
+   "Clouds of birds and fishermen's boats on a wild Atlantic shore.",
+   "أسراب الطيور وقوارب الصيادين على ساحل أطلسي بري."
   ],
   "nat": [
-   "The Richat Structure, river wetlands at Diawling and the monolith of Ben Amera.",
-   "قلب الريشات وأراضي دياولينغ الرطبة وصخرة بن عميرة العملاقة."
+   "See the Eye of the Sahara, one of Earth's great wonders.",
+   "شاهد عين الصحراء، إحدى عجائب الأرض."
   ],
   "urb": [
-   "Nouakchott and the old market town of Atar.",
-   "نواكشوط ومدينة أطار التجارية."
+   "Market colour and the daily drama of the fishing beach.",
+   "ألوان الأسواق ومشهد شاطئ الصيد اليومي."
   ]
  },
  "sites": [
@@ -37,8 +37,8 @@
     "بيوت ولاتة المزخرفة"
    ],
    "d": [
-    "Oualata or Walāta (also Biru in 17th century chronicles) is a small oasis town in southeast Mauritania, located at the eastern end of the Aoukar basin. Oualata was important as a caravan city in the thirteenth and fourteenth centuries as the southern terminus of a trans-Saharan trade route and now it is a World Heritage Site. The whole Oualata commune has a total size of 93,092 square kilometres (35,943 sq mi), mostly consisting of desert. The main town is located in the south of the commune.",
-    "مدينة ولاتة أو «ولاتن» مدينة تاريخية موريتانية تقع في ولاية الحوض الشرقي تبعد عن العاصمة نواكشوط 1350 كم على الحدود مع مالي وقد أعلنتها اليونسكو موقعاً للتراث العالمي."
+    "Intricate white and red designs frame the doors of this old caravan town, a living art passed from mother to daughter.",
+    "زخارف بيضاء وحمراء دقيقة تؤطر أبواب بلدة القوافل العتيقة، فن حي تتوارثه الأمهات والبنات."
    ],
    "g": [
     {
@@ -75,9 +75,10 @@
     }
    ],
    "h": [
-    "Women decorate doorways and courtyards with fine red and white designs.",
-    "تزيّن النساء الأبواب والأفنية بزخارف دقيقة حمراء وبيضاء."
+    "Doorways painted by the women of the desert",
+    "أبواب رسمتها نساء الصحراء"
    ],
+   "own": 1,
    "c": [
     17.3,
     -7.025
@@ -94,8 +95,8 @@
     "تيشيت"
    ],
    "d": [
-    "Tichit, or Tichitt, is a village at the foot of the Tagant Plateau in central southern Mauritania that is known for its vernacular architecture and proximity to the Dhar Tichitt archaeological sites. The main agriculture in Tichit is date farming, and the village is also home to a small museum. Tichitt Airport has two unpaved runways designated in a barren area 1 kilometre (0.62 mi) southeast of the village.",
-    "تيشيت هي مدينة موريتانية تاريخية وأثرية مُدرجة عند اليونيسكو ضمن التراث العالمي، إلى جانب المدن الثلاثة الأخرى التي تُشكّل معها المدن التراثية الأربع في البلاد (شنقيط وولاته ووادان)، يعود تأسيسها لحدود القرن الحادي عشر الميلادي، وتقع عند طرف هضبة تكانت على مدخل إقليم آوكار، وسط موريتانيا، على بعد أكثر من 250 كلم إلى الشمال الشرقي لمدينة تجكجه عاصمة ولاية تكانت التي تتبعها المدينة إداريا. وكانت تشكل في الأصل مركزا ثقافيا ودينيا وطريقا للقوافل التي تعبر الصحراء الكبرى للربط بين غرب إفريقيا وشمالها قبل عدة قرون، وهي رابع مدينة موريتانية تصنفها منظمة الأمم المتحدة للتربية والعلم والثقافة (يونسكو) ضمن التراث العالمي للإنسانية المهدد بالاندثار."
+    "Coloured stone houses and old manuscripts survive in a remote village that once lived from salt and caravans.",
+    "بيوت من حجر ملون ومخطوطات عتيقة باقية في قرية نائية عاشت يوماً من الملح والقوافل."
    ],
    "g": [
     {
@@ -131,6 +132,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    ],
+   "h": [
+    "Stone lanes at the edge of the plateau",
+    "أزقة حجرية على حافة الهضبة"
+   ],
+   "own": 1,
    "c": [
     18.4417,
     -9.4917
@@ -147,8 +153,8 @@
     "شنقيط ومسجدها العتيق"
    ],
    "d": [
-    "The Chinguetti Mosque, also known as the Chinguetti Great Mosque, is a Sunni Islam mosque in Chinguetti, Adrar Region, Mauritania. The minaret of this ancient structure is claimed to be the second oldest in continuous use anywhere in the Muslim world. The mosque is located within the Ancient Ksour of Ouadane, Chinguetti, Tichitt and Oualata, a 54.7 ha (135-acre) UNESCO World Heritage Site, listed in 1996.",
-    "مسجد شنقيط هو مسجد يقع في مدينة شنقيط الموريتانية التي كانت في ما سبق مركز تعلم و عبادة تاريخي حيث بني خلال القرن الثالث أو الرابع عشر في واحة شنقيط في ولاية أدرار في موريتانيا. هندسيا تحتوي المنشأة على بهو للصلاة و أربعة ممرات إضافة إلى باب رمزي ذي محربين يطلان شطر مكة المكرمة و فناء مكشوف. يتميز المسجد ببنائه الحر القائم على الحجارة المقطوعة و المئذنة المربعة الشكل علاوة على خلوه من الزينة تماشيا مع المذهب المالكي للموجدي المدينة. يعتبر المسجد و صومعته أحد الشعارات الوطنية للبلاد."
+    "Family libraries open their chests of manuscripts for you, beside a square stone minaret half surrounded by sand.",
+    "تفتح لك المكتبات العائلية صناديق مخطوطاتها، إلى جوار مئذنة حجرية مربعة يحاصرها الرمل."
    ],
    "g": [
     {
@@ -185,9 +191,10 @@
     }
    ],
    "h": [
-    "A stone minaret and family libraries holding centuries-old manuscripts in a historic city of learning.",
-    "مئذنة حجرية ومكتبات عائلية تحفظ مخطوطات عمرها قرون في حاضرة علم عريقة."
+    "A desert city of ancient libraries",
+    "مدينة صحراوية بمكتبات عتيقة"
    ],
+   "own": 1,
    "c": [
     20.4633,
     -12.3667
@@ -204,8 +211,8 @@
     "وادان"
    ],
    "d": [
-    "Ouadane or Wādān is a small town in the desert region of central Mauritania, situated on the southern edge of the Adrar Plateau, 93 kilometres (58 mi) northeast of Chinguetti. The town was a staging post in the trans-Saharan trade and for caravans transporting slabs of salt from the mines at Idjil. The old town, a World Heritage Site, though in ruins, is still substantially intact, while a small modern settlement lies outside its gate. Ouadane is the closest town to the Richat Structure, a massive circular landmark visible from space.",
-    "وادان مدينة موريتانية تاريخية تقع على أعلى هضبة آدرار وتشمل على العديد من واحات النخيل. تقع على بعد 170 كلم إلى الشرق من مدينة أطار في ولاية آدرار، بالقرب من تكوين حجري ضخم يُدعى « قلب الريشات ». وقد عرفت أوج ازدهارها في القرن السادس الهجري. ويعود تاريخ تأسيس مدينة وادان إلى عام 536 هـ ومؤسسوها هم: «الحاج علي الصنهاجي، الحاج يعقوب القرشي، و الحاج عثمان الأنصاري» والتحق بهم في ما بعد عبد الرحمن الصائم وبنوا سورا لحمايتها من الغزو (الذي كان سائدا في ذلك العصر) والمدينة مبنية على حافة جرف وقد كانت مدينة وادان مركز إشعاع علمي و فيها «شارع الأربعين عالما»."
+    "Ruined stone streets spill toward a palm valley where traders once crossed the Sahara with gold and salt.",
+    "شوارع حجرية عتيقة تنساب نحو وادي النخيل حيث عبر التجار الصحراء بالذهب والملح."
    ],
    "g": [
     {
@@ -218,9 +225,10 @@
     }
    ],
    "h": [
-    "Stone ruins of a caravan town that traded salt, gold and dates.",
-    "أطلال حجرية لمدينة قوافل تاجرت في الملح والذهب والتمر."
+    "A caravan town tumbling down a cliff",
+    "بلدة قوافل تنحدر على الصخر"
    ],
+   "own": 1,
    "c": [
     20.9167,
     -11.6167
@@ -237,8 +245,8 @@
     "قطار خام الحديد"
    ],
    "d": [
-    "The Mauritania Railway is the national railway of Mauritania. Construction of the line began in 1960, with its opening in 1963. It consists of a single, 704 km (437 mi) railway line linking the iron mining center of Zouérat with the port of Nouadhibou, via Fderik and Choum. The state agency Société nationale industrielle et minière (SNIM) controls the railway line.",
-    "تتوفر موريتانيا على خط سككي واحد، ويمتد على طول 700 كلم، وهو يربط بين مناجم الحديد في ازويرات وبين ميناء نواذيبو. ويتم تشغيل هذا القطار من طرف الشركة الوطنية للصناعة والمناجم (سنيم)."
+    "A seemingly endless line of wagons rumbles from the desert to the coast. Watching it pass is an adventure story of its own.",
+    "رتل عربات لا يكاد ينتهي يهدر من الصحراء إلى الساحل. مشهد مروره مغامرة بحد ذاته."
    ],
    "g": [
     {
@@ -275,9 +283,10 @@
     }
    ],
    "h": [
-    "Among the longest trains on Earth, it crosses some 700 km of Sahara to the Atlantic.",
-    "من أطول القطارات في العالم، يعبر نحو 700 كم من الصحراء إلى المحيط."
+    "One of the longest trains on earth",
+    "من أطول القطارات على وجه الأرض"
    ],
+   "own": 1,
    "s": [
     "Mauritania Railway",
     "النقل السككي في موريتانيا"
@@ -290,8 +299,8 @@
     "هضبة آدرار"
    ],
    "d": [
-    "The Adrar is a highland natural and historical region of the Sahara Desert in northern Mauritania. The Adrar Region, an administrative division of Mauritania, is named after the traditional region. It is sometimes called Adrar Tamar to distinguish it from other areas called Adrar in the Sahara.",
-    "هضبة آدرار هي منطقة مرتفعة في الصحراء الكبرى في الشمال الغربي من موريتانيا. تكون معظمها في العصر الحجري الحديث. وتنتشر على الهضبة الوديان والكثبان الرملية المتحركة، وتتميز بطبيعتها الصحراوية الصخرية، وبها توطن سكاني صغير ومحدود؛ حيث تضم عدة مدن، مثل آزوجي وأطار ووادان, وهي أيضاً قريبة من تكوين الريشات الشهير."
+    "Canyons, dunes and palm valleys pack the finest desert scenery of the country into one region.",
+    "أخاديد وكثبان وأودية نخيل تجمع أجمل مشاهد الصحراء في البلاد في منطقة واحدة."
    ],
    "g": [
     {
@@ -319,6 +328,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
     }
    ],
+   "h": [
+    "The heart of Mauritanian adventure",
+    "قلب المغامرة الموريتانية"
+   ],
+   "own": 1,
    "c": [
     20.5,
     -11
@@ -335,8 +349,8 @@
     "ترجيت"
    ],
    "d": [
-    "Terjit is an oasis (in the proper sense: a desert spring or other water source), 45km by road south of Atar and popular with tourists in Mauritania. It nestles in a gorge on the western edge of the Adrar plateau with the palm grove stretching a few hundred meters alongside a stream which emerges from a spring. Terjit is part of the commune of Maaden in the Aoujeft Department. There is a modest fee to enter, and tourists can pay to stay in tents in the palm grove.",
-    "واحة ترجيت هي واحة جارية صغيرة تزيد مساحتها عن المئة متر. مصدرها المائي يتكون من مجموعة من الينابيع الصحراوية الباردة وقليل من الحارة. تقع ضمن مقاطعة أوجفت وفي أقصى شمال أوجفت في أخدود غربي ضمن نطاق هضبات ولاية أردار في جمهورية موريتانيا الإسلامية. يعود التواجد السكني للبشر فيها إلى القرن التاسع عشر. حديثا أصبحت توفر الإحتياجات الأساسية للسياحة من طرق ترابية ولافتات وبعض المساكن والمرشدين للسواح. المرافق البشرية قرب الواحة هي مساكن السواح وبعض البيوت ومسجد."
+    "Water drips from the cliffs into shaded pools under dense palms. After the dunes, it feels like paradise.",
+    "يقطر الماء من الجروف إلى أحواض ظليلة تحت نخيل كثيف. بعد الكثبان يبدو كأنه الجنة."
    ],
    "g": [
     {
@@ -372,6 +386,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
     }
    ],
+   "h": [
+    "A spring hidden in a rock cleft",
+    "نبع مختبئ في شق الصخر"
+   ],
+   "own": 1,
    "c": [
     20.25,
     -13.1
@@ -388,8 +407,8 @@
     "حوض أرغين"
    ],
    "d": [
-    "The Banc d'Arguin National Park of Bay of Arguin lies in Western Africa on the west coast of Mauritania between Nouakchott and Nouadhibou and is the former mouth of the Tamanrasset River. The World Heritage Site is a major site for migratory birds and breeding birds, including flamingos, pelicans and terns. Much of the breeding is on sand banks including the islands of Tidra, Niroumi, Nair, Kijji and Arguim. The surrounding waters are some of the richest fishing waters in western Africa and serve as nesting grounds for the entire western region.",
-    "حوض أركين يقع في شمال موريتانيا بين رأس تيميريس وخليج الكلب. الحوض يقع ضمن قائمة التراث العالمي لليونيسكو."
+    "Sail in a traditional boat among mudflats and islands alive with pelicans, flamingos and waders.",
+    "أبحر بقارب تقليدي بين مسطحات وجزر تعج بالبجع والنحام والطيور الخواضة."
    ],
    "g": [
     {
@@ -426,9 +445,10 @@
     }
    ],
    "h": [
-    "Desert meets ocean where vast flocks of birds gather and Imraguen fishers still sail.",
-    "تلتقي الصحراء بالمحيط حيث تتجمع أسراب هائلة من الطيور ويبحر صيادو إيمراغن."
+    "Millions of birds where desert meets ocean",
+    "ملايين الطيور حيث تلتقي الصحراء بالمحيط"
    ],
+   "own": 1,
    "c": [
     20.2333,
     -16.1
@@ -445,8 +465,8 @@
     "نواذيبو"
    ],
    "d": [
-    "Nouadhibou, formerly named Port-Étienne, is the second largest city in Mauritania and serves as a major commercial center. The city has about 173,000 inhabitants. It is situated on a 65-kilometre peninsula or headland called Ras Nouadhibou, Cap Blanc, or Cabo Blanco, of which the western side has the city of La Güera. Nouadhibou is consequently located merely a couple of kilometers from the border between Mauritania and Western Sahara. Its current mayor is Elghassem Ould Bellali, who was installed on 15 October 2018.",
-    "نواذيبو هي مدينة بموريتانيا تقع على ساحل المحيط الأطلسي. هي عاصمة ولاية داخلة نواذيبو وهي العاصمة الاقتصادية لموريتانيا وثاني أكبر مدينة من حيث النشاط التجاري تعتبر بوابة شمال أفريقيا على موريتانيا، يوجد بها ميناء معدني وتجاري إضافة إلى مطار دولي وعدة منشئات صناعية وسياحية."
+    "Colourful fishing fleets, fresh catch and a windswept coast at the northern edge of the country.",
+    "أساطيل صيد ملونة وسمك طازج وساحل تعبث به الريح في أقصى الشمال."
    ],
    "g": [
     {
@@ -482,6 +502,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/2.0"
     }
    ],
+   "h": [
+    "Atlantic port on a long peninsula",
+    "ميناء أطلسي على شبه جزيرة طويلة"
+   ],
+   "own": 1,
    "c": [
     20.9333,
     -17.0333
@@ -498,8 +523,8 @@
     "قلب الريشات «عين الصحراء»"
    ],
    "d": [
-    "The Richat Structure, or Guelb er Richât, often called the Eye of Africa is a prominent circular geological feature at the northwestern edge of the Taoudeni Basin, on the Adrar Plateau of the Sahara. It is located near Ouadane in the Adrar Region of Mauritania. In Hassaniya Arabic, rīšāt means feathers and it is also known locally in Arabic as tagense, referring to the circular opening of the leather pouch that is used to draw water from local wells. It is an eroded geological dome, 40 kilometres (25 mi) in diameter, caused by a subsurface igneous intrusion deforming the overlying sedimentary rock layers, causing the rock to be exposed as concentric rings with the oldest layers exposed at the centre of the structure.",
-    "تكوين الريشات أو حفرة الريشات أو قلب الريشات أو عين الصحراء هي معلم جيولوجي دائري بارز في هضبة آدرار بالصحراء الكبرى بالقرب من مدينة وادان الأثرية غرب وسط موريتانيا، يبلغ قطرها تقريبا 35 كيلومتر كان أول من اكتشفه من غير السكان المحليين الباحث الفرنسي تيودور مونو في ثلاثينيات القرن الماضي ومنذ ذلك الحين والبعثات الجيولوجية تتوالى على تلك المنطقة وهناك جدل علمي حول ماهيته فبعض العلماء يقول إنه حفرة ناتجة عن نيزك ضرب تلك المنطقة والبعض يقول إنه بركان خامد قديم."
+    "Rings of rock tens of kilometres across form one of the planet's strangest landscapes. Drive in and walk its ridges.",
+    "حلقات صخرية بقطر عشرات الكيلومترات تشكل أحد أغرب مشاهد الكوكب. انطلق إليها وتجول على حوافها."
    ],
    "g": [
     {
@@ -528,9 +553,10 @@
     }
    ],
    "h": [
-    "Rings of rock about 40 km across, seen best from the air.",
-    "حلقات صخرية قطرها نحو 40 كم تُرى أوضح من الجو."
+    "A giant eye visible from space",
+    "عين عملاقة تُرى من الفضاء"
    ],
+   "own": 1,
    "c": [
     21.1147,
     -11.3943
@@ -547,8 +573,8 @@
     "ميناء الصيد في نواكشوط"
    ],
    "d": [
-    "Nouakchott is the capital and largest city of Mauritania. Located in the southwestern part of the country, it is one of the largest cities in the Sahara. The city also serves as the administrative and economic center of Mauritania. Once a mid-sized coastal village, Nouakchott was selected as the capital for the nascent nation of Mauritania, with construction beginning in 1958. It was originally designed to accommodate a population of 15,000, but experienced significant population growth in the 1970s when many Mauritanians fled their home villages due to drought and increasing desertification.",
-    "نُوَاكْشُوط أو انواكشوط هي عاصمة موريتانيا وأكبر مدنها، قدر عدد سكانها عام 2013 بـ 958 ألف نسمة. في عام 1957 اختيرت منطقة نواكشوط الساحلية لتصبح العاصمة للدولة الجديدة. تعد واحدة من أكبر المدن في الصحراء الكبرى، والمركز الإداري والاقتصادي في موريتانيا. وتقع على خطي 18°و 6' شمال، 15° و 57' غرب. وضع المختار ولد داداه (أول رئيس لموريتانيا) والرئيس الفرنسي حينها شارل ديغول الحجر الأساس للعاصمة في 5 مارس 1958 لتتحول نواكشوط سريعًا من قرية صغيرة (200-300 نسمة) وسط صحراء موحشة تفتقر لمياه جوفية صالحة للشرب، وتعاني نقصًا حادًا في مياه الأمطار، إلى أهم مدينة في موريتانيا، وكان ذلك قبيل استقلال البلاد بثلاث سنوات لكي تكون عاصمة الدولة الناشئة."
+    "Hundreds of painted pirogues ride the surf onto the sand while crowds gather to buy the catch. Unforgettable colour and energy.",
+    "مئات القوارب الملونة تعتلي الموج إلى الرمل وتتجمع الحشود لشراء الصيد. ألوان وحيوية لا تُنسى."
    ],
    "g": [
     {
@@ -585,9 +611,10 @@
     }
    ],
    "h": [
-    "Hundreds of painted pirogues land their catch at sunset.",
-    "مئات القوارب الملوّنة تُنزل صيدها عند الغروب."
+    "The afternoon the boats come home",
+    "ساعة عودة القوارب"
    ],
+   "own": 1,
    "c": [
     18.0853,
     -15.9725
@@ -604,8 +631,8 @@
     "أطار"
    ],
    "d": [
-    "Atar is a town in northwestern Mauritania, the capital of the Adrar Region and the main settlement on the Adrar Plateau. Situated on the Oued Seguellil, it is home to an airport, a museum and a historic mosque, constructed in 1674. In 2023, it had a population of 35,170.",
-    "أطار هي مدينة موريتانية وعاصمة ولاية آدرار تبعد 435 كم عن العاصمة نواكشوط وتقع على طريق الحدود الشمالية، أعلى هضبة آدرار، ومن المعالم القريبة منها بركان قلب الريشات الجاثم."
+    "Market stalls, mint tea and guides ready to take you to Chinguetti, Terjit and beyond.",
+    "أسواق وشاي بالنعناع وأدلاء جاهزون لأخذك إلى شنقيط وترجيت وما بعدهما."
    ],
    "g": [
     {
@@ -641,6 +668,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
     }
    ],
+   "h": [
+    "Your base camp for the Adrar",
+    "قاعدتك لاستكشاف آدرار"
+   ],
+   "own": 1,
    "c": [
     20.5167,
     -13.05
@@ -649,6 +681,22 @@
     "Atar, Mauritania",
     "أطار"
    ]
+  }
+ ],
+ "reels": [
+  {
+   "k": "rel",
+   "t": [
+    "An old mosque of Mauritania",
+    "مسجد عتيق في موريتانيا"
+   ],
+   "hd": "https://videos.pexels.com/video-files/27988792/12282628_1920_1080_30fps.mp4",
+   "max": "https://videos.pexels.com/video-files/27988792/12282629_2560_1440_30fps.mp4",
+   "q": "2K",
+   "v": false,
+   "poster": "https://images.pexels.com/videos/27988792/4k-footage-dji-27988792.jpeg",
+   "a": "Ahmed Chadhily",
+   "page": "https://www.pexels.com/video/27988792/"
   }
  ]
 }

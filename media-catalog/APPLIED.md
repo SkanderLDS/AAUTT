@@ -71,5 +71,7 @@ Pexels and Pixabay licences were read on 2026-12-20: free use and modification, 
 
 - Saudi Arabia banner: Commons, Great Mosque of Mecca1.jpg (3891 px), Saudipics.com, CC BY-SA 4.0.
 - The archive-film section was removed from the site.
-- Country tourism photos: every file, author and licence is recorded in `src/tourism/` and shown on the page. Place descriptions are Wikipedia introductions (CC BY-SA 4.0), linked from each place.
+- Country tourism photos: every file, author and licence is recorded in `src/tourism/` and shown on the page.
+- Country tourism clips: 36 Pexels clips (Pexels licence), listed with page, creator and file addresses in `tools/reels.json`. Posters were checked by eye. Creator names come from profile handles.
+- Tourism texts are written for the site; places link to Wikipedia for further reading.
 - One 4K (or higher) YouTube film added as the first film for 21 countries (all but Djibouti), each checked as public and embeddable.

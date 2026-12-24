@@ -1,32 +1,32 @@
 {
  "intro": {
   "cul": [
-   "The ksour of the M'Zab valley, a great museum of Saharan and ancient art and a Hammadid fortress city.",
-   "قصور وادي ميزاب ومتحف باردو بالعاصمة ومدينة قلعة بني حماد."
+   "A vast country waiting to be discovered, warm in welcome and rich in craft.",
+   "بلد شاسع ينتظر من يكتشفه، دافئ الترحيب غني الصنعة."
   ],
   "rel": [
-   "The Great Mosque of Algiers, the basilica above its bay and the historic mosque of Tlemcen.",
-   "جامع الجزائر الأعظم وكنيسة السيدة الإفريقية المطلة على الخليج وجامع تلمسان الكبير."
+   "Great prayer halls and a basilica that watches the sea.",
+   "قاعات صلاة عظيمة وكنيسة تحرس البحر."
   ],
   "arc": [
-   "Three remarkable Roman sites: Timgad's grid, mountain-framed Djemila and seaside Tipasa.",
-   "ثلاثة مواقع رومانية لافتة: تيمقاد وجميلة بين الجبال وتيبازة على البحر."
+   "Walk Roman cities almost without a crowd.",
+   "تجول في مدن رومانية تكاد تكون لك وحدك."
   ],
   "des": [
-   "Prehistoric rock art in the Tassili, the dunes of Taghit and the red town of Timimoun.",
-   "رسوم صخرية من عصور ما قبل التاريخ في الطاسيلي وكثبان تاغيت ومدينة تيميمون الحمراء."
+   "The Sahara at its most magnificent: painted rocks, red oases and endless dunes.",
+   "الصحراء في أبهى صورها: صخور مرسومة وواحات حمراء وكثبان لا تنتهي."
   ],
   "sea": [
-   "Cliffs and coves at Gouraya, the port city of Oran and the wild coast of El Kala.",
-   "منحدرات وخلجان قورايا ومدينة وهران الساحلية وساحل القالة البري."
+   "A long, green Mediterranean coast that few travellers know.",
+   "ساحل متوسطي أخضر طويل لا يعرفه كثيرون."
   ],
   "nat": [
-   "Snowy Kabylie peaks, cedar forests at Chrea and the volcanic Hoggar.",
-   "قمم جرجرة المثلجة وغابات الأرز في الشريعة وجبال الهقار البركانية."
+   "Snow, cedar forests and black volcanic peaks in one country.",
+   "ثلج وغابات أرز وقمم بركانية سوداء في بلد واحد."
   ],
   "urb": [
-   "The Casbah of Algiers, the bridges of Constantine and Andalusian Tlemcen.",
-   "قصبة الجزائر وجسور قسنطينة وتلمسان ذات الطابع الأندلسي."
+   "White stairways, soaring bridges and Andalusian grace.",
+   "أدراج بيضاء وجسور معلقة ورقة أندلسية."
   ]
  },
  "sites": [
@@ -37,8 +37,8 @@
     "وادي مزاب، غرداية"
    ],
    "d": [
-    "The M'zab, or Mzab, is a natural region of the northern Sahara Desert in Ghardaïa Province, Algeria. It is located 600 km (370 mi) south of Algiers and has approximately 360,000 inhabitants (2005 estimate).",
-    "وادي ميزاب، هي منطقة طبيعية في شمال الصحراء الكبرى في ولاية غرداية، الجزائر. تقع على بعد 600 كم (370 ميل) جنوب الجزائر العاصمة ويسكنها ما يقرب من 360,000 نسمة (تقدير عام 2005). تغطي مساحة حوالي 8000 كيلومتر مربع، بين 32 ° و 33 ° 20 'خط العرض الشمالي و 0 ° 4' و 2 ° 30 'شرق خط الطول."
+    "Pastel houses spiral up to plain, powerful minarets in a desert valley that has kept its own rhythm for a thousand years. Walk it with a local guide.",
+    "بيوت بألوان هادئة تلتف صعوداً إلى مآذن بسيطة مهيبة في وادٍ صحراوي حافظ على إيقاعه منذ ألف عام. تجوّل فيه برفقة دليل محلي."
    ],
    "g": [
     {
@@ -75,9 +75,10 @@
     }
    ],
    "h": [
-    "Five fortified towns built from the 11th century, whose design later inspired modern architects.",
-    "خمسة قصور محصّنة تعود إلى القرن الحادي عشر ألهمت تخطيطاتها معماريي العصر الحديث."
+    "Five hill towns that inspired modern architects",
+    "خمس مدن ألهمت معماريي العصر"
    ],
+   "own": 1,
    "c": [
     32.4833,
     3.6833
@@ -94,8 +95,8 @@
     "المتحف الوطني باردو"
    ],
    "d": [
-    "The Bardo National Museum of Prehistory and Ethnography, is a national museum located in Algiers, Algeria. It was originally a palace built by a wealthy exiled Tunisian, Hadj Mustapha ben Omar in the late 18th century. The edifice is a former Moorish villa. It was opened as a museum in 1927. Nothing specific is known about this residence, formerly in the countryside and now encompassed in the modern city. H. Klein tells us that the palace was built in the eighteenth century and that it would have been the property of Prince Omar before the French conquest.",
-    "المتحف الوطني باردو يقع في مدينة الجزائر بني في فترة الباشا مصطفى، حيث استقر الأمير الحاج بن عمر في الجزائر العاصمة بعد أن منحه باي الجزائر حق اللجوء السياسي على خلفية نزاع على الحكم في تونس، وشيد القصر تيمنا بالطراز الأندلسي الذي يحيل إلى كلمة الباردو الإسبانية التي تعني المكان المغطى بالورود. في 1879، أضاف الفرنسي جوريت، ملحقا للقصر يستعمل كإسطبل وحظيرة للحيوانات. في عام 1930، عندما تم افتتاح المبنى كمتحف لما قبل التاريخ والإثنوغرافيا في الذكري المئوية للاستعمار في الجزائر."
+    "Tiled courtyards of an Ottoman-era villa in Algiers lead you from Saharan rock art and ancient finds to the jewels and dress of living traditions.",
+    "أفنية مكسوة بالزليج في قصر من العهد العثماني بالعاصمة تأخذك من فنون الصخر الصحراوية واللقى القديمة إلى حلي التقاليد وأزيائها."
    ],
    "g": [
     {
@@ -123,6 +124,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    ],
+   "h": [
+    "Prehistory and tradition inside a palace",
+    "ما قبل التاريخ والتقاليد داخل قصر"
+   ],
+   "own": 1,
    "c": [
     36.7603,
     3.0464
@@ -139,8 +145,8 @@
     "قلعة بني حماد"
    ],
    "d": [
-    "Qal'at Bani Hammad, also known as Qal'a Bani Hammad or Qal'at of the Beni Hammad (among other variants), is a fortified palatine city in Algeria. Now in ruins, in the 11th century, it served as the first capital of the Hammadid dynasty. It is in the Hodna Mountains northeast of M'Sila, at an elevation of 1,418 metres (4,652 ft), and receives abundant water from the surrounding mountains. The site is near the town of Maadid (aka Maadhid), about 225 kilometres (140 mi) southeast of Algiers, in the Maghreb.",
-    "تقع قلعة بني حماد بالمعاضيد شمال شرق ولاية المسيلة بالجزائر على بعد 36 كلم كانت العاصمة الأولى (قبل بجاية) لدولة الحماديين الصنهاجيين، التي بلغت أوجها في القرن الحادي عشر. تقع هذه الآثار على ارتفاع 1000 متر فوق سطح البحر وهي محاطة بجبال الحضنة التي تشكل خلفية ملائمة للقلعة."
+    "The great minaret and palace ruins of the Hammadid capital stand on a wild hillside. Few travellers make it here, which is the point.",
+    "تقف المئذنة العظيمة وأطلال قصور العاصمة الحمادية على سفح بري. قليل من المسافرين يصلون إليها، وهذا سر سحرها."
    ],
    "g": [
     {
@@ -176,6 +182,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    ],
+   "h": [
+    "A lost royal city in the mountains",
+    "عاصمة ملكية منسية في الجبال"
+   ],
+   "own": 1,
    "c": [
     35.8139,
     4.7933
@@ -192,8 +203,8 @@
     "جامع الجزائر"
    ],
    "d": [
-    "The Djamaa el Djazaïr, also known as the Great Mosque of Algiers, is a large mosque located in Mohammadia, in the Dar El Beïda District of Algiers, Algeria. Opened in April 2019, it houses the world's tallest minaret that is 265 metres (869 ft) high, and is the third-largest mosque in the world after the Great Mosque of Mecca and Al-Masjid an-Nabawi of Medina in Saudi Arabia. The mosque features a prayer hall (salat) with an area of 22,000 square metres (240,000 sq ft), capable of accommodating 120,000 worshippers.",
-    "جَامعُ الجزائر هو مركزٌ دينيّ، عِلمي، ثقافي وسياحِي، يقع في مدينة الجزائر عاصمة الجُمهُورِيَّة الجَزائِرِيَّة الدِّيمُقرَاطِيَّة الشَّعبِيَّة، تم الانتهاء من بنائه في أبريل 2019. ويعد أكبر مسجد في أفريقيا، و رابع عشر أكبر مسجد في العالم بعد الحرَمين الشريفَين بمكة المُكرّمَة والمدينَةِ المنوّرَة. ويُعدّ جامع الجزائر معلماً حضاريّا، بِهندسته الفَريدة، التي تمزج بين العِمارة الإسلاميّة ذات الطابع المغَاربيّ الأندلسيّ، وأحدث ابْتكارات الهندسة والبِناء في العالم، وقد حقّق عدّةَ أرقامٍ قيَاسيةٍ عالميةٍ في مجال البناء."
+    "Algiers' great new mosque lifts its tower high above the bay, with a prayer hall of immense scale and grace. The view across the city is unforgettable.",
+    "يرفع جامع الجزائر الأعظم مئذنته عالياً فوق الخليج، بقاعة صلاة هائلة الاتساع والأناقة. والإطلالة على المدينة لا تُنسى."
    ],
    "g": [
     {
@@ -230,9 +241,10 @@
     }
    ],
    "h": [
-    "Its 265 m minaret is the tallest in the world.",
-    "مئذنته بارتفاع 265 مترًا هي الأعلى في العالم."
+    "The tallest minaret in the world",
+    "أعلى مئذنة في العالم"
    ],
+   "own": 1,
    "c": [
     36.7358,
     3.1381
@@ -249,8 +261,8 @@
     "السيدة الإفريقية"
    ],
    "d": [
-    "The Basilique Notre Dame d'Afrique (English: Basilica of Our Lady of Africa) is a Catholic basilica in Algiers, Algeria. It is the origin of the modern Catholic devotion to Our Lady of Africa. Pope Pius IX granted two Pontifical decrees towards the shrine on the same day on 15 April 1876. The first decree invoked to canonically crown the venerated Marian image enshrined within. The coronation rites was executed by the Archbishop of Carthage Charles Lavigerie on 30 April 1876.",
-    "السيدة الإفريقية هي كاتدرائية كاثوليكية تقع في العاصمة الجزائرية، تأسست عام 1872."
+    "Perched on a cliff above Algiers, its mosaics and domes carry a message of friendship between peoples. Come for the light on the Mediterranean.",
+    "تربض على جرف فوق العاصمة، وتحمل فسيفساؤها وقبابها رسالة مودة بين الشعوب. تعال من أجل ضوء المتوسط."
    ],
    "g": [
     {
@@ -286,6 +298,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/2.0"
     }
    ],
+   "h": [
+    "A basilica watching over the bay",
+    "كنيسة تحرس الخليج"
+   ],
+   "own": 1,
    "c": [
     36.8011,
     3.0425
@@ -302,8 +319,8 @@
     "المسجد الكبير"
    ],
    "d": [
-    "The Great Mosque of Tlemcen is a mosque in Tlemcen, Algeria. It was founded and first built in 1082, and modified and embellished several times afterwards. It is considered one of the most important examples of architecture under the Almoravid dynasty. Major extensions to the mosque building and the construction of the minaret were completed during the Zayyanid era.",
-    "الجامع الكبير هو مسجد جامع يقع في مدينة تلمسان بالجزائر. تأسس عام 1082م في العهد المرابطي بتصميم متقشف، وخضع للتعديل والتزيين عدة مرات في فترات لاحقة. يُعتبر من أهم الشواهد الباقية على العمارة في عهد دولة المرابطين خصوصا المحراب والقبة. وقد أُنجزت عدة توسعات للجامع في عهد يغمراسن بن زيان، وأُضيفت له مئذنة زيانية وعدة مكتبات. وبنيت أضرحة ومقبرة ملكية زيانية بجانبه، قلّصت الإدارة الاستعمارية الفرنسية من مساحته الأصلية."
+    "A lace-like dome and a serene courtyard show how the craft of al-Andalus and the Maghreb grew up together, in a city made for slow walking.",
+    "قبة كالدانتيل وصحن ساكن يريانك كيف نشأت صنعة الأندلس والمغرب معاً، في مدينة خُلقت للتمشي على مهل."
    ],
    "g": [
     {
@@ -339,6 +356,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/2.5"
     }
    ],
+   "h": [
+    "Andalusian artistry in carved plaster",
+    "فن أندلسي منقوش في الجص"
+   ],
+   "own": 1,
    "c": [
     34.8837,
     -1.3105
@@ -355,8 +377,8 @@
     "تيمقاد"
    ],
    "d": [
-    "Timgad or Thamugadi nicknamed the \"Pompeii of North Africa\", was a Roman city in the Aurès Mountains of Algeria. It was founded by the Roman Emperor Trajan around 100 CE. The full name of the city was Colonia Marciana Ulpia Traiana Thamugadi. Emperor Trajan named the city in commemoration of his mother Marcia, eldest sister Ulpia Marciana, and father Marcus Ulpius Traianus. Timgad is Located in modern-day Algeria, about 35 km (22 mi) east of the city of Batna.",
-    "تيمقاد (تلفظ \"تيمگاد\") مدينة أثرية رومانية توجد بولاية باتنة بالجزائر، كانت تسمّى تاموقادي TAMOUGADI بُنيت سنة 100 ميلادي في عهد تراجان، وكانت في بداية الأمر تلعب دورًا دفاعيًا لتصبح فيما بعد مركزًا حضاريًا. وهي المدينة الوحيدة من مدن الرومان المحافظة على هيئتها النموذجية في أفريقيا وهي مسجلة في قائمة التراث العالمي و سر من أسرار التاريخ"
+    "Founded by Emperor Trajan, Timgad keeps its grid, its arch, its theatre and even the ruts of carts. Walk the main street and imagine the crowds.",
+    "أسسها الإمبراطور تراجان وما زالت تحتفظ بتخطيطها وقوسها ومسرحها وحتى أخاديد العربات. سِر في شارعها الرئيسي وتخيل الزحام."
    ],
    "g": [
     {
@@ -393,9 +415,10 @@
     }
    ],
    "h": [
-    "Founded by Trajan in AD 100, its street grid and arch are still remarkably complete.",
-    "أسسها تراجان سنة 100م، وما زالت شوارعها المتعامدة وقوسها في حال مدهشة."
+    "A Roman city you can still navigate by street",
+    "مدينة رومانية تتجول في شوارعها"
    ],
+   "own": 1,
    "c": [
     35.4842,
     6.4686
@@ -412,8 +435,8 @@
     "جميلة"
    ],
    "d": [
-    "Djémila, formerly Cuicul, is a small mountain village in Algeria, near the northern coast east of Algiers, where some of the best preserved Roman ruins in North Africa are found. It is in the region bordering the Constantinois and Petite Kabylie (Basse Kabylie). In 1982 Djémila became a UNESCO World Heritage Site for its unique adaptation of Roman architecture to a mountain environment. Significant buildings in ancient Cuicul include a theatre, two fora, temples, basilicas, arches, streets, and houses.",
-    "جميلة أو (بالأمازيغية:ⵊⵎⵉⵍⴰ) اوكويكول مدينة أثرية وتاريخية رومانية تقع بالشمال الشرقي للجزائر بمدينة جميلة التابعة لولاية سطيف. صنفته منظمة اليونسكو على قائمة مواقع التراث العالمي. مدينة جميلة أبلغ مدن نوميديا دلالة على الماضي، وهي المدينة الواقعة في بلاد وعرة جرداء، كانت تغطيها في الماضي الغابات وسنابل والقمح. وقد تأسّست في أواخر (نهاية) القرن الأول، وبلغت أوجها في عهد أسرة الأنطونان، وتصوّر الآثار مدينة أحياؤها حسنة التنسيق، وشوارعها محفوفة بالأرتجة، وتوجد فيها ساحتان عموميتان أولهما محاطة بالكابيتول وقاعة اجتماع المجلس البلدي والمحكمة ومعبد فينوس، وحول الثانية المعبد المشيّد تكريمًا لأسرة سيفيروس وقوس نصر كراكلا والحمامات التي لم يؤثر فيها الزمان كثيرًا والسوق، والمنازل المترفهة الأنيقة........\"خاين الدلاع\""
+    "Temples and fountains follow the slopes of a high ridge, and the museum's mosaics are astonishing. One of the most beautiful ancient sites anywhere.",
+    "معابد ونوافير تنساب مع منحدرات مرتفعة، وفسيفساء متحفها مذهلة. من أجمل المواقع الأثرية في العالم."
    ],
    "g": [
     {
@@ -449,6 +472,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    ],
+   "h": [
+    "Rome among green mountains",
+    "روما بين الجبال الخضراء"
+   ],
+   "own": 1,
    "c": [
     36.3167,
     5.7333
@@ -465,8 +493,8 @@
     "تيبازة الموريطنية"
    ],
    "d": [
-    "Tipasa, sometimes distinguished as Tipasa in Mauretania, was a colonia in the Roman province Mauretania Caesariensis, nowadays called Tipaza, and located in coastal central Algeria. Since 1982, it has been declared by UNESCO a World Heritage Site. It was declared a World Heritage Site in danger in 2002, but was removed from the danger list in 2006 following conservation efforts.",
-    "على بعد 70 كم غرب مدينة الجزائر، في وسط مدينة تيبازة الساحلية، هي أنقاض المدينة الفينيقية ثم الرومانية: تيبازة الموريتانية. تم الإعلان عن الموقع الأثري كموقع للتراث العالمي من قبل اليونسكو في عام 2002، ووصف الموقع بأنه «واحد من أكثر المجمعات الأثرية استثنائية في المنطقة المغاربية»، يعكس بشكل كبير الاتصالات بين الأمازيغ وموجات الاستعمار البونيقية والرومانية بين القرن 6 ق م، والقرن 6."
+    "Wild herbs scent the paths between basilicas and villas right on the shore, a place that moved the writer Albert Camus. Bring a picnic.",
+    "أعشاب برية تعطر الدروب بين الكنائس والدور على الشاطئ مباشرة، مكان ألهم الكاتب ألبير كامو. اصحب طعامك معك."
    ],
    "g": [
     {
@@ -502,6 +530,11 @@
      "lu": "https://creativecommons.org/licenses/by/4.0"
     }
    ],
+   "h": [
+    "Ancient stones falling into the blue sea",
+    "حجارة عتيقة تعانق البحر الأزرق"
+   ],
+   "own": 1,
    "c": [
     36.5919,
     2.4494
@@ -518,8 +551,8 @@
     "طاسيلي ناجر"
    ],
    "d": [
-    "Tassili n'Ajjer is a mountain range in the Sahara desert, located in south-eastern Algeria. It holds one of the most important groupings of prehistoric cave art in the world and covers an area of more than 72,000 km2 (28,000 sq mi). The site has been designated a national park and a Biosphere Reserve, and was inducted into the UNESCO World Heritage Site list in 1982. The literal English translation of Tassili n'Ajjer is 'plateau of rivers'.",
-    "طاسيلي ناجّر أو تاسيلي نعاجر ( باللغة الطارقية تاسّيلي ن أزجر / ⵜⴰⵙⵉⵍⵉ ⵏ ⴰⵣⴶⵔ والتي تعني \"هضبة الثور\") هي سلسلة جبلية تقع في وسط الصحراء في الجنوب الشرقي للجزائر بإليزي وبعض أراضيها في ولاية جانت، وقليلاً على الأراضي الليبية. يوجد فيها واحدة من أهم التشكيلات للرسومات الكهفية لما قبل التاريخ في العالم."
+    "Forests of sandstone shelter thousands of paintings of cattle, giraffes and dancers from when the Sahara was green. A trek of a lifetime.",
+    "غابات من الحجر الرملي تحفظ آلاف رسوم الأبقار والزرافات والراقصين من زمن كانت فيه الصحراء خضراء. رحلة العمر سيراً."
    ],
    "g": [
     {
@@ -556,9 +589,10 @@
     }
    ],
    "h": [
-    "A stone forest holding more than 15,000 rock drawings of a once green Sahara.",
-    "غابة من الصخور تحفظ أكثر من 15 ألف رسم ونقش من زمن كانت فيه الصحراء خضراء."
+    "The world's great gallery of rock art",
+    "أعظم معرض للفن الصخري في العالم"
    ],
+   "own": 1,
    "c": [
     25.5,
     9
@@ -575,8 +609,8 @@
     "تاغيت"
    ],
    "d": [
-    "Taghit is a town and commune in Taghit District, Béchar Province, in western Algeria. The town is an oasis watered by the underground Oued Zousfana, which runs along beside the dunes of the Grand Erg Occidental. According to the 2008 census its population is 6,317, up from 6,047 in 1998, with an annual growth rate of 0.4%. The commune covers an area of 8,080 square kilometres (3,120 sq mi).",
-    "تاغيت أو تاغيلت مدينة وبلدية تابعة إقليميا إلى دائرة تاغيت ولاية بشار الجزائرية (دائرة تاغيت تضم بلدية واحدة هي بلدية تاغيت)."
+    "Mud-brick ksar, palm gardens and a wall of sand behind: climb the dune at sunset and see why Algerians call Taghit enchanted.",
+    "قصر من الطين وبساتين نخيل وجدار من الرمل خلفها: اصعد الكثيب وقت الغروب لتعرف لماذا يسميها الجزائريون ساحرة."
    ],
    "g": [
     {
@@ -612,6 +646,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    ],
+   "h": [
+    "An oasis at the foot of a golden dune",
+    "واحة عند أقدام كثيب ذهبي"
+   ],
+   "own": 1,
    "c": [
     30.9167,
     -2.0333
@@ -628,8 +667,8 @@
     "تيميمون"
    ],
    "d": [
-    "Timimoun is a town and commune, and capital of Timimoun District, in Timimoun Province, south-central Algeria. According to the 2008 census it has a population of 33,060, up from 28,595 in 1998, with an annual growth rate of 1.5%. Timimoun is known for the red ochre color of its buildings.",
-    "تيميمون بلدية ومدينة في الجنوب الجزائري في منطقة قورارة وهي تابعة لمثلث من ثلاث مدن وهي أدرار وعين صالح تيميمون بنيت مدينة تيميمون في واحة تحمل نفس الاسم والبناءات الأصلية هي قصور مشيدة بالتراب والطين الأحمر على مرتفع. وهي عاصمة لدائرة وولاية تحملان نفس الاسم. كل عام و ب 18 يوم قبل المولد النبوي تقام احتفالات سيدي عمر وهي ثلاثة أيام من البارود في مختلف ساحات القصور. كما تقام بها احتفلات المولد النبوي الشريف لمدة إسبوع، من 12 ربيع الثاني يتخللها سوق سنوي، ومهرجان فلكلوري ثقافي لفرق أهليل والبارود (كفزعة تلالت والمنجور وأوقروت و....)."
+    "Ochre walls, ancient underground water channels and desert songs make Timimoun glow. Winter evenings here are pure magic.",
+    "جدران بلون المغرة وقنوات ماء جوفية عتيقة وأهازيج صحراوية تجعل تيميمون تتوهج. وأمسيات شتائها سحر خالص."
    ],
    "g": [
     {
@@ -665,6 +704,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    ],
+   "h": [
+    "The red oasis of the deep south",
+    "الواحة الحمراء في أقصى الجنوب"
+   ],
+   "own": 1,
    "c": [
     29.2628,
     -0.2389
@@ -681,8 +725,8 @@
     "ساحل قورايا، بجاية"
    ],
    "d": [
-    "The national park of Gouraya is one of the coastal national parks of Algeria. It is located in Béjaïa Province, near the shrine of Sidi Touati.",
-    "الحديقة الوطنية قورايا هي محمية طبيعية تقع في ولاية بجاية بالجزائر، وهي مطلة على البحر الأبيض المتوسط، وهي مليئة بالشواطئ الخلابة والجبال الخضراء الواسعة والكثيفة النبات والوديان المنبعثة من جبال الأطلس التلي وتستقبل الحديقة مامقداره 1. 2 مليون نسمة سنويا خصوصا خلال الصيف بسبب تواجدها على ضفاف البحر الأبيض المتوسط. وقد صنفتها اليونيسكو محمية طبيعية عالمية سنة 2004. جبل قورايا الذي استمدت منه الحديقة اسمها يبلغ 660 متر وهو يأخذ معظم مساحتها، وتتنوع بالحياة النباتية والحيوانية بما في ذلك تواجد قرود المكاك البربري الذي يعتبر حيوان محلي في هذه الحديقة وابن آوى الذهبي الذي يتواجد في أرجاء الحديقة."
+    "Trails climb above turquoise coves where Barbary macaques watch you pass. Hike in the morning and swim in the afternoon.",
+    "مسالك تعلو خلجاناً فيروزية تراقبك فيها قرود المكاك المغاربي. امشِ صباحاً واسبح بعد الظهر."
    ],
    "g": [
     {
@@ -719,9 +763,10 @@
     }
    ],
    "h": [
-    "Cliffs plunge into clear Mediterranean water around Cape Carbon.",
-    "جروف تنحدر إلى مياه متوسطية صافية حول رأس كربون."
+    "Cliffs, monkeys and clear water",
+    "جروف وقرود ومياه صافية"
    ],
+   "own": 1,
    "c": [
     36.7667,
     5.1
@@ -738,8 +783,8 @@
     "وهران"
    ],
    "d": [
-    "Oran is a major coastal city located in the northwest of Algeria, 432 km (268 mi) west-southwest from the capital, Algiers. It is considered the second most important city of Algeria after Algiers because of its population and commercial, industrial and cultural importance. The total population of the city was 803,329 in 2008, while the metropolitan area has a population of approximately 1,500,000, making it the second-largest city in Algeria by population.",
-    "وَهْرَان الملقبة بــالْبَاهِيَّة هي ثاني أكبر مدن الجزائر بعد العاصمة وإحدى أهم مدن المنطقة المغاربية، تقع في شمال غرب الجزائر على بعد 432 كيلومترا عن الجزائر العاصمة. مطلة على خليج وهران في غرب البحر الأبيض المتوسط، ظلت المدينة منذ عقود عديدة ولا تزال مركزًا اقتصاديًا وميناءً بحريًا هامًا. يحدها من الشمال خليج مفتوحة ومن الغرب جبل مرجاجو (420 متر) وهضبة مولاي عبد القادر الجيلاني. يقع تجمع المدينة على ضفتي خور وادي الرحي (جمع رحى) المسمى الآن وادي رأس العين."
+    "A lively port of Spanish forts, grand boulevards and music that conquered the world. Dine late and follow the sound.",
+    "ميناء نابض بحصون إسبانية وشوارع فسيحة وموسيقى غزت العالم. تعشَّ متأخراً واتبع الأنغام."
    ],
    "g": [
     {
@@ -775,6 +820,11 @@
      "lu": "https://creativecommons.org/licenses/by/4.0"
     }
    ],
+   "h": [
+    "Sea breeze and the birthplace of rai",
+    "نسيم البحر ومهد أغنية الراي"
+   ],
+   "own": 1,
    "c": [
     35.6969,
     -0.6331
@@ -791,8 +841,8 @@
     "الحظيرة الوطنية للقالة"
    ],
    "d": [
-    "The El Kala National Park and Biosphere Reserve is one of the national parks of Algeria in the extreme north-east of the country. It is home to several lakes and a unique ecosystem in the Mediterranean basin. Several parts of the park have been designated as protected Ramsar sites.",
-    "محمية القالة الوطنية هي إحدى لحدائق الوطنية في الجزائر، تقع في أقصى الشمال الشرقي من البلاد. تضم المحمية العديد من البحيرات (بما في ذلك بحيرة طونغا التي تشترك بالاسم، لكن لا ترتبط إطلاقا بدولة تونغا) وفيها نظام بيئي فريد من نوعه في حوض البحر المتوسط. ولقد تم إنشاؤها في عام 1983، وتم الاعتراف بها كمحمية محيط حيوي من قبل منظمة اليونسكو في عام 1990. الحديقة مهددة بسبب إنشاء طريق سريع في الجزائر والذي من شأنه تهديد حياة الحيوانات والنباتات النادرة في الحديقة، ولقد اقترح أن يتجنب مسار الطريق السريع هذه المنطقة وأن ينتقل إلى الجنوب."
+    "Wetlands full of birds meet deep woods and quiet beaches in Algeria's green north-east, a paradise for nature lovers.",
+    "أراضٍ رطبة تعج بالطيور تلتقي بغابات كثيفة وشواطئ هادئة في الشمال الشرقي الأخضر، جنة لعشاق الطبيعة."
    ],
    "g": [
     {
@@ -828,6 +878,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
     }
    ],
+   "h": [
+    "Lakes, cork forests and coral shores",
+    "بحيرات وغابات فلين وشواطئ مرجان"
+   ],
+   "own": 1,
    "c": [
     36.8167,
     8.4167
@@ -844,8 +899,8 @@
     "جبال جرجرة"
    ],
    "d": [
-    "The national park of Djurdjura is one of the national parks of Algeria. It is located in Kabylie and is named after the Djurdjura Range of the Tell Atlas.",
-    "الحديقة الوطنية جرجرة أو الحظيرة الوطنية جرجرة هي محمية طبيعية تتواجد في جبال جرجرة في شمال الجزائر. تقع في المنحدر الشمالي لولاية تيزي وزو وجزء من المنحدر الجنوبي لولاية البويرة. وهي على مقربة من الحديقة الوطنية قورايا في ولاية بجاية."
+    "Limestone summits, deep caves and cedar slopes invite hikers, with warm Kabyle hospitality waiting below.",
+    "قمم كلسية ومغارات عميقة وسفوح أرز تدعو المشاة، وفي الأسفل ينتظرك كرم أهل القبائل."
    ],
    "g": [
     {
@@ -882,9 +937,10 @@
     }
    ],
    "h": [
-    "Snowy limestone peaks, cedar forest and gorges at Tikjda, only hours from the coast.",
-    "قمم كلسية مكسوّة بالثلج وغابات أرز ومضايق في تيكجدة على بعد ساعات من الساحل."
+    "Snow peaks above Kabylie villages",
+    "قمم ثلجية فوق قرى القبائل"
    ],
+   "own": 1,
    "c": [
     36.4667,
     4.1333
@@ -901,8 +957,8 @@
     "الحديقة الوطنية الشريعة"
    ],
    "d": [
-    "The Chréa National Park is one of the largest national parks of Algeria. It is located in Blida Province, named after Chréa, a town near this park. The park, located in a mountainous area known as the Blidean Atlas (which is part of the Tell Atlas) includes the ski station of Chréa, one of the few ski stations in Africa where skiing can be done on natural snow, and the grotto of Chiffa. Founded in 1997, it covers an area of 36,985 hectares. The national park is home to over 1240 plant and animal species, such as the Atlas cedar (Cedrus atlantica) and the Barbary macaque (Macaca sylvanus).",
-    "الحديقة الوطنية الشريعة أو الحظيرة الوطنية للشريعة، بمساحة تتجاوز 26 ألف هكتار من المساحات الغابية والجبلية، وتتوزع هذه المساحة على 12 بلدية منتشرة في ثلاث ولايات هي البليدة والمدية وعين الدفلى، إلا أن الجزء الأكبر من هذه المساحة يقع في تراب ولاية البليدة بنسبة تتجاوز 67 %، كما تعد بلدية الشريعة البلدية التي يقع الجزء الأكبر من الحظيرة على ترابها، تليها بلديتا حمام ملوان والحمدانية من ولاية المدية·"
+    "Ancient Atlas cedars, mountain air and winter snow make Chréa the capital's favourite breath of freshness.",
+    "أرز أطلسي معمر وهواء جبلي وثلج في الشتاء تجعل الشريعة متنفس العاصمة المفضل."
    ],
    "g": [
     {
@@ -938,6 +994,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    ],
+   "h": [
+    "Ski under cedars an hour from Algiers",
+    "تزلج تحت الأرز على بعد ساعة من العاصمة"
+   ],
+   "own": 1,
    "c": [
     36.4,
     2.87
@@ -954,8 +1015,8 @@
     "جبال هقار"
    ],
    "d": [
-    "The Hoggar Mountains are a highland region in the central Sahara in southern Algeria, along the Tropic of Cancer, that covers an area of approximately 550,000 km2. The mountains are home to the Ahaggar Cultural Park (from 1987 to 2011 Ahaggar National Park). The tallest peak in the range and Algeria, Mount Tahat, is located in the park area, which covers approximately 450,000 square kilometres (170,000 sq mi).",
-    "الهقار أو الأهقار هي سلسلسة جبيلة شهيرة تقع في أقصى الجنوب الشرقي للجزائر بولاية تمنراست وهي تغطي مساحة 550.000 كم2 أي خمس المساحة الإجمالية للجزائر، وهي تمتد على مدار السرطان الوهمي الذي يفصلها عن الشمال.وهي عبارة عن تشكيلات جبلية بركانية ذات تاريخ عريق ضارب في أعماق الزمن والجداريات الصخرية القديمة تدل على ذلك. يعني اسم الهقار أو أهقار في الأمازيغية الطارقية «المكان الذي يعيش فيه النبلاء»، وهو موطن الطوارق، وهم شعب ذو تاريخ بدوي. كانوا يعتمدون أساساً على التجارة العابرة للصحراء، ويستقرون غالباً قرب الأودية أو الواحات حيث يتيح الغطاء النباتي زراعة بعض الحبوب بالاعتماد على المياه المجموعة أثناء العواصف المطرية."
+    "Black volcanic spires rise from the central Sahara in a landscape like no other. Travel with Tuareg guides and sleep under a sky crowded with stars.",
+    "أبراج بركانية سوداء ترتفع من قلب الصحراء في مشهد لا مثيل له. سافر مع أدلاء طوارق ونم تحت سماء مزدحمة بالنجوم."
    ],
    "g": [
     {
@@ -991,6 +1052,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/2.0"
     }
    ],
+   "h": [
+    "Watch the sunrise from Assekrem",
+    "استقبل الشروق من الأسكرام"
+   ],
+   "own": 1,
    "c": [
     23.2889,
     5.5336
@@ -998,16 +1064,7 @@
    "s": [
     "Hoggar Mountains",
     "جبال هقار"
-   ],
-   "v": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/3/37/Assekrem%2C_Algeria_2023.webm/Assekrem%2C_Algeria_2023.webm.480p.vp9.webm",
-    "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Assekrem%2C_Algeria_2023.webm/960px-Assekrem%2C_Algeria_2023.webm.jpg",
-    "d": 6,
-    "f": "Assekrem, Algeria 2023.webm",
-    "a": "Reda Kerbouche",
-    "l": "CC BY-SA 4.0",
-    "lu": "https://creativecommons.org/licenses/by-sa/4.0"
-   }
+   ]
   },
   {
    "k": "urb",
@@ -1016,8 +1073,8 @@
     "قصبة الجزائر"
    ],
    "d": [
-    "The Casbah of Algiers, commonly referred to as the Casbah, corresponds to the old town or medina of Algiers, founded in 944 by the Zirids. It is a historic district that has been listed as a UNESCO World Heritage Site since 1992. Administratively, it is located within the municipality of Casbah, in the province of Algiers. Likely inhabited since the Neolithic period, as were various sites in the Algiers Sahel, the first mentions of the city date back to Antiquity, when it was initially a Phoenician port, later becoming Berber and eventually Roman.",
-    "قصبة الجزائر، المعروفة باسم القصبة، تتوافق مع مدينة الجزائر القديمة أو المدينة العتيقة، عاصمة الجزائر، والتي تعدّ من مواقع التراث العالمي لليونسكو منذ عام 1992. وتقع إداريا في بلدية القصبة في ولاية الجزائر. يعود تاريخها إلى العصور القديمة، حيث أنها كانت أولا ميناءً قرطاجيا، ثم بربريا وأخيرا رومانيا. تأسست في القرن العاشر من قبل الأمازيغ تحت سلالة الزيريين، وتم إثراؤها من طرف الأندلسيين. ثم وصلت إلى ذروتها خلال فترة إيالة الجزائر، التي كانت مقر السلطة السياسية."
+    "Steep stairways, hidden palaces and craftsmen's doorways tumble down to the harbour. Every turn has a story of the city's courage and grace.",
+    "أدراج شاهقة وقصور خفية ودكاكين حرفيين تنحدر إلى الميناء. في كل منعطف حكاية عن شجاعة المدينة ورقتها."
    ],
    "g": [
     {
@@ -1054,9 +1111,10 @@
     }
    ],
    "h": [
-    "Stairways, carved doors and terraces stepping down to the sea.",
-    "أدراج وأبواب منقوشة وسطوح تنحدر نحو البحر."
+    "A white labyrinth above the sea",
+    "متاهة بيضاء فوق البحر"
    ],
+   "own": 1,
    "c": [
     36.7869,
     3.0606
@@ -1073,8 +1131,8 @@
     "قسنطينة"
    ],
    "d": [
-    "Constantine, also spelled Qacentina or Kasantina, is a city and capital of Constantine Province in northeastern Algeria. It is widely regarded as the capital and commercial centre of the country's east. Featuring dozens of bridges, it is dubbed the \"City of Bridges.\" With a population of about 450,000 in the city proper and 938,475 within its agglomeration, it is the third largest city in the country after Algiers and Oran. Constantine is an important city in the history of the Mediterranean, with Numidian, Roman, Islamic, Ottoman, and French colonial preservations within it.",
-    "قُسَنْطِينَةُ (بالأمازيغية: ⵇⵙⵏⵟⵉⵏⴰ) هي مدينة جزائرية وثالث أكبر مدنها بعد كل من الجزائر العاصمة ووهران، وهي عاصمة ولاية قسنطينة شمال شرقي البلاد يطلق عليها عدة تسميات منها: «مَدِينَةُ الجُسُورِ المُعَلَّقَةِ، مَدِينَةُ الصَّخْرِ العَتِيقِ» نسبة للصخر المبني فوقه وهي تعتبر عَاصِمَةُ الشَّرْقِ الجَزَائِرِيِّ، ومن كبريات مدن الجزائر تعدادًا، المدينة كانت تسمى سيرتا في العصور القديمة لشمال إفريقيا باعتبار أن قسنطينة من أقدم المدن في العالم وتعاقبت عليها عدة حضارات، تتميز المدينة القديمة بكونها مبنية على صخرة من الكلس الصلب، مما أعطاها منظرًا فريدًا."
+    "Walk suspended bridges high above the Rhumel canyon, one of the most dramatic city views in Africa, then taste its famous sweets.",
+    "اعبر الجسور المعلقة فوق وادي الرمال، من أكثر مشاهد المدن إثارة في إفريقيا، ثم تذوق حلوياتها الشهيرة."
    ],
    "g": [
     {
@@ -1110,6 +1168,11 @@
      "lu": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
     }
    ],
+   "h": [
+    "The city of bridges over a gorge",
+    "مدينة الجسور فوق الأخدود"
+   ],
+   "own": 1,
    "c": [
     36.35,
     6.6
@@ -1126,8 +1189,8 @@
     "تلمسان"
    ],
    "d": [
-    "Tlemcen is the second-largest city in northwestern Algeria after Oran and the capital of Tlemcen Province. The city has developed leather, carpet, and textile industries, which it exports through the port of Rachgoun. It had a population of 140,158, as of the 2008 census. A major centre of the Central Maghreb, the city is a mix of Arab, Berber, Andalusi, Ottoman, and Western influences. From this mosaic of influences, the city derives the title of capital of Andalusian art in Algeria.",
-    "تِلِمْسان (باللهجة المحلية: تْلْمْسان، بالأمازيغية: ⵜⵉⵍⵉⵎⵙⴰⵏ) مدينة تقع في شمال غرب الجزائر، عاصمة ولاية تلمسان وثاني أهم مدينة في الجهة الغربية بعد وهران، تبعد عن العاصمة بـ 520 كلم وعن وهران بـ 140 كلم عبر الطريق الوطني 22 وب 110 كلم عبر الطريق السيار شرق غرب وعن الحدود المغربية بـ 40 كلم وعن ساحل البحر المتوسط بـ 40 كلم. يحدّها شمالا شتوان والحناية وشرقا عين فزة ووادي الصفصيف وجنوبا تيرني وجبل بني ورنيد وغربا المنصورة. كان المغرب الأوسط موطن أكثر الزناتيين الأمازيغ وأسلافهم الجيتول الذي كان لهم تأثير كبير على تاريخ شمال افريقيا."
+    "Tiled courtyards, royal ruins, waterfalls nearby and refined music: Tlemcen carries the spirit of al-Andalus into the present.",
+    "أفنية مزخرفة وآثار ملوك وشلالات قريبة وموسيقى راقية: تلمسان تحمل روح الأندلس إلى اليوم."
    ],
    "g": [
     {
@@ -1155,6 +1218,11 @@
      "lu": "https://creativecommons.org/licenses/by/3.0"
     }
    ],
+   "h": [
+    "The pearl of Andalusian culture",
+    "لؤلؤة الثقافة الأندلسية"
+   ],
+   "own": 1,
    "c": [
     34.8828,
     -1.3167
@@ -1162,16 +1230,23 @@
    "s": [
     "Tlemcen",
     "تلمسان"
+   ]
+  }
+ ],
+ "reels": [
+  {
+   "k": "urb",
+   "t": [
+    "Old Algiers from the air",
+    "الجزائر العتيقة من الجو"
    ],
-   "v": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/67/Vue_sur_la_partie_haute_du_minaret_de_la_mosqu%C3%A9e_de_Sidi_Boumediene%2C_Tlemcen.webm/Vue_sur_la_partie_haute_du_minaret_de_la_mosqu%C3%A9e_de_Sidi_Boumediene%2C_Tlemcen.webm.480p.vp9.webm",
-    "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Vue_sur_la_partie_haute_du_minaret_de_la_mosqu%C3%A9e_de_Sidi_Boumediene%2C_Tlemcen.webm/960px-Vue_sur_la_partie_haute_du_minaret_de_la_mosqu%C3%A9e_de_Sidi_Boumediene%2C_Tlemcen.webm.jpg",
-    "d": 8,
-    "f": "Vue sur la partie haute du minaret de la mosquée de Sidi Boumediene, Tlemcen.webm",
-    "a": "RiadS99",
-    "l": "CC BY 4.0",
-    "lu": "https://creativecommons.org/licenses/by/4.0"
-   }
+   "hd": "https://videos.pexels.com/video-files/40059043/17099183_1080_1920_60fps.mp4",
+   "max": "https://videos.pexels.com/video-files/40059043/17099187_2160_3840_60fps.mp4",
+   "q": "4K",
+   "v": true,
+   "poster": "https://images.pexels.com/videos/40059043/pexels-photo-40059043.jpeg",
+   "a": "Licht Sam1",
+   "page": "https://www.pexels.com/video/40059043/"
   }
  ]
 }

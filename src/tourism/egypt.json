@@ -1,32 +1,32 @@
 {
  "intro": {
   "cul": [
-   "Egypt's living culture runs from the painted Nubian villages of the south to the great modern library on Alexandria's shore, with the rock temples of Abu Simbel above Lake Nasser.",
-   "تمتد الثقافة المصرية الحية من قرى النوبة الملوّنة في الجنوب إلى مكتبة الإسكندرية الحديثة على ساحل المتوسط، ومعابد أبو سمبل المنحوتة في الصخر فوق بحيرة ناصر."
+   "Meet an Egypt that sings: Nubian villages in full colour, a great library by the sea and temples saved from the water.",
+   "تعرّف على مصر التي تغني: قرى نوبية بكل الألوان، ومكتبة عظيمة على البحر، ومعابد أُنقذت من المياه."
   ],
   "rel": [
-   "A monastery at the foot of Sinai, Coptic churches and some of the great mosques of Cairo stand within one journey of each other.",
-   "دير عند سفح جبل سيناء وكنائس قبطية ومساجد من أعظم مساجد القاهرة، تجمعها رحلة واحدة."
+   "Pray, reflect or simply wonder, from a monastery beneath Sinai to the minarets of old Cairo.",
+   "صلِّ أو تأمل أو اكتفِ بالدهشة، من دير تحت سيناء إلى مآذن القاهرة العتيقة."
   ],
   "arc": [
-   "From the pyramids of Giza to Karnak, the Valley of the Kings and the painted ceilings of Dendera, this is archaeology on a monumental scale.",
-   "من أهرامات الجيزة إلى الكرنك ووادي الملوك وأسقف دندرة الملوّنة: آثار على مقياس عملاق."
+   "This is the journey you dreamed of as a child: pyramids, painted tombs and halls of giant columns.",
+   "هذه رحلة طفولتك التي حلمت بها: أهرامات ومقابر ملونة وأبهاء أعمدة عملاقة."
   ],
   "des": [
-   "West of the Nile lie chalk formations, palm oases and seas of dunes for overnight safaris.",
-   "غرب النيل تشكيلات طباشيرية وواحات نخيل وبحار من الكثبان لرحلات السفاري والمبيت."
+   "Leave the city behind for white chalk sculptures, palm oases and nights thick with stars.",
+   "دع المدينة خلفك إلى منحوتات الطباشير وواحات النخيل وليالٍ كثيفة النجوم."
   ],
   "sea": [
-   "The Red Sea offers coral reefs, marine reserves and warm water all year round.",
-   "يقدّم البحر الأحمر شعاباً مرجانية ومحميات بحرية ومياهاً دافئة طوال العام."
+   "Coral, turtles and winter sunshine are waiting on the Red Sea.",
+   "المرجان والسلاحف وشمس الشتاء في انتظارك على البحر الأحمر."
   ],
   "nat": [
-   "Fossil whales in the desert, the great river and the lake country of Faiyum show Egypt's natural side.",
-   "حفريات حيتان في الصحراء والنهر العظيم وبحيرات الفيوم تكشف وجه مصر الطبيعي."
+   "Sail the Nile, walk among fossil whales and escape to the lakes of Faiyum.",
+   "أبحر في النيل، وامشِ بين حيتان متحجرة، واهرب إلى بحيرات الفيوم."
   ],
   "urb": [
-   "Walk historic Cairo's monument street, bargain in Khan el-Khalili and feel the sea air in Alexandria.",
-   "تجوّل في شارع المعز بالقاهرة التاريخية، وساوم في خان الخليلي، وتنفّس هواء البحر في الإسكندرية."
+   "Streets that never sleep: lantern light, bazaar bargains and Mediterranean air.",
+   "شوارع لا تنام: ضوء الفوانيس ومساومات السوق ونسيم المتوسط."
   ]
  },
  "sites": [
@@ -37,8 +37,8 @@
     "القرى النوبية في أسوان"
    ],
    "d": [
-    "Nubians are an ethnic group indigenous to the Nubia region, which stretches from southern Egypt to northern Sudan. They originate from the early inhabitants of the central Nile valley, believed to be one of the earliest cradles of civilization. In the southern valley of Egypt, Nubians differ culturally and ethnically from Egyptians. They speak the Nilo-Saharan Nubian languages as their mother tongue, which are part of the Northern Eastern Sudanic languages, and Arabic as a second language.",
-    "النوبيون هم مجموعة عرقية ناطقة باللغة النيلية الصحراوية، وهم من السكان الأصليين للمنطقة الواقعة حاليًا شمال السودان وجنوب مصر. يعود أصلهم إلى السكان الأوائل في وادي النيل الأوسط، الذي يعتقد أنه واحد من أوائل مهود الحضارات في العالم. يختلف النوبيون ثقافيًا وعرقيًا في وادي مصر الجنوبي عن المصريين على الرغم من تزاوجهم مع أفراد من جماعات إثنية أخرى، وخصوصًا من العرب. يتحدث النوبيون اللغة النوبية لغةً أم، وهي جزء من لغات شمال شرق السودان، بالإضافة إلى اللغة العربية لغةً ثانية."
+    "Cross the Nile to houses washed in blue, saffron and rose, share mint tea with a Nubian family and hear a language far older than the road that brought you.",
+    "اعبر النيل إلى بيوت مصبوغة بالأزرق والزعفراني والوردي، واحتسِ الشاي بالنعناع مع أسرة نوبية، واسمع لغة أقدم بكثير من الطريق الذي أتى بك."
    ],
    "g": [
     {
@@ -59,9 +59,10 @@
     }
    ],
    "h": [
-    "Painted houses on the Nile at Aswan, where Nubian families keep their language, music and hospitality.",
-    "بيوت ملوّنة على النيل في أسوان، تحافظ فيها الأسر النوبية على لغتها وموسيقاها وكرم ضيافتها."
+    "Step into a village painted like a festival",
+    "ادخل قرية ملوّنة كأنها في عيد"
    ],
+   "own": 1,
    "s": [
     "Nubians",
     "نوبيون"
@@ -74,8 +75,8 @@
     "مكتبة الإسكندرية الجديدة"
    ],
    "d": [
-    "The Bibliotheca Alexandrina (BA) is a library and cultural center in Alexandria, Egypt. It commemorates the Library of Alexandria, which was lost in antiquity. The complex was officially inaugurated in 2002. At the time, the reading room was the largest in the world. The library has shelf space for eight million books, with books in Egyptian, classical Arabic, English, and French. In 2009, the library received a donation of 500,000 books from the Bibliothèque nationale de France (BnF) making the Bibliotheca Alexandrina the sixth-largest Francophone library in the world.",
-    "مكتبة الإسكندرية الجديدة أو الهيئة العامة لمكتبة الإسكندرية هي إعادة إحياء لـمكتبة الإسكندرية القديمة أكبر مكتبات عصرها في مشروع ضخم قامت به مصر بالاشتراك مع الأمم المتحدة، حيث تم بناء المكتبة من جديد في موقع قريب من المكتبة القديمة بمنطقة الشاطبي بالمدينة. وتم افتتاح المكتبة الحديثة في 16 أكتوبر 2002 بحضور عالمي. وتتبع المكتبة رئيس الجمهورية."
+    "Stand under a vast tilted roof of light on the Alexandrian seafront, where the city that once gathered the knowledge of the ancient world invites you to read, look and linger.",
+    "قف تحت سقف مائل هائل يفيض بالضوء على كورنيش الإسكندرية، حيث تدعوك المدينة التي جمعت يوماً معارف العالم القديم إلى القراءة والتأمل والبقاء."
    ],
    "g": [
     {
@@ -111,6 +112,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    ],
+   "h": [
+    "The ancient world's great library, reborn",
+    "مكتبة العالم القديم تولد من جديد"
+   ],
+   "own": 1,
    "c": [
     31.2089,
     29.9092
@@ -127,8 +133,8 @@
     "أبو سمبل"
    ],
    "d": [
-    "Abu Simbel is a historic site comprising two massive rock-cut temples in the village of Abu Simbel, Aswan Governorate, Upper Egypt, near the border with Sudan. It is located on the western bank of Lake Nasser, about 230 km (140 mi) southwest of Aswan (about 300 km (190 mi) by road). The twin temples were originally carved out of the mountainside in the 13th century BC, during the 19th Dynasty reign of the Pharaoh Ramesses II. Their huge external rock relief figures of Ramesses II have become iconic.",
-    "أبو سمبل هو موقع أثري يقع على الضفة الغربية لبحيرة ناصر نحو 290 كم جنوب غرب أسوان. وهو أحد مواقع «آثار النوبة» المدرجة ضمن قائمة اليونسكو لمواقع التراث العالمي. والتي تبدأ من اتجاه جريان النهر من أبو سمبل إلى فيلة (بالقرب من أسوان). المعابد المزدوجة كانت أصلا منحوتة من الجبال في عهد الملك رمسيس الثاني في القرن الثالث عشر قبل الميلاد، كنصب دائم له وللملكة نفرتاري، للاحتفال بذكرى انتصاره في معركة قادش. ومع ذلك، ففي 1960 تم نقل مجمع المنشآت كليا لمكان آخر، على تلة اصطناعية مصنوعة من هيكل القبة، وفوق خزان السد العالي في أسوان."
+    "Four colossal kings gaze across Lake Nasser from a temple cut into the rock, then saved stone by stone from the rising water. Arrive early and watch the cliff turn gold.",
+    "أربعة تماثيل ملكية عملاقة تطل على بحيرة ناصر من معبد نُحت في الصخر، ثم أُنقذ حجراً حجراً من ارتفاع المياه. صِل باكراً وشاهد الجبل يتحول ذهباً."
    ],
    "g": [
     {
@@ -164,6 +170,11 @@
      "lu": "https://creativecommons.org/licenses/by/3.0"
     }
    ],
+   "h": [
+    "Come face to face with Ramesses the Great",
+    "وجهاً لوجه مع رمسيس العظيم"
+   ],
+   "own": 1,
    "c": [
     22.3369,
     31.6256
@@ -180,8 +191,8 @@
     "دير سانت كاترين، سيناء"
    ],
    "d": [
-    "Saint Catherine's Monastery, officially the Sacred Autonomous Royal Monastery of Saint Catherine of the Holy and God-Trodden Mount Sinai, is a Christian monastery located in the Sinai Peninsula of Egypt. Located at the foot of Mount Sinai, it was built between 548 and 565, and is the world's oldest continuously inhabited Christian monastery. The monastery was built by order of the Byzantine emperor Justinian I, enclosing what is claimed to be the burning bush seen by Moses.",
-    "دير سانت كاترين (بالعربية: دير القدّيسة كاترين)، دير القديسة كاترين للقدس المقدس أو (اليونانية: Ιερά Αυτόνομος Βασιλική Μονή Αγίας Αικατερίνης του Αγίου και Θεοβαδίστου Όρους Σινά)، هو دير أرثوذكسي شرقي يقع في شبه جزيرة سيناء، عند مصب مضيق عند سفح جبل سيناء أسفل جبل كاترين أعلى الجبال في مصر، بالقرب من مدينة سانت كاترين، مصر. سمي الدير على اسم كاترين الإسكندرانية. وهو أقدم دير مسيحي مأهول بالسكان بشكل مستمر في العالم، يعد مزارا سياحيا كبيرا، حيث تقصده أفواج سياحية من جميع بقاع العالم."
+    "Behind high granite walls at the foot of the holy mountain, monks still keep icons, manuscripts and a way of life that has barely paused. Climb at night and meet the sunrise above.",
+    "خلف أسوار من الغرانيت عند سفح الجبل المقدس، ما زال الرهبان يحفظون أيقونات ومخطوطات ونمط حياة لم ينقطع. اصعد ليلاً لتستقبل الشروق من القمة."
    ],
    "g": [
     {
@@ -218,9 +229,10 @@
     }
    ],
    "h": [
-    "Built in the 6th century at the foot of Mount Sinai and still in use, with one of the world's oldest manuscript libraries.",
-    "بُني في القرن السادس عند سفح جبل موسى وما زال عامرًا، ويضم واحدة من أقدم مكتبات المخطوطات في العالم."
+    "Fifteen centuries of prayer beneath Sinai",
+    "خمسة عشر قرناً من الصلاة تحت جبل سيناء"
    ],
+   "own": 1,
    "c": [
     28.5556,
     33.9761
@@ -237,8 +249,8 @@
     "الجامع الأزهر"
    ],
    "d": [
-    "Al-Azhar Mosque, known in Egypt simply as al-Azhar, is a mosque in the historic Islamic core of the city of Cairo, Egypt. Commissioned as the new capital of the Fatimid Caliphate in 970 CE, it was the first mosque established in a city that eventually earned the nickname \"the City of a Thousand Minarets\". Its name is usually thought to derive from az-Zahrāʾ, a title given to Fatima, the daughter of Muhammad. After its dedication in 972, and with the hiring by mosque authorities of 35 scholars in 989, the mosque slowly developed into what it is today.",
-    "الجامع الأزهر هو أهم مساجد مصر على الإطلاق، وأحد المعاقل التاريخية لنشر وتعليم الإسلام كذلك هو واحد من أشهر المساجد الأثرية في مصر والعالم الإسلامي، وجزء من مؤسسة الأزهر الشريف يعود تاريخ بنائه إلى بداية عهد الدولة الفاطمية في مصر، بعدما أتم جوهر الصقلي فتح مصر سنة 969م، وشرع في تأسيس القاهرة قام بإنشاء القصر الكبير وأعده لنزول الخليفة المعز لدين الله، وفي أثناء ذلك بدأ في إنشاء الجامع الأزهر ليصلي فيه الخليفة، وليكون مسجداً جامعاً للمدينة حديثة النشأة أسوة بجامع عمرو في الفسطاط وجامع ابن طولون في القطائع، كذلك أعد وقتها ليكون معهداً تعليمياً لتعليم المذهب الشيعي ونشره، فبدأ في بنائه في جمادي الأول 359هـ/970م، وأتم بناءه وأقيمت أول جمعة فيه في رمضان سنة 361هـ /972م، وعرف بجامع القاهرة ورغم أن يد الإصلاح والترميم توالت عليه على مر العصور فغيرت كثيراً…"
+    "Slip off your shoes and cross a white marble courtyard under slender minarets, where students have gathered around their teachers since the tenth century.",
+    "اخلع نعليك واعبر صحناً من الرخام الأبيض تحت مآذن رشيقة، حيث يتحلق الطلاب حول شيوخهم منذ القرن العاشر الميلادي."
    ],
    "g": [
     {
@@ -274,6 +286,11 @@
      "lu": "https://creativecommons.org/licenses/by/2.0"
     }
    ],
+   "h": [
+    "A thousand years of learning, still alive",
+    "ألف عام من العلم لم تنطفئ"
+   ],
+   "own": 1,
    "c": [
     30.0457,
     31.2627
@@ -290,8 +307,8 @@
     "الكنيسة المعلقة"
    ],
    "d": [
-    "Saint Virgin Mary's Coptic Orthodox Church, also known as the Hanging Church, is one of the oldest churches in Egypt which dates to the third century. It belongs to the Coptic Orthodox Church of Alexandria.",
-    "تقع الكنيسة المعلقة في حي مصر القديمة، في منطقة القاهرة القبطية الأثرية الهامة، فهي على مقربة من جامع عمرو بن العاص، ومعبد بن عزرا اليهودي، وكنيسة القديس مينا بجوار حصن بابليون، وكنيسة الشهيد مرقوريوس (أبو سيفين)، وكنائس عديدة أخرى."
+    "Climb the stairs in Old Cairo into a room of cedar, ivory and ancient icons, built high over the towers of a Roman fortress. Few places make early Christian Egypt feel so close.",
+    "اصعد الدرج في مصر القديمة إلى قاعة من خشب الأرز والعاج والأيقونات العتيقة، مرفوعة فوق أبراج حصن روماني. قليلة هي الأماكن التي تقرّبك هكذا من مسيحية مصر الأولى."
    ],
    "g": [
     {
@@ -327,6 +344,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    ],
+   "h": [
+    "A church suspended above a Roman gate",
+    "كنيسة معلّقة فوق بوابة رومانية"
+   ],
+   "own": 1,
    "c": [
     30.0054,
     31.2301
@@ -343,8 +365,8 @@
     "مسجد محمد علي"
    ],
    "d": [
-    "The Muhammad Ali Mosque, also known as the Mosque of Muhammad Ali, is a mosque located in the Citadel of Cairo, Egypt. It was commissioned by Muhammad Ali Pasha and built between 1832 and 1857. Overlooking the city, it is one of the most visible mosques and landmarks in the skyline of Cairo. Unlike the traditional Cairene architecture that preceded it, the mosque was built in an entirely Ottoman and European-influenced style, further setting it apart from other monuments.",
-    "مسجد محمد علي أو مسجد الألبستر أو مسجد المرمر هو أحد المساجد الأثريّة الشهيرة بالقاهرة. أنشأه محمد علي باشا ما بين الفترة من 1830م إلى 1848م على الطراز العثماني، على غرار جامع السلطان أحمد بإسطنبول. ويدعى أحياناً بمسجد المرمر أو الألبستر لكثرة استخدام هذا النوع من الرخام في تكسية جدرانه. اهتم خلفاء محمد علي باشا بالمسجد فأتموا البناء وأضافوا إليه بعض الإضافات البسيطة، كما جعلوه مقراً للاحتفال بالمناسبات الدينية السنوية، وكانوا على الترتيب عباس حلمي باشا الأول، محمد سعيد باشا، إسماعيل باشا، توفيق باشا."
+    "From the Citadel, this Ottoman-style mosque glows with alabaster and hundreds of lamps. Step outside at dusk and the whole city, sometimes even the pyramids, lies at your feet.",
+    "من أعلى القلعة يتلألأ هذا المسجد ذو الطراز العثماني بالمرمر ومئات القناديل. اخرج وقت الغروب لترى المدينة كلها، وأحياناً الأهرامات، تحت قدميك."
    ],
    "g": [
     {
@@ -380,6 +402,11 @@
      "lu": "https://creativecommons.org/licenses/by/2.0"
     }
    ],
+   "h": [
+    "The silver domes that crown Cairo",
+    "القباب التي تتوّج القاهرة"
+   ],
+   "own": 1,
    "c": [
     30.0286,
     31.2597
@@ -396,8 +423,8 @@
     "معبد حتحور بدندرة"
    ],
    "d": [
-    "The Dendera temple complex is located about 2.5 kilometres (1.6 miles) south-east of Dendera, Egypt. It is one of the best-preserved temple complexes of ancient Egypt. The area was used as the sixth nome of Upper Egypt, south of Abydos.",
-    "مجمع معابد دندرة أو معبد دندرة (بالديموطيقية: لونِت أو تنترة) وينطق بالإنجليزية أو، هو مجمع معابد بطلمي - روماني، يقع في قرية دندرة علي بعد حوالي 5 كم شمال غرب مدينة قنا وعلى بعد 60 كم شمالاً من الأقصر. ويعتبر إحدى أشهر المعابد المحفوظة في مصر التي ما زالت محتفظة برونقها. ومنطقة دندرة كانت جزءاً من إقليم مصر السادس في صعيد مصر، جنوب أبيدوس، الذي كان يعرف باسم إقليم التمساح."
+    "Restorers have lifted centuries of soot to reveal skies of gods and stars in their original colour. Climb the worn stairs to the roof and walk where priests once carried the goddess.",
+    "أزال المرممون سواد قرون لتظهر سماوات من الآلهة والنجوم بألوانها الأصلية. اصعد الدرج الذي أبلته الأقدام إلى السطح وسِر حيث حمل الكهنة الإلهة يوماً."
    ],
    "g": [
     {
@@ -434,9 +461,10 @@
     }
    ],
    "h": [
-    "Cleaning has brought back ceilings in deep blue and gold that few visitors expect to survive after 2,000 years.",
-    "أعاد التنظيف إلى أسقفه ألوان الأزرق العميق والذهبي التي لا يتوقع كثيرون بقاءها بعد ألفي عام."
+    "Look up: the ceiling is still blue",
+    "ارفع رأسك: السقف ما زال أزرق"
    ],
+   "own": 1,
    "c": [
     26.1417,
     32.6703
@@ -453,8 +481,8 @@
     "مجمع أهرامات الجيزة"
    ],
    "d": [
-    "The Giza pyramid complex (also called the Giza necropolis) in Egypt is home to the Great Pyramid, the pyramid of Khafre, and the pyramid of Menkaure, along with their associated pyramid complexes and the Great Sphinx. All were built during the Fourth Dynasty of the Old Kingdom of ancient Egypt, between c. 2600 – c. 2500 BC. The site also includes several temples, cemeteries, and the remains of a workers' village. The site is at the edge of the Western Desert, approximately 9 km (5.6 mi) west of the Nile River in the city of Giza, and about 13 km (8.1 mi) southwest of the city centre of Cairo.",
-    "مجمع أهرامات الجيزة هو موقع أثري على هضبة الجيزة، على مشارف القاهرة، مصر. ويشمل الأهرامات الثلاثة الكبرى (خوفو، خفرع، منقرع)، وأبو الهول العظيم، وعدة مقابر، وقرية عمالية ومجمع صناعي. يقع في الصحراء الغربية، على بعد حوالي 9 كم (5 ميل) غرب نهر النيل في البلدة القديمة في الجيزة، وحوالي 13 كم (8 ميل) جنوب غرب مركز مدينة القاهرة. الأهرامات، التي كانت شائعة تاريخياً كرموز لمصر القديمة في الخيال الغربي، شاعت في الأزمنة الهلنستية، عندما تم ذكر الهرم الأكبر من قبل أنتيباتر الصيداي كأحد عجائب الدنيا السبع في العالم."
+    "No photograph prepares you for the size of the Great Pyramid or the calm stare of the Sphinx. Come at opening time, when the light is soft and the desert is quiet.",
+    "لا صورة تهيّئك لضخامة الهرم الأكبر ولا لنظرة أبي الهول الهادئة. تعال مع فتح الأبواب، حين يكون الضوء ناعماً والصحراء ساكنة."
    ],
    "g": [
     {
@@ -490,6 +518,11 @@
      "lu": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
     }
    ],
+   "h": [
+    "The wonder you have to see once",
+    "العجيبة التي لا بد أن تراها"
+   ],
+   "own": 1,
    "c": [
     29.9761,
     31.1328
@@ -497,16 +530,7 @@
    "s": [
     "Giza pyramid complex",
     "مجمع أهرامات الجيزة"
-   ],
-   "v": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7f/Pyramids.ogv/Pyramids.ogv.240p.vp9.webm",
-    "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Pyramids.ogv/960px-Pyramids.ogv.jpg",
-    "d": 20,
-    "f": "Pyramids.ogv",
-    "a": "Isewell",
-    "l": "CC BY-SA 3.0",
-    "lu": "https://creativecommons.org/licenses/by-sa/3.0"
-   }
+   ]
   },
   {
    "k": "arc",
@@ -515,8 +539,8 @@
     "الكرنك"
    ],
    "d": [
-    "The Karnak Temple Complex, commonly known as Karnak , comprises a vast mix of temples, pylons, chapels, and other buildings near Luxor, Egypt. Construction at the complex began during the reign of Senusret I (reigned 1971–1926 BCE) in the Middle Kingdom (c. 2000–1700 BC) and continued into the Ptolemaic Kingdom (305–30 BCE), although most of the extant buildings date from the New Kingdom. The area around Karnak was the ancient Egyptian Ipet-isut (\"The Most Selected of Places\") and the main place of worship of the 18th Dynastic Theban Triad, with the god Amun as its head.",
-    "مجمع معابد الكرنك، المعروف اختصارًا باسم الكرنك، هو أحد أضخم المجمعات الدينية في العالم القديم، إذ يضمّ مزيجًا واسعًا من المعابد والأبهاء الضخمة (البوابات العملاقة) والمقاصير والمنشآت الأخرى، ويقع بالقرب من مدينة الأقصر في مصر. بدأ تشييد هذا المجمع خلال حكم سنوسرت الأول (1971–1926 قبل الميلاد) في عصر الدولة الوسطى (حوالي 2000–1700 ق.م)، واستمر بناؤه وتوسيعه حتى عهد المملكة البطلمية (305–30 ق.م). ومع ذلك، فإنّ معظم الأبنية القائمة حاليًا تعود إلى عصر الدولة الحديثة."
+    "One hundred and thirty-four columns rise around you in the great hall of Karnak, still carved with the deeds of pharaohs. Give it a whole morning; you will not want to leave.",
+    "مئة وأربعة وثلاثون عموداً ترتفع حولك في بهو الكرنك العظيم، وعليها ما زالت منقوشة أعمال الفراعنة. امنحه صباحاً كاملاً؛ لن ترغب في المغادرة."
    ],
    "g": [
     {
@@ -552,6 +576,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    ],
+   "h": [
+    "Walk through a forest of stone giants",
+    "تجوّل في غابة من الأعمدة العملاقة"
+   ],
+   "own": 1,
    "c": [
     25.7183,
     32.6583
@@ -568,8 +597,8 @@
     "وادي الملوك"
    ],
    "d": [
-    "The Valley of the Kings, also known as the Valley of the Gates of the Kings, is an area in Egypt where, for a period of nearly 500 years from the Eighteenth Dynasty to the Twentieth Dynasty, rock-cut tombs were excavated for pharaohs and powerful nobles under the New Kingdom of ancient Egypt. It is a wadi sitting on the west bank of the Nile, opposite Thebes (modern-day Luxor) and within the heart of the Theban Necropolis. There are two main sections: the East Valley, where the majority of the royal tombs are situated; and the West Valley, otherwise known as the Valley of the Monkeys.",
-    "وادي الملوك ويعرف أيضا باسم «وادي بيبان الملوك»، هو واد في مصر استخدم على مدار 500 سنة خلال الفترة ما بين القرنين السادس عشر والحادي عشر قبل الميلاد لتشييد مقابر لفراعنة ونبلاء الدولة الحديثة الممتدة خلال عصور الآسرات الثامنة عشر وحتى الأسرة العشرين بمصر القديمة، ويقع الوادي على الضفة الغربية لنهر النيل في مواجهة طيبة (الأقصر حاليا) بقلب مدينة طيبة الجنائزية القديمة. وينقسم وادي الملوك إلى واديين؛ الوادي الشرقي (حيث توجد أغلب المقابر الملكية) والوادي الغربي."
+    "Plain desert hills hide corridors painted from floor to ceiling for a king's journey through the night. Each tomb you enter is a new book of colour.",
+    "تلال صحراوية صامتة تخفي ممرات مرسومة من الأرض إلى السقف لرحلة الملك عبر الليل. كل مقبرة تدخلها كتاب جديد من الألوان."
    ],
    "g": [
     {
@@ -605,6 +634,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
     }
    ],
+   "h": [
+    "Descend into the tombs of the pharaohs",
+    "انزل إلى مقابر الفراعنة"
+   ],
+   "own": 1,
    "c": [
     25.7408,
     32.6022
@@ -621,8 +655,8 @@
     "الصحراء البيضاء، الفرافرة"
    ],
    "d": [
-    "Sahara el Beyda, the White Desert Protected Area, is a national park in Egypt, first established as a protected area in 2002. It is located in the Farafra depression, 45 km (28 mi) north of the town of Qasr Al Farafra. Part of the park is in the Farafra Oasis (New Valley Governorate). The park is the site of large white chalk rock formations, created through erosion by wind and sand, \"one of the most important karst massifs in the Western Desert. They are made of white calcium, quartz crystals, or limestone.",
-    "محمية الصحراء البيضاء تقع في مصر على بعد 45 كيلومترا (30 ميلا) إلى الشمال من واحة الفرافرة بمحافظة الوادي الجديد على مسافة حوالي 500 كيلومترا من القاهرة ولقد تم إعلانها محمية طبيعية في عام 2002 وتبلغ مساحتها الإجمالية 3010 كيلو متر مربع، سميت بالصحراء البيضاء لأنها تملك اللون الأبيض الذي يغطي معظم أرجائها، وتبلغ مساحتها الإجمالية 3010 كيلو متر مربع. الصحراء البيضاء هي محمية صحاري ومناظر طبيعية، حيث إنها تمثل نموذجاً لظاهرة الكارست كاما تعتبر متحفاً مفتوحاً لدراسة البيئة الصحراوية والظواهر الجغرافية والحفريات والحياة البرية، واحتوائها على آثار لعصور ما قبل التاريخ."
+    "Wind has carved white rock into mushrooms, birds and towers that shine like snow at moonrise. Spend a night camping here and the silence will stay with you.",
+    "نحتت الرياح الصخر الأبيض فطراً وطيوراً وأبراجاً تلمع كالثلج عند طلوع القمر. اقضِ ليلة مخيماً هنا وسيبقى الصمت معك طويلاً."
    ],
    "g": [
     {
@@ -659,9 +693,10 @@
     }
    ],
    "h": [
-    "Wind-carved chalk shaped like giant mushrooms; camping here under the stars is unforgettable.",
-    "صخور طباشيرية نحتتها الرياح على هيئة فطر عملاق، والتخييم بينها تحت النجوم لا يُنسى."
+    "Sleep among chalk sculptures under the stars",
+    "بِت بين منحوتات الطباشير تحت النجوم"
    ],
+   "own": 1,
    "c": [
     27.2773,
     28.2004
@@ -678,8 +713,8 @@
     "سيوة"
    ],
    "d": [
-    "The Siwa Oasis is an urban oasis in Egypt. It is situated between the Qattara Depression and the Great Sand Sea in the Western Desert, 50 kilometres (31 mi) east of the Egypt–Libya border and 560 kilometres (350 mi) from the Egyptian capital city of Cairo. It is famed for its role in ancient Egypt as the home to an oracle of Amun, the ruins of which are a popular tourist attraction, giving it the ancient name Oasis of Amun-Ra, after the major Egyptian deity.",
-    "سِيوَّة هي مدينة وواحة مصرية في الصحراء الغربية، تبعد حوالي 300 كم عن ساحل البحر المتوسط إلى الجنوب الغربي من مرسى مطروح، وتتبع محافظة مطروح إدارياً. ينتشر في أرجائها الآبار والعيون التي تستخدم لأغراض الري والشرب وتعبئة المياه الطبيعية والعلاج، وبها أربع بحيرات كبرى، فيما اكتشف بها عدة أماكن أثرية مثل معبد آمون، الذي يشهد ظاهرة الاعتدال الربيعي مرتان كل عام، ومقابر جبل الموتى، وأعلنت بها محمية طبيعية تبلغ مساحتها 7800 كم، تضم عدة أنواع لأشكال الحياة الحيوانية والنباتية."
+    "Palm groves, salt lakes you can float in and a mud-brick citadel make Siwa feel like its own small country. Bathe in a spring, taste its dates and watch sunset from the dunes.",
+    "نخيل وبحيرات ملح تطفو فيها وقلعة من الطين تجعل سيوة كأنها بلد صغير قائم بذاته. استحم في عين ماء، وتذوق تمرها، وودّع الشمس من فوق الكثبان."
    ],
    "g": [
     {
@@ -715,6 +750,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    ],
+   "h": [
+    "The oasis at the edge of everything",
+    "واحة عند آخر الدنيا"
+   ],
+   "own": 1,
    "c": [
     29.2053,
     25.5194
@@ -731,8 +771,8 @@
     "بحر الرمال الأعظم"
    ],
    "d": [
-    "The Great Sand Sea is an approximately 72,000 km2 (28,000 mi2) sand desert (erg) in the Sahara that stretches from western Egypt to eastern Libya, in North Africa. Most of the area is covered by sand dunes.",
-    "بحر الرمال العظيم أو بحر الرمال المصري، هي منطقة كثبان رملية واسعة تتكون من ثلاث بحار رملية تتواجد في الجنوب الغربي من الصحراء الغربية يمتد بمحاذاة الحدود المصرية الليبية ما بين الجلف الكبير وواحة سيوة، وهو عبارة عن منطقة كثبان رملية ناعمة يبلغ عرضها 200 كم ويمتد منه لسان عرضه 150 كم من جنوب سيوة حتى واحة جالو في داخل ليبيا، تتكون من طبقات من الرمال المتحركة فوق طبقه من الجير الناعم وفوق كمية كبيرة من المياه الجوفية وهو ما يفسر حدوث ظواهر تحرك رماله كموج البحر."
+    "Ride a four-wheel drive over ridges of golden sand that stretch from Siwa into Libya, then stop, switch off the engine and hear nothing at all.",
+    "انطلق بسيارة الدفع الرباعي فوق أعراف رمل ذهبي تمتد من سيوة إلى ليبيا، ثم توقف وأطفئ المحرك واستمع إلى لا شيء."
    ],
    "g": [
     {
@@ -768,6 +808,11 @@
      "lu": ""
     }
    ],
+   "h": [
+    "Dunes that run to the horizon",
+    "كثبان تمتد حتى الأفق"
+   ],
+   "own": 1,
    "c": [
     29.5,
     21.75
@@ -784,8 +829,8 @@
     "محمية رأس محمد، البحر الأحمر"
    ],
    "d": [
-    "Ras Muhammad is a national park in Egypt at the southern extreme of the Sinai Peninsula, overlooking the Gulf of Suez on the west and the Gulf of Aqaba to the east. The park is becoming a center of eco-tourism in the region.",
-    "رأس محمد هي محمية طبيعية مصرية في جنوب سيناء تحديدا على بعد 12 كم من شرم الشيخ. يجاور خليج العقبة إلى الشرق وتجاور خليج السويس إلى الغرب. أسست محمية الطبيعية في 1983. الغوص والسباحة هي انشطه شعبية في رأس محمد. تقع هذه المحمية عند التقاء خليج السويس وخليج العقبة، وتمثل الحافة الشرقية لمحمية رأس محمد حائطاً صخرياً مع مياه الخليج الذي توجد به الشعاب المرجانية، كما توجد قناة المانجروف التي تفصل بين شبه جزيرة رأس محمد وجزيرة البعيرة بطول حوالي 250 م."
+    "At the tip of Sinai, coral walls fall away beneath schools of fish so dense they dim the sun. Even a mask and snorkel will show you why divers return.",
+    "عند طرف سيناء تنحدر جدران المرجان تحت أسراب من السمك تحجب ضوء الشمس من كثافتها. قناع وأنبوب تنفس يكفيان لتعرف لماذا يعود الغواصون."
    ],
    "g": [
     {
@@ -822,9 +867,10 @@
     }
    ],
    "h": [
-    "Coral walls drop into deep blue water at the tip of Sinai, among the finest diving in the region.",
-    "جدران مرجانية تغوص في الأعماق عند طرف سيناء، من أروع مواقع الغوص في المنطقة."
+    "Dive where the reef drops into blue",
+    "اغطس حيث يهوي المرجان في الزرقة"
    ],
+   "own": 1,
    "c": [
     27.7694,
     34.2097
@@ -832,16 +878,7 @@
    "s": [
     "Ras Muhammad National Park",
     "محمية رأس محمد"
-   ],
-   "v": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/01/VID%D9%83%D9%86%D8%B2_%D8%A7%D9%84%D8%AD%D9%8A%D8%AF_%D8%A7%D9%84%D9%85%D8%B1%D8%AC%D8%A7%D9%86%D9%8A_%D8%A7%D9%84%D8%B9%D8%B8%D9%8A%D9%85_%D8%A8%D8%A7%D9%84%D8%A8%D8%AD%D8%B1_%D8%A7%D9%84%D8%A3%D8%AD%D9%85%D8%B1.webm/VID%D9%83%D9%86%D8%B2_%D8%A7%D9%84%D8%AD%D9%8A%D8%AF_%D8%A7%D9%84%D9%85%D8%B1%D8%AC%D8%A7%D9%86%D9%8A_%D8%A7%D9%84%D8%B9%D8%B8%D9%8A%D9%85_%D8%A8%D8%A7%D9%84%D8%A8%D8%AD%D8%B1_%D8%A7%D9%84%D8%A3%D8%AD%D9%85%D8%B1.webm.240p.vp9.webm",
-    "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/VID%D9%83%D9%86%D8%B2_%D8%A7%D9%84%D8%AD%D9%8A%D8%AF_%D8%A7%D9%84%D9%85%D8%B1%D8%AC%D8%A7%D9%86%D9%8A_%D8%A7%D9%84%D8%B9%D8%B8%D9%8A%D9%85_%D8%A8%D8%A7%D9%84%D8%A8%D8%AD%D8%B1_%D8%A7%D9%84%D8%A3%D8%AD%D9%85%D8%B1.webm/960px-VID%D9%83%D9%86%D8%B2_%D8%A7%D9%84%D8%AD%D9%8A%D8%AF_%D8%A7%D9%84%D9%85%D8%B1%D8%AC%D8%A7%D9%86%D9%8A_%D8%A7%D9%84%D8%B9%D8%B8%D9%8A%D9%85_%D8%A8%D8%A7%D9%84%D8%A8%D8%AD%D8%B1_%D8%A7%D9%84%D8%A3%D8%AD%D9%85%D8%B1.webm.jpg",
-    "d": 79,
-    "f": "VIDكنز الحيد المرجاني العظيم بالبحر الأحمر.webm",
-    "a": "Pretty Dodo",
-    "l": "CC BY-SA 4.0",
-    "lu": "https://creativecommons.org/licenses/by-sa/4.0"
-   }
+   ]
   },
   {
    "k": "sea",
@@ -850,8 +887,8 @@
     "شرم الشيخ"
    ],
    "d": [
-    "Sharm El Sheikh, alternatively rendered Sharm el-Sheikh or Charm el Sheikh, is an Egyptian city located on the southern tip of the Sinai Peninsula, in South Sinai Governorate, on the coastal strip along the Red Sea in Asia. Its population is approximately 77,000 as of 2017. Sharm El Sheikh is the administrative hub of Egypt's South Sinai Governorate, which includes the smaller coastal towns of Dahab and Nuweiba as well as the mountainous interior, St. Catherine and Mount Sinai.",
-    "شرم الشيخ هي مدينة سياحية مصرية، تقع عند ملتقى خليجي العقبة والسويس على ساحل البحر الأحمر. تبلغ مساحتها 480 كم، ويصل عدد سكانها إلى 35 ألف نسمة، وتعد أكبر مدن محافظة جنوب سيناء. تضم المدينة منتجعات سياحية يرتادها الزائرون من جميع أنحاء العالم، وتشتهر بأنها أحد مراكز الغوص العالمية التي تجتذب هواة ومحترفي هذه الرياضة، كما تشتمل على مطار دولي، وأمام ساحلها تقع جزيرتا تيران وصنافير، ومن أهم مناطقها رأس نصراني، رأس أم سيد، رأس جميلة، رأس كنيسة، شرم المية، نخلة التبل إلى جانب محمية رأس محمد الواقعة جنوبها ومحمية نبق بينها وبين دهب، وخليج نعمة عند ملتقى قارتي آسيا وأفريقيا، وتحتوي على أكثر من 200 فندق ومنتجع بخلاف المطاعم والمقاهي والأسواق التجارية والمدن الترفيهية والملاهي الليلية والكازينوهات."
+    "Swim over house reefs in the morning, drive into the mountains in the afternoon and end the day on a lively promenade. Winter here feels like a gift.",
+    "اسبح فوق الشعاب صباحاً، وانطلق إلى الجبال عصراً، واختم يومك على ممشى نابض بالحياة. الشتاء هنا هدية."
    ],
    "g": [
     {
@@ -887,6 +924,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    ],
+   "h": [
+    "Sun, sea and Sinai in any season",
+    "شمس وبحر وسيناء في كل فصل"
+   ],
+   "own": 1,
    "c": [
     27.915,
     34.3275
@@ -903,8 +945,8 @@
     "مرسى علم"
    ],
    "d": [
-    "Marsa Alam is a tourist town in south-eastern Egypt, located on the western shore of the Red Sea. It is described as a \"popular\" tourist destination. Marsa Alam is a relatively recently built town; its development began in 1995 through the investments of the Kuwaiti Al-Kharafi Group, which established the town and its initial facilities, resorts and infrastructure. Its growth was accelerated by the opening of Marsa Alam International Airport in 2003. Due to its crystal clear water and its white sandy beaches, it is also known as the \"Egyptian Maldives.\"",
-    "مَرْسَىٰ عَلَم هي مدينة سياحية مصرية تتبع محافظة البحر الأحمر، وتعد من المدن حديثة النشأة حيث بدأت تنميتها عام 1995 من خلال استثمارات مجموعة الخرافي الكويتية التي تبنت إنشاء المدينة بكل مرافقها ومنتجعاتها وبنيتها التحتية، لتصبح مرسى علم أحد أكثر بقاع مصر الجاذبة للسياحة. تقع المدينة على مساحة 38433 كم مربع، على بعد 274 كم جنوب الغردقة، و 134 كم جنوب القصير، ويتراوح ارتفاعها عن سطح البحر في حدود 60 متر. يقطنها حوالي 11497 من السكان أغلبهم من قبيلتي العبابدة والبشارية، ويتبعها ثلاث قرى هي برنيس، أبو الحسن الشاذلي، أبو غصون."
+    "Long empty beaches, turtles grazing in shallow bays and dolphins offshore: this is the coast for travellers who came to slow down.",
+    "شواطئ طويلة خالية، وسلاحف ترعى في الخلجان الضحلة، ودلافين قبالة الساحل: هذا ساحل من جاء ليبطئ إيقاعه."
    ],
    "g": [
     {
@@ -940,6 +982,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
     }
    ],
+   "h": [
+    "The Red Sea at its quietest",
+    "البحر الأحمر في أهدأ صوره"
+   ],
+   "own": 1,
    "c": [
     25.0667,
     34.9
@@ -956,8 +1003,8 @@
     "وادي الحيتان"
    ],
    "d": [
-    "Wādī al-Ḥītān is a paleontological site in the Faiyum Governorate of Egypt, some 150 kilometres (93 mi) south-west of Cairo. It was designated a UNESCO World Heritage Site in July 2005 for its hundreds of fossils of some of the earliest forms of whale, the archaeoceti (a now extinct paraphyletic clade of whales). The site reveals evidence for the explanation of one of the greatest mysteries of the evolution of whales: the emergence of the whale as an ocean-going mammal from a previous life as a land-based animal.",
-    "يقع وادي الحيتان داخل محمية وادي الريان والتي تغطي مساحة 1759 كيلومتراً بمحافظة الفيوم على بعد 150 كيلومتر من القاهرة بمصر. عثر في وادي الحيتان على 10 هياكل كاملة لحيتان كانت تعيش في تلك المنطقة قبل نحو 40 مليون سنة، حيث كانت جزءاً من محيط كبير يشمل شمال إفريقيا. وفي العام 2005م تم تصنيف منطقة وادي الحيتان كمنطقة تراث عالمي واختارتها اليونسكو كأفضل مناطق التراث العالمي للهياكل العظمية للحيتان. يُشتهر وادي الحيتان بوجود حفريات حيتان كاملة كانت تعج بها المنطقة قبل 40 مليون سنة عندما كان الوادي يقع تحت محيط ضخم (بحر تيثس) بالإضافة إلى حفريات بحرية عديدة يمكن رؤيتها في المتحف المفتوح في الهواء الطلق الذي يتيح للزائرين إمكانية رؤية الحيتان وعدم المساس بها لحمايتها."
+    "Walk a marked trail past skeletons of ancient whales that still had legs, lying where a sea once rolled. It is one of the strangest and most moving walks in Egypt.",
+    "سِر في مسار محدد بين هياكل حيتان قديمة كانت لا تزال تملك أرجلاً، ترقد حيث كان بحر يموج يوماً. من أغرب الجولات وأكثرها أثراً في مصر."
    ],
    "g": [
     {
@@ -994,9 +1041,10 @@
     }
    ],
    "h": [
-    "Fossil whales with tiny hind legs, about 40 million years old, lie in the open desert of Fayoum.",
-    "هياكل حيتان متحجرة ذات أرجل خلفية صغيرة عمرها نحو 40 مليون سنة وسط صحراء الفيوم."
+    "Whales in the middle of the desert",
+    "حيتان في قلب الصحراء"
    ],
+   "own": 1,
    "c": [
     29.3333,
     30.1833
@@ -1013,8 +1061,8 @@
     "نهر النيل"
    ],
    "d": [
-    "The Nile is a major north-flowing river in northeast Africa which empties into the Mediterranean Sea. At 7,088 kilometers (4,404 mi) long, it is the longest river in the world, although the volume of water it carries is much smaller than other major rivers such as the Amazon or the Congo. The Nile has played a central role in the environmental, economic, and cultural history of Africa for millennia. The Nile has two major tributaries: the White Nile and the Blue Nile.",
-    "نهر النيل هُو نهرٌ تاريخي يتدفق في شمال شرق إفريقيا، ويُعد أطولَ نهرٍ في قارة إفريقيا وأَطولَ نهرٍ في العالم، على الرُغم من وجودِ خلافٍ مصدرُهُ بعضُ الأبحاثِ تشيرُ إلى أن نهر الأمازون أطولَ قليلًا. يبلغُ طولُ نهرِ النيل حوالي 6,650 كم (4,130 ميل)، ويغطي مُستجمعُه المائي إحدى عشره دولة تسمى دولُ حوضِ النيل وهي: تنزانيا، أوغندا، رواندا، بوروندي، جمهورية الكونغو الديمقراطية، كينيا، إثيوبيا، إريتريا، جنوب السودان، جمهورية السودان ومِصر. نهر النيل هو المصدر الرئيسي للمياهِ في مِصر والسودان على وجْه الخصوص، تَعتمدُ مصر على النيل للحصول على حوالي 97% من مياهِ الري والشرب."
+    "Board a felucca at golden hour and let the wind carry you past palms, villages and temples. From a deck on the Nile, Egypt slows to the pace it was built on.",
+    "اركب فلوكة وقت الأصيل ودع الريح تحملك بين النخيل والقرى والمعابد. من فوق النيل تعود مصر إلى إيقاعها الأول."
    ],
    "g": [
     {
@@ -1050,6 +1098,11 @@
      "lu": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
     }
    ],
+   "h": [
+    "Sail the river that made a civilisation",
+    "أبحر في النهر الذي صنع حضارة"
+   ],
+   "own": 1,
    "c": [
     30.1725,
     31.14
@@ -1057,16 +1110,7 @@
    "s": [
     "Nile",
     "نهر النيل"
-   ],
-   "v": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/0/04/Nile-River-Cruise.ogv/Nile-River-Cruise.ogv.240p.vp9.webm",
-    "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Nile-River-Cruise.ogv/960px-Nile-River-Cruise.ogv.jpg",
-    "d": 14,
-    "f": "Nile-River-Cruise.ogv",
-    "a": "Ian and Wendy Sewell",
-    "l": "CC BY-SA 3.0",
-    "lu": "https://creativecommons.org/licenses/by-sa/3.0"
-   }
+   ]
   },
   {
    "k": "nat",
@@ -1075,8 +1119,8 @@
     "منخفض الفيوم"
    ],
    "d": [
-    "The Faiyum Oasis is a depression or basin in the desert immediately west of the Nile, 62 miles south of Cairo, Egypt. The extent of the basin area is estimated at between 1,270 km2 (490 mi2) and 1,700 km2 (656 mi2). The basin floor comprises fields watered by a channel of the Nile, the Bahr Yussef, as it drains into a desert hollow to the west of the Nile Valley. The Bahr Yussef veers west through a narrow neck of land north of Ihnasya, between the archaeological sites of El Lahun and Gurob near Hawara; it then branches out, providing agricultural land in the Faiyum basin, draining into the large saltwater Lake Moeris (Birket Qarun).",
-    "منخفض الفيوم منخفض عميق يقع جنوب غرب دلتا نهر النيل في مصر، وهو منخفض مأهول بالسكان، ويختلف عن بقية منخفضات الصحراء الغربية المصرية (الصحراء الليبية) في إنه يتصل بوادي النيل مباشرةً عن طريق بحر يوسف من خلال فتحة طبيعية تسمى فتحة اللاهون (الهوارة)، وتربته مكونه من طمي النيل مثل وادي النيل والدلتا، تبلغ مساحته 1700 كم²، في الجزء الشمالي تقع بحيرة قارون دون مستوى سطح البحر بنحو 45 متراً."
+    "Fishing boats, potters' villages, desert waterfalls and a great salt lake make Faiyum the easiest escape from the capital.",
+    "قوارب صيد وقرى فخار وشلالات صحراوية وبحيرة مالحة واسعة تجعل الفيوم أسهل مهرب من صخب العاصمة."
    ],
    "g": [
     {
@@ -1088,6 +1132,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
     }
    ],
+   "h": [
+    "Waterfalls and lakes an hour from Cairo",
+    "شلالات وبحيرات على بعد ساعة من القاهرة"
+   ],
+   "own": 1,
    "c": [
     29.4536,
     30.5808
@@ -1104,8 +1153,8 @@
     "شارع المعز، القاهرة التاريخية"
    ],
    "d": [
-    "Al-Muizz li-Din Allah al-Fatimi Street, or al-Muizz Street for short, is a major north-to-south street in the walled city of historic Cairo, Egypt. It is one of Cairo's oldest streets and dates back to the foundation of the city (not counting the earlier Fustat) by the Fatimid dynasty in the 10th century, under their fourth caliph, Al-Mu'izz li-Din Allah (after whom the street is named). Historically, it was the most important artery of the city and was often referred to as the Qasaba (or Qasabah).",
-    "شارع المعز لدين الله الفاطمي أو الشارع الأعظم أو قصبة القاهرة أو قصبة القاهرة الكبرى هو شارع يمثل قلب مدينة القاهرة القديمة والذي تم تطويره لكي يكون متحفاً مفتوحاً للعمارة والآثار الإسلامية. مع نشأة مدينة القاهرة خلال عهد الدولة الفاطمية في مصر نشأ شارع المعز فكان تخطيط المدينة يخترقه شارع رئيس يمتد من باب زويلة جنوباً وحتى باب الفتوح شمالاً في موازاة الخليج، وأطلق عليه الشارع الأعظم وفي مرحلة لاحقة قصبة القاهرة، قسم المدينة قسمين شبه متساويين وكان المركز السياسي والروحي للمدينة."
+    "Stroll past mosques, schools and fountains of the Fatimids and Mamluks, lit like a stage after dark, while coppersmiths and coffee houses carry on around you.",
+    "تمشَّ بين مساجد الفاطميين والمماليك ومدارسهم وأسبلتهم المضاءة ليلاً كأنها مسرح، بينما يواصل النحاسون والمقاهي حياتهم من حولك."
    ],
    "g": [
     {
@@ -1142,9 +1191,10 @@
     }
    ],
    "h": [
-    "A thousand years of mosques, domes and fountains in one walk, ending among the lanterns of Khan el-Khalili.",
-    "ألف عام من المساجد والقباب والأسبلة في جولة واحدة تنتهي بين فوانيس خان الخليلي."
+    "An open-air museum that never closes its doors",
+    "متحف مفتوح لا يغلق أبوابه"
    ],
+   "own": 1,
    "c": [
     30.0467,
     31.26
@@ -1161,8 +1211,8 @@
     "خان الخليلي"
    ],
    "d": [
-    "Khan el-Khalili is a famous bazaar in the historic center of Cairo, Egypt. Established as a center of trade in the Mamluk era and named for one of its several historic caravanserais, the bazaar district has since become one of Cairo's main attractions for tourists and Egyptians alike. It is also home to many Egyptian artisans and workshops involved in the production of traditional crafts and souvenirs. The name Khan el-Khalili historically referred to a single building in the area; today it refers to the entire shopping district.",
-    "خان الخليلي، أحد شياخات حي وسط القاهرة بالمنطقة الغربية في محافظة القاهرة، ويتمتع بجذب سياحي كبير بالنسبة لزوار القاهرة ومصر بشكل عام. يتميز بوجود أسواق وبازارات ومحلات ومطاعم شعبية، كما يتميز بكثرة أعداد السياح واعتياد سكانه عليهم. حي خان الخليلي كان مصدر إلهام للعديد من الكتّاب والأدباء المصريين أبرزهم الكاتب نجيب محفوظ الذي ألّف إحدى رواياته التي تدور أحداثها بالحي وتحمل اسمه «خان الخليلي» والتي تم تحويلها إلى فيلم سينمائي من بطولة الممثل عماد حمدي."
+    "Brass lamps, perfume oils, silver and spice spill from lanes that have traded since Mamluk times. Bargain with a smile, then rest over tea at a famous old café.",
+    "فوانيس نحاس وزيوت عطر وفضة وبهارات تتدفق من أزقة تتاجر منذ عهد المماليك. ساوم مبتسماً ثم استرح على كوب شاي في مقهى عريق."
    ],
    "g": [
     {
@@ -1198,6 +1248,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    ],
+   "h": [
+    "Lose yourself in Cairo's great bazaar",
+    "تُه في خان القاهرة العظيم"
+   ],
+   "own": 1,
    "c": [
     30.0475,
     31.2622
@@ -1214,8 +1269,8 @@
     "الإسكندرية"
    ],
    "d": [
-    "Alexandria is a major city in Egypt and a major city in North Africa. Lying at the western edge of the Nile River Delta, it extends about 40 km (25 mi) along the country's northern coast. It is Egypt's principal seaport, the second largest city after Cairo, and the largest city on the Mediterranean coast. Founded in 331 BC by Alexander the Great, Alexandria was one of the largest and most important cities of antiquity and a leading hub for science, culture, and scholarship.",
-    "الإسْكَنْدَرِيَّة هي مدينة في مصر وكانت عاصمتها قديمًا، وهي عاصمة محافظة الإسكندرية وأكبر مدنها، تقع على ساحل البحر الأبيض المتوسط شمال غرب دلتا النيل، ويُقدّر طولها بحوالي 55 كم، على مساحة 2523 كم²، يحدها من الشمال البحر الأبيض المتوسط، ومن الجنوب محافظة البحيرة وبحيرة مريوط حتى الكيلو 71 على طريق القاهرة الإسكندرية الصحراوي، ويحدها من جهة الشرق محافظة البحيرة وخليج أبو قير، ومن الغرب حتى الكيلو 36.30 على الطريق الساحلي الدولي، ومركز برج العرب."
+    "Sea breeze on the Corniche, fresh fish by the harbour and Greek, Roman and Arab layers on every side: Alexandria is Egypt with its face to the sea.",
+    "نسيم البحر على الكورنيش، وسمك طازج عند الميناء، وطبقات إغريقية ورومانية وعربية في كل ناحية: الإسكندرية وجه مصر المطل على البحر."
    ],
    "g": [
     {
@@ -1251,6 +1306,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
     }
    ],
+   "h": [
+    "A Mediterranean city with a long memory",
+    "مدينة متوسطية بذاكرة طويلة"
+   ],
+   "own": 1,
    "c": [
     31.1975,
     29.8925
@@ -1258,16 +1318,65 @@
    "s": [
     "Alexandria",
     "الإسكندرية"
+   ]
+  }
+ ],
+ "reels": [
+  {
+   "k": "arc",
+   "t": [
+    "Cairo and the pyramids from the air",
+    "القاهرة والأهرامات من الجو"
    ],
-   "v": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/9/95/The_beautiful_streets_of_Alexandria.webm/The_beautiful_streets_of_Alexandria.webm.480p.vp9.webm",
-    "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/The_beautiful_streets_of_Alexandria.webm/960px-The_beautiful_streets_of_Alexandria.webm.jpg",
-    "d": 10,
-    "f": "The beautiful streets of Alexandria.webm",
-    "a": "Myousry6666",
-    "l": "CC BY-SA 4.0",
-    "lu": "https://creativecommons.org/licenses/by-sa/4.0"
-   }
+   "hd": "https://videos.pexels.com/video-files/10719817/10719817-hd_1920_1080_24fps.mp4",
+   "max": "https://videos.pexels.com/video-files/10719817/10719817-uhd_3840_2160_24fps.mp4",
+   "q": "4K",
+   "v": false,
+   "poster": "https://images.pexels.com/videos/10719817/pexels-photo-10719817.jpeg",
+   "a": "Blanka Og",
+   "page": "https://www.pexels.com/video/10719817/"
+  },
+  {
+   "k": "arc",
+   "t": [
+    "The Great Pyramids of Giza",
+    "أهرامات الجيزة العظيمة"
+   ],
+   "hd": "https://videos.pexels.com/video-files/32537704/13876134_1920_1080_24fps.mp4",
+   "max": "https://videos.pexels.com/video-files/32537704/13876136_3840_2160_24fps.mp4",
+   "q": "4K",
+   "v": false,
+   "poster": "https://images.pexels.com/videos/32537704/pexels-photo-32537704.jpeg",
+   "a": "Kelly",
+   "page": "https://www.pexels.com/video/32537704/"
+  },
+  {
+   "k": "arc",
+   "t": [
+    "Hieroglyphs at Karnak",
+    "الهيروغليفية في الكرنك"
+   ],
+   "hd": "https://videos.pexels.com/video-files/38144361/16194314_1920_1080_50fps.mp4",
+   "max": "https://videos.pexels.com/video-files/38144361/16194316_3840_2160_50fps.mp4",
+   "q": "4K",
+   "v": false,
+   "poster": "https://images.pexels.com/videos/38144361/karnak-38144361.jpeg",
+   "a": "Bob Dk",
+   "page": "https://www.pexels.com/video/38144361/"
+  },
+  {
+   "k": "arc",
+   "t": [
+    "Camel ride beside the pyramids",
+    "على ظهر الجمل قرب الأهرامات"
+   ],
+   "hd": "https://videos.pexels.com/video-files/29622798/12747109_1920_1080_24fps.mp4",
+   "max": "https://videos.pexels.com/video-files/29622798/12747111_3840_2160_24fps.mp4",
+   "q": "4K",
+   "v": false,
+   "poster": "https://images.pexels.com/videos/29622798/pexels-photo-29622798.jpeg",
+   "a": "Kelly",
+   "page": "https://www.pexels.com/video/29622798/"
   }
  ]
 }

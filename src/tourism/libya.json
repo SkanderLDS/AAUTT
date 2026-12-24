@@ -1,32 +1,32 @@
 {
  "intro": {
   "cul": [
-   "The covered lanes of Ghadames, a fortified granary at Nalut and Tripoli's Red Castle.",
-   "أزقة غدامس المسقوفة وقصر نالوت لتخزين الحبوب والسرايا الحمراء في طرابلس."
+   "Desert architecture and museum treasures still waiting for their audience.",
+   "عمارة صحراوية وكنوز متاحف ما زالت تنتظر زوارها."
   ],
   "rel": [
-   "Ottoman mosques of old Tripoli and the many-domed Atiq Mosque of Awjila.",
-   "مساجد طرابلس العثمانية ومسجد أوجلة العتيق بقبابه الكثيرة."
+   "Quiet prayer halls, fine tiles and domes of earth.",
+   "مصليات هادئة وزليج بديع وقباب من طين."
   ],
   "arc": [
-   "Leptis Magna, Sabratha and Cyrene rank among the finest classical sites of the Mediterranean.",
-   "لبدة الكبرى وصبراتة وقورينا من أروع المواقع الكلاسيكية على المتوسط."
+   "Some of the most complete classical cities anywhere, facing the sea.",
+   "من أكمل المدن الكلاسيكية في العالم وهي تواجه البحر."
   ],
   "des": [
-   "Lakes among dunes, rock art in the Acacus and the lost capital of the Garamantes.",
-   "بحيرات بين الكثبان ونقوش صخرية في أكاكوس وعاصمة الجرمنتيين القديمة."
+   "Blue lakes, painted cliffs and the silence of the Fezzan.",
+   "بحيرات زرقاء وجروف مرسومة وسكون فزان."
   ],
   "sea": [
-   "Ancient harbours at Apollonia and Ptolemais on a long Mediterranean shore.",
-   "موانئ أثرية في أبولونيا وطلميثة على ساحل متوسطي طويل."
+   "Ancient ports where columns still meet the waves.",
+   "موانئ عتيقة ما زالت أعمدتها تلاقي الموج."
   ],
   "nat": [
-   "A volcano crater with coloured lakes, the Green Mountain and the Nafusa highlands.",
-   "فوهة بركانية ببحيرات ملوّنة والجبل الأخضر ومرتفعات نفوسة."
+   "A black volcano, a green mountain and villages on the heights.",
+   "بركان أسود وجبل أخضر وقرى على المرتفعات."
   ],
   "urb": [
-   "Tripoli, Benghazi and the old oasis town of Ghat.",
-   "طرابلس وبنغازي ومدينة غات الواحية القديمة."
+   "Sea fronts, old souks and Tuareg lanes.",
+   "واجهات بحرية وأسواق عتيقة وأزقة طارقية."
   ]
  },
  "sites": [
@@ -37,8 +37,8 @@
     "غدامس القديمة"
    ],
    "d": [
-    "Ghadames or Ghadamis is an oasis town in the Nalut District of the Tripolitania region in northwestern Libya. Ghadames, known as 'the pearl of the desert', stands in an oasis. It is one of the oldest pre-Saharan cities and an example of a traditional settlement. Its domestic architecture is characterized by a vertical division of functions: the ground floor used to store supplies; the first floor is for the family, overhanging covered alleys that create what is almost an underground network of passageways; and, at the top, open-air terraces reserved for the women.",
-    "غدامس (بالأمازيغية: ⵖⴷⵉⵎⵙ، غديمس) مدينة ليبية تقع قرب مثلث حدود ليبيا مع كل من تونس والجزائر في الجزء الغربي من البلاد على خط عرض 30,08 شمالاً وخط طول 9,03 شرقاً، وترتفع عن مستوى سطح البحر 357 متراً. وتبعد 543 كيلومتراً جنوب غرب العاصمة طرابلس. وغدامس هي واحة نخيل، سكانها 25 ألف نسمة، ويقال لها مدينة القوافل لمحطتها الرئيسية من الزمن البعيد، وتعد من أشهر المدن على خط التجارة بين شمال وجنوب الصحراء الكبرى ولها علاقة تاريخية مزدهرة في التجارة مع تمبكتو في مالي."
+    "Covered white lanes stay cool under the fiercest sun, and rooftops once formed a second city for the women. An oasis town unlike any other.",
+    "أزقة بيضاء مسقوفة تبقى باردة تحت أشد الشمس، وأسطح كانت مدينة ثانية للنساء. بلدة واحة لا تشبه غيرها."
    ],
    "g": [
     {
@@ -75,9 +75,10 @@
     }
    ],
    "h": [
-    "Covered lanes and whitewashed houses keep this \"pearl of the desert\" cool.",
-    "أزقة مسقوفة وبيوت بيضاء تحفظ برودة «لؤلؤة الصحراء»."
+    "The pearl of the desert",
+    "لؤلؤة الصحراء"
    ],
+   "own": 1,
    "c": [
     30.1333,
     9.5
@@ -94,8 +95,8 @@
     "نالوت"
    ],
    "d": [
-    "Nalut is the capital of the Nalut District in northwestern Libya. Nalut lies approximately halfway between Tripoli and Ghadames, at the western end of the Nafusa Mountains coastal range, in the Tripolitania region.",
-    "نالوت أو لالوت (بالأمازيغية: ⵏⴰⵍⵓⵜ) مدينة ليبية ومركز محافظة نالوت في جبل نفوسة (أو الجبل الغربي). تقع على بعد 276 كيلومترا جنوب غرب العاصمة طرابلس على خط عرض (31,52ْ) درجة وعلى خط طول (10,59ْ) درجة. وتعدّ نالوت ثالث أكبر مدن النطاق الجبلي بعد غريان ويفرن وهي آخر هذه المدن من ناحية الغرب. ترجع أهميتها قديماً إلى وقوعها على طريق القوافل بين الساحل والصحراء ولقربها من الحدود مع تونس والجزائر. كان لها دور كبير في ثورة 17 فبراير بعدما أن دعمت مدن الجبل عن طريق معبر وازن ذهيبة الحدودي."
+    "Hundreds of little storerooms crowd the old fortress on the edge of the Nafusa cliffs, with the plain spreading far below.",
+    "مئات الغرف الصغيرة تتزاحم في القصر العتيق على حافة جبل نفوسة، والسهل ممتد بعيداً في الأسفل."
    ],
    "g": [
     {
@@ -131,6 +132,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    ],
+   "h": [
+    "A granary like a honeycomb of stone",
+    "مخزن حبوب كخلية نحل من حجر"
+   ],
+   "own": 1,
    "c": [
     31.8683,
     10.9825
@@ -147,8 +153,8 @@
     "السراي الحمراء"
    ],
    "d": [
-    "The Red Castle, in Arabic As-saraya Al-hamra, sometimes also Red Fort or Red Saraya, is a major landmark on the waterfront of Tripoli, bordering Martyrs' Square. It has been the home of the Red Castle Museum (under various names) since 1919, and of the Libyan Department of Archaeology since 1952.",
-    "السراي الحمراء أو قلعة طرابلس وهي من أهم معالم العاصمة طرابلس في ليبيا، وقد سميت بالسراي الحمراء لان بعض أجزائها كانت تطلى باللون الأحمر وتطل على شارعي عمر المختار والفتح. وهي تقع في الزاوية الشمالية الشرقية من مدينة طرابلس القديمة، وتشرف على مينائها، وبحيرة السراي الحمراء «والتي كانت في السابق بحرا قبل أن يتم ردمه في السبعينيات»، الأمر الذي مكنها قديما من حماية المدينة والدفاع عنها برا وبحرا. وقد تعرضت القلعة إلى تغييرات واضافات كبيرة في عمارتها، حسب ذوق ومتطلبات كل حكم، وتبلغ مساحتها (13000م²) وتبلغ أطوال أضلاعها: من الشمال الشرقي (115م) ومن الشمال الغربي (90م) ومن الجنوب الغربي (130م) ومن الجنوب الشرقي (140م) ويبلغ أعلى ارتفاع لها (21م)."
+    "Its courtyards and museum halls on the waterfront lead you from prehistory through Rome to the modern age, a perfect first stop in Tripoli.",
+    "أفنيتها وقاعات متحفها على الواجهة البحرية تأخذك من ما قبل التاريخ عبر روما إلى العصر الحديث، فهي خير بداية في طرابلس."
    ],
    "g": [
     {
@@ -184,6 +190,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
     }
    ],
+   "h": [
+    "The fortress that holds the city's story",
+    "القلعة التي تحفظ قصة المدينة"
+   ],
+   "own": 1,
    "c": [
     32.8961,
     13.1804
@@ -200,8 +211,8 @@
     "جامع أحمد باشا القرمانلي، طرابلس"
    ],
    "d": [
-    "The Karamanli Mosque, also known as the Ahmed Karamanli Mosque, is an 18th-century mosque in Tripoli, Libya.",
-    "جامع القرمانلي، المعروف أيضًا باسم جامع أحمد القرمانلي، هو مسجد يعود إلى القرن الثامن عشر يقع في مدينة طرابلس، ليبيا."
+    "Step through a quiet door from the busy market into an eighteenth-century hall rich in colour and fine craftsmanship.",
+    "ادخل من باب هادئ وسط زحمة السوق إلى قاعة من القرن الثامن عشر زاخرة بالألوان ودقة الصنعة."
    ],
    "g": [
     {
@@ -238,9 +249,10 @@
     }
    ],
    "h": [
-    "An 18th-century mosque of tiles, carved stucco and many small domes at the gate of the old city.",
-    "مسجد من القرن الثامن عشر بزليج وجبس منقوش وقباب صغيرة كثيرة عند مدخل المدينة القديمة."
+    "Tiles and carved stucco beside the souk",
+    "زليج وجص منقوش بجوار السوق"
    ],
+   "own": 1,
    "s": [
     "Karamanli Mosque",
     "جامع القرمانلي"
@@ -253,8 +265,8 @@
     "جامع قرجي"
    ],
    "d": [
-    "The Gurgi Mosque is a Sunni Islam mosque, located in Tripoli, Libya. The mosque lies in the heart of old Tripoli (the Medina) as part of a complex of historic buildings. The mosque is an important tourist attraction, as is the area as a whole; nearby is the Roman Arch of Marcus Aurelius.",
-    "جامع قرجي (أو مسجد قرجي) هو أحد أقدم وأشهر المساجد في العاصمة الليبية طرابلس، ويقع في وسط المدينة القديمة (الملقبة بالمدينة). يُشكل جزءًا من مجمع المباني التاريخية والأثرية فيها، ويجاور قوس ماركوس أوريليوس الأثري الشهير. تم إنشاء هذا الجامع في عام 1834م على يد مصطفى قرجي، الذي كان يشغل منصب رئيس المرسى البحري (قبطان بحري) في ولاية طرابلس العثمانية، كما كان صهرًا لوالي طرابلس يوسف باشا القره مانلي (1795–1832) وأحد المقربين إليه."
+    "Slender columns, delicate ceramic panels and a tall octagonal minaret make this one of the loveliest interiors in the Tripoli medina.",
+    "أعمدة رشيقة ولوحات خزفية رقيقة ومئذنة مثمنة عالية تجعله من أجمل المساجد في مدينة طرابلس القديمة."
    ],
    "g": [
     {
@@ -266,6 +278,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
     }
    ],
+   "h": [
+    "A jewel box in the old city",
+    "علبة جواهر في المدينة القديمة"
+   ],
+   "own": 1,
    "c": [
     32.8994,
     13.1756
@@ -282,8 +299,8 @@
     "المسجد العتيق"
    ],
    "d": [
-    "The Atiq Mosque is a Sunni Islam mosque, located in the oasis village of Awjila, in the Sahara desert of the Cyrenaica region of eastern Libya. The mosque is located in the old city area of Awjila. It dates from the 12th century and has unusual conical domes made of mudbrick and limestone.",
-    "المسجد العتيق، أوجلة (ويسمى أيضا الجامع الكبير، أو المسجد الكبير) هو مسجد في مدينة أوجلة في الصحراء الكبرى بمنطقة برقة شرق ليبيا، يعود مجتمع أوجلة إلى العصور الكلاسيكية. منذ أن دخلها الإسلام في القرن السابع الميلادي، لعب الإسلام دائمًا دورًا مركزيًا في حياة أوجلة. يتميز مسجد القرن الثاني عشر، وهو الأقدم في المنطقة، بقباب مخروطية غير عادية مصنوعة من طوب اللبن والحجر الجيري والتي تسمح بمرور الضوء والهواء."
+    "In a Saharan oasis, pointed mud-brick domes filter light into a simple, cool prayer hall with roots in the earliest centuries of Islam in Africa.",
+    "في واحة صحراوية، تسرب قباب الطين المخروطية الضوء إلى مصلى بسيط بارد تمتد جذوره إلى القرون الأولى للإسلام في إفريقيا."
    ],
    "g": [
     {
@@ -295,6 +312,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    ],
+   "h": [
+    "Domes shaped like beehives",
+    "قباب على هيئة خلايا النحل"
+   ],
+   "own": 1,
    "c": [
     29.1275,
     21.291
@@ -311,8 +333,8 @@
     "لبدة الكبرى"
    ],
    "d": [
-    "Leptis or Lepcis Magna, also known by other names in antiquity, was a prominent city of the Carthaginian Empire and Roman Libya at the mouth of the Wadi Lebda in the Mediterranean. Established as a Punic settlement prior to 500 BC, the city experienced significant expansion under Roman Emperor Septimius Severus (r. 193–211), who was born in the city. The 3rd Augustan Legion was stationed here to defend the city against Berber incursions. After the legion's dissolution under Gordian III in 238, the city was increasingly open to raids in the later part of the 3rd century.",
-    "لبدة الكبرى مدينة من مدن الشمال الأفريقي الكبرى السابقة، وتقع على الساحل المتوسطي عند مصب وادي لبده الذي يكون مرفأ طبيعيا على بعد 3 كيلومترات شرقي مدينة الخمس، التي تبعد 120 كم شرق مدينة طرابلس عاصمة ليبيا، المدينة كانت من أبرز مدن الشمال الإفريقي في عصر الإمبراطورية الرومانية. المدينة صنفتها اليونسكو ضمن قائمة مواقع التراث العالمي في ليبيا وذلك منذ العام 1982."
+    "A towering arch, a theatre facing the sea, marble forums and baths stand in astonishing completeness. Plan a full day; it deserves it.",
+    "قوس شامخ ومسرح يطل على البحر وساحات رخام وحمامات باقية باكتمال مدهش. خصص له يوماً كاملاً فهو يستحقه."
    ],
    "g": [
     {
@@ -349,9 +371,10 @@
     }
    ],
    "h": [
-    "One of the grandest Roman cities anywhere, birthplace of the emperor Septimius Severus.",
-    "من أفخم المدن الرومانية على الإطلاق، ومسقط رأس الإمبراطور سيبتيموس سيفيروس."
+    "One of the finest Roman cities on earth",
+    "من أروع المدن الرومانية على الأرض"
    ],
+   "own": 1,
    "c": [
     32.6392,
     14.2906
@@ -368,8 +391,8 @@
     "صبراتة"
    ],
    "d": [
-    "Sabratha, in the Zawiya District of Libya, was the westernmost of the ancient \"three cities\" of Roman Tripolis, alongside Oea and Leptis Magna. From 2001 to 2007 it was the capital of the former Sabratha wa Sorman District. It lies on the Mediterranean coast about 70 km (43 mi) west of modern Tripoli. The extant archaeological site was inscribed as a UNESCO World Heritage Site in 1982.",
-    "الأعمدة الرومانية والبوابة الحجرية المطلة على البحر في موقع صبراتة الأثري.، هي مدينة ليبية تقع في شعبية الزاوية في ليبيا على ساحل البحر الأبيض المتوسط وعلى بعد حوالي 70 كم (43 ميل) غرب مدينة طرابلس الحديثة. أدرجت المواقع الأثرية فيها كموقع للتراث العالمي لليونسكو في عام 1982. تقع صبراتة أقصى غرب \"المدن الثلاث\" القديمة لطرابلس الرومانية إلى جانب أويا ولبدة الكبرى، وكانت بمثابة عاصمة شعبية صبراتة وصرمان السابقة من عام 2001 إلى عام 2007."
+    "Three storeys of golden columns rise behind the stage with blue water beyond. Arrive in late afternoon and take your seat.",
+    "ثلاثة طوابق من الأعمدة الذهبية ترتفع خلف الخشبة والبحر الأزرق وراءها. تعال آخر النهار وخذ مقعدك."
    ],
    "g": [
     {
@@ -405,6 +428,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
     }
    ],
+   "h": [
+    "A theatre framed by the Mediterranean",
+    "مسرح يؤطره المتوسط"
+   ],
+   "own": 1,
    "c": [
     32.7922,
     12.4842
@@ -421,8 +449,8 @@
     "قورينا"
    ],
    "d": [
-    "Cyrene, also sometimes anglicized as Kyrene, was an ancient Greek colony and Roman city near present-day Shahhat in northeastern Libya in North Africa. It was part of the Pentapolis, an important group of five cities in the region, and gave the area its classical and early modern name Cyrenaica. Cyrene lies on a ridge of the Jebel Akhdar uplands. The archaeological remains cover several hectares and include several monumental temples, stoas, theatres, bathhouses, churches, and palatial residences.",
-    "قورينة أو قورينا (وتُنطق أحيانًا كيريني) كانت مستعمرة يونانية قديمة ثم مدينة رومانية تقع قرب مدينة شحات الحالية في شمال شرقي ليبيا ضمن منطقة برقة. كانت قورينا جزءًا من خماسية برقة، وهي اتحاد لخمسة مدن هامة، ومنها اشتُق اسم الإقليم التاريخي برقة. تقع قورينا على مرتفعات الجبل الأخضر، وتغطي آثارها الأثرية عدة هكتارات، وتضم معابد ضخمة، وستوا، ومسارح، وحمّامات، وكنائس، ومساكن فخمة. تُحيط بالمدينة مقبرة قورينا. أدرج الموقع ضمن قائمة مواقع التراث العالمي منذ عام 1982."
+    "Temples, sanctuaries and a sacred spring spread across green slopes that once made Cyrene one of the great Greek cities.",
+    "معابد ومزارات ونبع مقدس تنتشر على سفوح خضراء جعلت من قورينا يوماً إحدى كبرى المدن الإغريقية."
    ],
    "g": [
     {
@@ -458,6 +486,11 @@
      "lu": "https://creativecommons.org/licenses/by/2.0"
     }
    ],
+   "h": [
+    "Greece on an African hillside",
+    "بلاد الإغريق على تلال إفريقية"
+   ],
+   "own": 1,
    "c": [
     32.8225,
     21.8625
@@ -474,8 +507,8 @@
     "بحيرات أوباري"
    ],
    "d": [
-    "The Ubari Desert, Idehan Ubari, Idehan Awbari (Idehan means fine sand in Tamasheq) or Ubari Erg is an erg in the hyper-arid Fezzan region of southwestern Libya with a surface area of approximately 58,000 km2. The area of the Ubari desert has been traditionally inhabited by Tuareg people, a Berber ethnic and traditionally nomadic pastoralist group.",
-    "صحراء أوباري أو إدهان أوباري ( «إدهان» تعني الرمل الناعم باللهجة التماشقية ) أو عرق أوباري هي عرق في منطقة فزان شديد الجفاف جنوب غرب ليبيا بمساحة تقارب 58000 كيلومتر مربع. كانت منطقة صحراء أوباري مأهولة تقليديا من قبل شعب الطوارق."
+    "Palm-fringed salt lakes appear like a mirage deep in the Fezzan sand sea. Float in the dense water and look up at walls of gold.",
+    "بحيرات مالحة يطوقها النخيل تظهر كالسراب في بحر رمال فزان. اطفُ على مائها الكثيف وتأمل جدران الذهب حولك."
    ],
    "g": [
     {
@@ -504,9 +537,10 @@
     }
    ],
    "h": [
-    "Palm-fringed salt lakes lying between towering dunes.",
-    "بحيرات مالحة يحفّها النخيل بين كثبان شاهقة."
+    "Blue water among towering dunes",
+    "ماء أزرق بين كثبان شاهقة"
    ],
+   "own": 1,
    "c": [
     27.5,
     11.5
@@ -523,8 +557,8 @@
     "جبال أكاكوس"
    ],
    "d": [
-    "The Acacus Mountains or Tadrart Akakus form a mountain range in the desert of the Ghat District in western Libya, part of the Sahara. They are situated east of the city of Ghat, Libya, and stretch north from the border with Algeria, about 100 kilometres (62 mi). The area has a particularly rich array of prehistoric rock art.",
-    "جبال أكاكوس أو تدرارت أكاكوس. هي جبال صخرية تقع في جنوب غرب ليبيا وضمن الصحراء الكبرى، وأقرب مدينة إليها هي غات الأثرية، ويوجد بها أقدم المراكز الفنية في شمال إفريقيا والعالم العربي قبل التاريخ منذ 12 الف سنة."
+    "Natural arches and black-and-ochre cliffs shelter images of elephants, herders and hunts from a greener Sahara.",
+    "أقواس طبيعية وجروف سوداء وحمراء تحفظ صور الفيلة والرعاة والصيد من صحراء كانت خضراء."
    ],
    "g": [
     {
@@ -560,6 +594,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/2.5"
     }
    ],
+   "h": [
+    "Twelve thousand years painted on rock",
+    "اثنا عشر ألف عام مرسومة على الصخر"
+   ],
+   "own": 1,
    "c": [
     24.8333,
     10.3333
@@ -576,8 +615,8 @@
     "جرمة"
    ],
    "d": [
-    "Germa, Jerma, Jarma, Djourma, Djerma, Djarma, known in ancient times as Garama, is an archaeological site in Libya. It was the capital of the Garamantian Kingdom.",
-    "جِرمة مدينة أثرية ليبية في الجزء الجنوب الغربي من البلاد بالصحراء الكبرى تنسب إلى سكانها القدامى الجرمنت."
+    "Walk the remains of Garama, whose people farmed the Sahara with underground channels and traded with Rome.",
+    "تجول في بقايا جرمة التي زرع أهلها الصحراء بقنوات جوفية وتاجروا مع روما."
    ],
    "g": [
     {
@@ -605,6 +644,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
     }
    ],
+   "h": [
+    "Capital of the desert kingdom",
+    "عاصمة مملكة الصحراء"
+   ],
+   "own": 1,
    "c": [
     26.544,
     13.064
@@ -621,8 +665,8 @@
     "أبولونيا (سوسة)"
    ],
    "d": [
-    "Apollonia in Cyrenaica (modern Libya) was founded by Greek colonists and became a significant commercial centre in the southern Mediterranean. It served as the harbour of Cyrene, 20 km (12 mi) to the southwest. Apollonia became autonomous from Cyrene at latest by the time the area came within the power of Rome, when it was one of the five cities of the Libyan Pentapolis, growing in power until, in the 6th century AD, it became the capital of the Roman province of Libya Superior or Libya Pentapolitana.",
-    "أبولونيا الأثرية هي موقع أثري ليبي يقع في منطقة الجبل الأخضر. أسسها الإغريق في برقة لتصبح مركزا اقتصاديا هاما في جنوبي البحر المتوسط. ولكي تكون الميناء الرئيسي لقورينا أو شحات والتي تبعد عنها نحو 20 كيلومترا وعلى شرق مدينة البيضاء 30كم، وهي حاليا ضمن التقسيم الإداري لشعبية الجبل الأخضر. ولد بها الجغرافي الإغريقي وعالم الرياضيات إراتوستينس. حاليا تقع على أنقاضها مدينة سوسة الحالية."
+    "The old port of Cyrene lies along the shore, its churches and theatre half in the company of the waves.",
+    "ميناء قورينا القديم يمتد على الساحل، وكنائسه ومسرحه في صحبة الأمواج."
    ],
    "g": [
     {
@@ -659,9 +703,10 @@
     }
    ],
    "h": [
-    "The ancient port of Cyrene, with columns at the water's edge and ruins under the waves.",
-    "ميناء قورينا القديم، أعمدة على حافة البحر وآثار تحت الأمواج."
+    "Columns at the water's edge",
+    "أعمدة على حافة الماء"
    ],
+   "own": 1,
    "c": [
     32.9019,
     21.9697
@@ -678,8 +723,8 @@
     "بطلميس"
    ],
    "d": [
-    "Ptolemais was one of the five cities that formed the Pentapolis of Cyrenaica, the others being Cyrene, Euesperides (later known as Berenice, now Benghazi), Tauchira/Teuchira (later Arsinoe, and now Tocra), and Apollonia (now Susa). Its ruins are at a small village in modern Libya called Tolmeita, after the ancient name.",
-    "بَطْلَمَيْس (الإغريقية: Πτολεμαΐς، نقحرة: 'پْتُولِمَيْس') مدينة تاريخية أنشئت القرن الثالث قبل الميلاد لتكون ميناءً بحريًا لمدينة برقة قرب المرج، وعُدّت في بعض الأوقات إحدى عواصم مقاطعة المدن الخمس الليبية. وتقع أطلال المدينة اليوم في بلدة طلميثة شرق ليبيا، التي اشتُق اسمها الحديث من الاسم القديم للمدينة."
+    "Broad streets, great cisterns and mosaics lie between the mountains and the sea, often with no one else in sight.",
+    "شوارع فسيحة وصهاريج عظيمة وفسيفساء بين الجبل والبحر، وكثيراً ما تكون فيها وحدك."
    ],
    "g": [
     {
@@ -707,6 +752,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    ],
+   "h": [
+    "A quiet city of the ancient Pentapolis",
+    "مدينة هادئة من المدن الخمس"
+   ],
+   "own": 1,
    "c": [
     32.7069,
     20.9529
@@ -723,8 +773,8 @@
     "خليج سرت"
    ],
    "d": [
-    "The Gulf of Sidra, also known as the Gulf of Sirte, is a body of water in the Mediterranean Sea on the northern coast of Libya, named after the oil port of Sidra or the city of Sirte. It was also historically known as the Great Sirte or Greater Syrtis.",
-    "خليج سرت وهو جزء من الشواطيء الجنوبية للبحر الأبيض المتوسط ويمتد بطول 800 كيلومتر من مدينة بنغازي شرقا حتّى مدينة مصراتة غربا، وتقع على شاطئه معظم موانئ تصدير النفط الليبي، والتي من أقدمها ميناء السدرة الذي يسمّى به الخليج أحيانا."
+    "A sweeping curve of Mediterranean coast runs for hundreds of kilometres, with long empty shores and wide skies.",
+    "قوس متوسطي هائل يمتد مئات الكيلومترات بشواطئ خالية طويلة وسماء رحبة."
    ],
    "g": [
     {
@@ -736,6 +786,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    ],
+   "h": [
+    "Where the desert meets the sea",
+    "حيث تلتقي الصحراء بالبحر"
+   ],
+   "own": 1,
    "c": [
     31.5,
     18
@@ -752,8 +807,8 @@
     "بركان واو الناموس"
    ],
    "d": [
-    "Waw an Namus is a volcano in Libya. Of either Pleistocene or Holocene age, it is located within the eastern Fezzan region. The origin of the volcanism there and at Al Haruj farther north is not clear. Radiometric dating has yielded an age of about 200,000 years, but other circumstantial evidence points to a formation of the volcano during Holocene or even historical times. Waw an Namus is characterized by a caldera surrounded by an apron of dark tephra, which has a notable colour contrast to the surrounding desert terrain of the Sahara.",
-    "جبل واو الناموس هو جبل بركاني في جنوب وسط ليبيا وجنوب الهروج. يبلغ ارتفاعه 575 متر، وتعتبر من أكثر مناطق العالم غرابه حيث هي عبارة على جبل بركاني وصفيح بركاني خامد ذا صخور بازلتية سوداء، به عدد كبير من البحيرات متعددة الألوان المنتشرة على سفحه مع النباتات كالقصب والخيزران والأشجار الموجودة قربها كالنخيل والآثل. وتمتد فوهة البركان الدائرية المنتشرة على مسافة تقدر بما بين 10 إلى 20 كيلومتر. وتوفر المنطقة موئلا ومحميات طبيعية لعدد من الطيور والحيوانات. زارت أول بعثة استكشافية فرنسية بقيادة الرحالة الفرنسي لوران ربيلي الموقع في العام 1918 إضافة لبعثات أخرى لاحقة."
+    "From the rim you see a crater of dark ash hiding reed-fringed pools in the middle of pale desert. Few sights on earth are so unexpected.",
+    "من حافته ترى فوهة من رماد داكن تخفي بركاً يحفها القصب وسط صحراء شاحبة. قلّ أن ترى على الأرض مشهداً مفاجئاً كهذا."
    ],
    "g": [
     {
@@ -790,9 +845,10 @@
     }
    ],
    "h": [
-    "A crater of black sand with coloured lakes in the middle of the Sahara.",
-    "فوهة من الرمل الأسود تتوسطها بحيرات ملوّنة في قلب الصحراء."
+    "A black volcano with coloured lakes",
+    "بركان أسود ببحيرات ملونة"
    ],
+   "own": 1,
    "c": [
     24.9175,
     17.7628
@@ -809,8 +865,8 @@
     "الجبل الأخضر"
    ],
    "d": [
-    "The Jebel Akhdar is a heavily forested, fertile upland area in northeastern Libya. It is located in the modern shabiyahs or districts of Derna, Jabal al Akhdar, and Marj.",
-    "الجبل الأخضر هو منطقة جبال مرتفعة مغطاة بالغابات في شمال شرق ليبيا، تمتاز بارتفاعها عن أغلب مناطق ليبيا ويتميز بارتفاع معدلات هطول الأمطار به، إضافة إلى توفر الأراضي الخصبة الصالحة للزراعة. من أبرز مدن وبلدات الجبل الأخضر البيضاء، المرج، درنة، القبة إضافة إلي مدينتي شحات وسوسة الأثرية وتبلغ مساحته 8,773 كم²، ويبلغ عدد سكان الجبل الأخضر بدون تقسيمات كمحافظات حوالي 601.112 نسمة عام 2006. يتميز الجبل الأخضر بتعدد أشكال الحياة البرية به، كما توجد به العديد من المحميات والمنتزهات الطبيعية منها منتزه وادي الكوف، كما تهطل الثلوج على مرتفعاته شتاء."
+    "Juniper forests, waterfalls and cool breezes reveal a Libya of orchards and honey that surprises every visitor.",
+    "غابات عرعر وشلالات ونسيم عليل تكشف ليبيا أخرى من البساتين والعسل تدهش كل زائر."
    ],
    "g": [
     {
@@ -846,6 +902,11 @@
      "lu": ""
     }
    ],
+   "h": [
+    "The Green Mountain",
+    "الجبل الأخضر"
+   ],
+   "own": 1,
    "c": [
     32.5977,
     21.4728
@@ -862,8 +923,8 @@
     "الجبل الغربي"
    ],
    "d": [
-    "The Nafusa Mountains (Nafusi: Adrar n Infusen) are a mountain range in the western Tripolitania region of northwestern Libya. It also includes the regions around the escarpment formed where the northern end of the Tripolitanian Plateau meets the Mediterranean coastal plain or the Jefara.",
-    "جبل نفوسة (أو الجبل الغربي) هي سلسلة جبال صخرية تقع في المنطقة الشمالية الغربية لليبيا، حيث تبدأ من جنوب شرق تونس وتجتاز الحدود حتى نالوت ويستمر وصولًا إلى غريان وتنتهي عند شرقي غريان وتستمر سلسلة الجبل بشكل متقطع حتى الخمس. ويبلغ ارتفاع أعلى قمة بالجبل 968 متر."
+    "Stone granaries, cave dwellings and hilltop views tell a proud mountain story a few hours from the capital.",
+    "مخازن حجرية وبيوت كهفية وإطلالات من القمم تروي حكاية جبل أبيّ على بعد ساعات من العاصمة."
    ],
    "g": [
     {
@@ -891,6 +952,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/2.0"
     }
    ],
+   "h": [
+    "Amazigh villages on the escarpment",
+    "قرى أمازيغية على الحافة الجبلية"
+   ],
+   "own": 1,
    "s": [
     "Nafusa Mountains",
     "الجبل الغربي"
@@ -903,8 +969,8 @@
     "المدينة القديمة بطرابلس"
    ],
    "d": [
-    "Tripoli, historically known as Tripoli-of-the-West, is the capital and largest city of Libya, with a population of about 3.246 million people in 2021. It is located in the northwest of Libya on the edge of the desert, on a point of rocky land projecting into the Mediterranean Sea and forming a bay. It includes the port of Tripoli and the country's largest commercial and manufacturing center. It is also the site of the University of Tripoli. Tripoli was founded in the 7th century BC by the Phoenicians, who gave it the Libyco-Berber name Oyat, before passing into the hands of the Greek rulers of Cyrenaica as Oea.",
-    "طَرَابُلُس أو طَرَابُلُس الغَرْب: عاصمة دولة ليبيا، وأكبر مدنها. وهي في شَمال غرب البلاد، عند رأسٍ صخري مطل على البحر الأبيض المتوسط مقابل الرأس الجَنوبي لجزيرة صِقِلِّية. يحدها شرقًا: تاجوراء، وغربًا: جنزور، وجنوبًا: سهل الجفارة، وشَمالًا: والبحر الأبيض المتوسط. ويتوسط مركز المدينة ميدان الشهداء والسراي الحمراء. توصف مدينة طرابلس بـ«عروس البحر المتوسط» لجمال بساتينها ومبانيها البيضاء. وسميت طرابلس باسم «طرابلس الغرب» لتمييزها عن «طرابلس الشام» الواقعة شمال لبنان."
+    "Wander copper souks and whitewashed lanes to the arch of Marcus Aurelius, still standing after eighteen centuries.",
+    "تجول في سوق النحاس والأزقة البيضاء حتى قوس ماركوس أوريليوس القائم منذ ثمانية عشر قرناً."
    ],
    "g": [
     {
@@ -941,9 +1007,10 @@
     }
    ],
    "h": [
-    "The Red Castle, the Arch of Marcus Aurelius and craftsmen's souks side by side.",
-    "السرايا الحمراء وقوس ماركوس أوريليوس وأسواق الحرفيين متجاورة."
+    "Old gates, new coffee, Roman arch",
+    "أبواب عتيقة وقهوة وقوس روماني"
    ],
+   "own": 1,
    "c": [
     32.8875,
     13.1875
@@ -960,8 +1027,8 @@
     "بنغازي"
    ],
    "d": [
-    "Benghazi is the second-largest city in Libya as well as the largest city in Cyrenaica, with an estimated population of 859,000 in 2023. Located on the Gulf of Sidra in the Mediterranean, Benghazi is also a major seaport. A Greek colony named Euesperides had existed in the area from around 525 BC. In the 3rd century BC, it was relocated and refounded as the Ptolemaic city of Berenice. Berenice prospered under the Romans, and after the 3rd century AD it superseded Cyrene and Barca as the centre of Cyrenaica.",
-    "بَنغازي ثاني أكبر مدينة في ليبيا. حسب دستور استقلال ليبيا العام 1951. تبعد عن العاصمة طرابلس حوالي 970 كيلو متر، تطل على ساحل البحر المتوسط. وتخطيط المدينة شعاعي مركزه بحيرة بنغازي في وسط المدينة. وتضم بنغازي الكبرى مدنًا وبلدات في جنوبها مثل قمينس، سلوق، الأبيار وتوكرة إضافة لكونها إحدى (شعبيات ليبيا سابقًا) والمدينة هي عاصمتها. في المملكة الليبية، (جنبًا إلى جنب مع العاصمة طرابلس) فضلًا عن كونها أكبر مدينة في الشرق الليبي استمرت بنغازي بكونها مقرًا لمؤسسات ومنظمات ترتبط عادة بتواجدها بالمدينة الثانية بعد العاصمة طرابلس، مثل برلمان البلاد، والمكتبة الوطنية، ومقر شركة الطيران الوطنية."
+    "Seafront promenades, lively markets and the doorway to the Greek ruins and green hills of Cyrenaica.",
+    "كورنيش على البحر وأسواق نابضة وبوابة إلى آثار الإغريق وتلال برقة الخضراء."
    ],
    "g": [
     {
@@ -997,6 +1064,11 @@
      "lu": ""
     }
    ],
+   "h": [
+    "The city of the east",
+    "مدينة الشرق"
+   ],
+   "own": 1,
    "c": [
     32.1167,
     20.0667
@@ -1013,8 +1085,8 @@
     "غات"
    ],
    "d": [
-    "Ghat is the capital of the Ghat District in the Fezzan region of southwestern Libya, located just east of the Algerian border.",
-    "غات أو باسمها الأمازيغي الأصلي أغات هي مدينة أمازيغية ليبية تقع في صحراء الليبية الغربية على مشارف الحدود الليبية الجزائرية وتتبع المدينة بلدية غات وهي عاصمتها وبها مطار للرحلات الداخلية. سكان المدينة من الطوارق، وهم أمازيغ الصحراء الكبرى ويتكلمون اللغة الأمازيغية التي هي لغة ليبيا الأصلية ويعرفون الكتابة الليبية القديمة، وفيهم أقليات تتحدث لهجات ليبية عربية مخلوطة بالأمازيغية لغة أجدادهم، وقليل منهم يتحدثون بلغة الهوسا الزنجية الوافدة من خارج ليبيا."
+    "An old quarter of earthen lanes under a hilltop fort, and the starting point for journeys into the Acacus.",
+    "حي عتيق بأزقة طينية تحت حصن على التل، ومنه تنطلق الرحلات إلى أكاكوس."
    ],
    "g": [
     {
@@ -1050,6 +1122,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
     }
    ],
+   "h": [
+    "A Tuareg town beneath the mountains",
+    "بلدة طارقية تحت الجبال"
+   ],
+   "own": 1,
    "c": [
     24.9594,
     10.1758

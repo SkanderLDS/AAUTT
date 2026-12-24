@@ -1,28 +1,28 @@
 {
  "intro": {
   "cul": [
-   "The stone terraces of Battir, the Palestinian Museum and the village of Sebastia.",
-   "مدرجات بتير الحجرية والمتحف الفلسطيني وبلدة سبسطية."
+   "Terraces, crafts and a warm table in every village.",
+   "مدرجات وحرف ومائدة كريمة في كل قرية."
   ],
   "rel": [
-   "Jerusalem, Bethlehem and Hebron hold places sacred to Muslims, Christians and Jews.",
-   "القدس وبيت لحم والخليل تضم أماكن مقدسة لدى المسلمين والمسيحيين واليهود."
+   "Holy places that billions hold in their hearts.",
+   "أماكن مقدسة يحملها المليارات في قلوبهم."
   ],
   "arc": [
-   "Ancient Jericho, the mosaics of Hisham's Palace and the hill of Herodium.",
-   "أريحا القديمة وفسيفساء قصر هشام وتلة هيروديون."
+   "Some of the oldest ground people have ever lived on.",
+   "من أقدم ما سكنه الإنسان من أرض."
   ],
   "des": [
-   "Cliffside monasteries in the wilderness east of Jerusalem.",
-   "أديرة معلّقة على الصخور في البرية شرق القدس."
+   "Monasteries clinging to golden canyons.",
+   "أديرة معلقة في أودية ذهبية."
   ],
   "nat": [
-   "Springs and canyons of Wadi Qelt, the Gaza wetland and Mount Gerizim.",
-   "ينابيع وادي القلط وأراضي وادي غزة الرطبة وجبل جرزيم."
+   "Springs, gorges and summits full of meaning.",
+   "ينابيع وأودية وقمم مفعمة بالمعاني."
   ],
   "urb": [
-   "The old cities of Nablus, Bethlehem and Hebron.",
-   "البلدات القديمة في نابلس وبيت لحم والخليل."
+   "Soap, sweets, glass and generous welcomes.",
+   "صابون وحلوى وزجاج وترحيب كريم."
   ]
  },
  "sites": [
@@ -33,8 +33,8 @@
     "مدرجات بتير"
    ],
    "d": [
-    "Battir is a Palestinian village in the Bethlehem Governorate of the State of Palestine, in the West Bank, 6.4 km west of Bethlehem, and southwest of Jerusalem. In 2017, the village had a population of 4,696. Battir has long history that dates back to ancient times. Within its area is an archaeological site containing the remains of Beitar, an ancient Jewish village and the last stronghold of the Bar Kokhba revolt against the Roman Empire. The village is particularly known for its ancient terraces and an irrigation system that dates back to the Roman period.",
-    "بتّير هي بلدة ريفية فلسطينية من قرى الريف الغربي لمحافظة بيت لحم، تمتاز بطبيعتها وبساتين الخضار التقليدية، كما أنها تشتهر بالباذنجان البتيري."
+    "Stone terraces step down a green valley fed by ancient springs, where village families still share the water by turns.",
+    "مدرجات حجرية تنحدر في وادٍ أخضر ترويه ينابيع عتيقة وما زالت عائلات القرية تتقاسم ماءها بالدور."
    ],
    "g": [
     {
@@ -71,9 +71,10 @@
     }
    ],
    "h": [
-    "Stone terraces still watered by an ancient spring system.",
-    "مدرجات حجرية ما زالت تُروى بنظام ينابيع قديم."
+    "Gardens watered the way they were in Roman times",
+    "بساتين تُسقى كما في زمن الرومان"
    ],
+   "own": 1,
    "c": [
     31.7247,
     35.1367
@@ -90,8 +91,8 @@
     "المتحف الفلسطيني"
    ],
    "d": [
-    "The Palestinian Museum is a museum in Birzeit, in the West Bank, Palestine, that was inaugurated on 18 May 2016. It is a flagship project of the Welfare Association (Taawon), a non-profit organization for developing humanitarian projects in Palestine. Representing the history and aspirations of the Palestinian people, the museum aims to discuss the past, present, and future of Palestine. The museum building is located 25 km north of Jerusalem. The inaugural exhibition, \"Jerusalem Lives\", was opened on 26 August 2017.",
-    "المتحف الفلسطيني هو مؤسسة ثقافية مستقلة، مكّرسة لتعزيز ثقافة فلسطينية منفتحة ودينامية على المستويين المحلي والدولي، يقدّم المتحف ويساهم في إنتاج روايات عن تاريخ فلسطين وثقافتها ومجتمعها بمنظورٍ جديد، كما يوفّر بيئة حاضنة للمشاريع الإبداعية والبرامج التعليمية والأبحاث المبتكرة، وهو أحد أهم المشاريع الثقافية المعاصرة في فلسطين، الذي أنشئ بمبادرة من مؤسسة التعاون."
+    "Terraced gardens and striking architecture frame exhibitions on Palestinian art, memory and daily life.",
+    "حدائق مدرجة وعمارة لافتة تحتضن معارض عن الفن والذاكرة والحياة اليومية الفلسطينية."
    ],
    "g": [
     {
@@ -103,6 +104,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    ],
+   "h": [
+    "A contemporary window on a long story",
+    "نافذة معاصرة على حكاية طويلة"
+   ],
+   "own": 1,
    "c": [
     31.963,
     35.1835
@@ -119,8 +125,8 @@
     "سبسطية"
    ],
    "d": [
-    "Sebastia is a Palestinian village of about 3,205 inhabitants, located in the Nablus Governorate of the State of Palestine, some 12 kilometers northwest of the city of Nablus. Sebastia is believed to be one of the oldest continuously inhabited places in the West Bank. In the 9th century BCE, it was known as Samaria, and served as the capital city of the northern Kingdom of Israel until it was destroyed by the Neo-Assyrian Empire around 720 BCE. It became an administrative center under Assyrian, Babylonian and Persian rule.",
-    "سبسطية هي بلدة فلسطينية تقع في محافظة نابلس على بُعد 12 كم شمال غرب مدينة نابلس. كما تُعتبر البلدة ذات تاريخ عريق وحضارة زاهرة امتدت لأكثر من 3000 عام، تخللها العديد من الأحداث والوقائع التاريخية الهامة لفلسطين وللمنطقة بشكل عام وأطلق عليها المؤرخون لقب عاصمة الرومان في فلسطين."
+    "Roman columns, a theatre and ancient royal ruins crown a hill beside a welcoming village.",
+    "أعمدة رومانية ومسرح وآثار ملكية عتيقة تتوج تلة إلى جوار قرية مضيافة."
    ],
    "g": [
     {
@@ -148,6 +154,11 @@
      "lu": "https://creativecommons.org/licenses/by/3.0"
     }
    ],
+   "h": [
+    "Layer upon layer of history among olive trees",
+    "طبقات من التاريخ بين الزيتون"
+   ],
+   "own": 1,
    "c": [
     32.2767,
     35.1958
@@ -164,8 +175,8 @@
     "المسجد الأقصى وقبة الصخرة، القدس"
    ],
    "d": [
-    "The Dome of the Rock is an octagonal Islamic shrine at the center of the Al-Aqsa mosque compound on the Temple Mount in the Old City of Jerusalem. It is the world's oldest surviving work of Islamic architecture, the earliest archaeologically-attested religious structure to be built by a Muslim ruler and contains the earliest inscriptions proclaiming Islam and the prophet Muhammad. Its initial construction was undertaken by the Umayyad Caliphate on the orders of Abd al-Malik during the Second Fitna in 691–692 CE, and it has been built on top of the Foundation Stone (or Noble Rock).",
-    "مصلى قبة الصخرة أحد أجزاء المسجد الأقصى «فالمسجد الأقصى هو كل ما داخل سور الأقصى»، وهو جزء من أحد أهم المساجد الإسلامية في مدينة القدس وفلسطين والعالم الإسلامي، ومن أجمل الأبنية في العالم، إذ تُعتبر قبّته من أهم وأبرز المعالم المعمارية الإسلامية، كما ويُعتبر أقدم بناء إسلامي بقي مُحافظا على شكله وزخرفته. بنى هذا المسجد والقبّة الخليفة عبد الملك بن مروان، حيث بدأ في بنائها عام 66هـ الموافق 685م، وانتهى منها عام 72هـ الموافق 691م، وأشرف على بنائها المهندسان رجاء بن حيوة الكندي، وهو من التابعين المعروفين، ويزيد بن سلام مولى عبد الملك بن مروان."
+    "Blue tilework and a shining dome rise above the wide stone courts of one of Islam's holiest sanctuaries, a sight that stays for life.",
+    "قاشاني أزرق وقبة لامعة تعلو ساحات حجرية رحبة في أحد أقدس مقدسات المسلمين، مشهد يلازمك العمر."
    ],
    "g": [
     {
@@ -202,9 +213,10 @@
     }
    ],
    "h": [
-    "The first qibla of Islam; the golden dome was completed around 691.",
-    "أولى القبلتين وثالث الحرمين الشريفين، واكتملت قبته الذهبية نحو سنة 691م."
+    "The golden dome that every eye remembers",
+    "القبة الذهبية التي لا تنساها العين"
    ],
+   "own": 1,
    "c": [
     31.778,
     35.2354
@@ -212,16 +224,7 @@
    "s": [
     "Dome of the Rock",
     "قبة الصخرة"
-   ],
-   "v": {
-    "src": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/ff/Jerusalem%2C_Palestine_%28video_by_Neollene_Films%29_-_Dec_11%2C_2017.webm/Jerusalem%2C_Palestine_%28video_by_Neollene_Films%29_-_Dec_11%2C_2017.webm.480p.vp9.webm",
-    "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Jerusalem%2C_Palestine_%28video_by_Neollene_Films%29_-_Dec_11%2C_2017.webm/960px-Jerusalem%2C_Palestine_%28video_by_Neollene_Films%29_-_Dec_11%2C_2017.webm.jpg",
-    "d": 60,
-    "f": "Jerusalem, Palestine (video by Neollene Films) - Dec 11, 2017.webm",
-    "a": "Neollene Films",
-    "l": "CC BY 3.0",
-    "lu": "https://creativecommons.org/licenses/by/3.0"
-   }
+   ]
   },
   {
    "k": "rel",
@@ -230,8 +233,8 @@
     "كنيسة المهد، بيت لحم"
    ],
    "d": [
-    "The Church of the Nativity, or Basilica of the Nativity, is a basilica located in Bethlehem, West Bank, Palestine. The grotto holds a prominent religious significance to Christians of various denominations as the birthplace of Jesus. The grotto is the oldest site continuously used as a place of worship in Christianity, and the basilica is the oldest major church in the Holy Land. The church was originally commissioned by Constantine the Great a short time after his mother Helena's visit to Jerusalem and Bethlehem in 325–326, on the site that was traditionally considered to be the birthplace of Jesus.",
-    "كنيسة المهد هي الكنيسة التي ولد يسوع المسيح في موقعها، وهي تقع في بيت لحم جنوب الضفة الغربية على بعد أربعة كيلومترات من قصر مؤتمرات بيت لحم. بناها الإمبراطور قسطنطين عام 335. تعتبر كنيسة المهد من أقدم كنائس فلسطين والعالم والأهم من هذا حقيقة أنَّ الطقوس الدينية تقام بانتظام حتّى الآن منذ مطلع القرن السادس الميلادي حين شيّد الإمبراطور الروماني يوستنيان الكنيسة بشكلها الحالي. كانت كنيسة المهد هي الأولى بين الكنائس الثلاث التي بناها الإمبراطور قسطنطين في مطلع القرن الرابع الميلادي حين أصبحت المسيحية ديانة الدولة الرسمية وكان ذلك استجابة لطلب الأسقف ماكاريوس في المجمع المسكوني الأول في نيقيه عام 325 للميلاد."
+    "A tiny doorway leads into an ancient basilica and down to the grotto honoured as the birthplace of Jesus.",
+    "باب صغير يقود إلى كنيسة عتيقة ثم نزولاً إلى المغارة المكرَّمة مهداً للسيد المسيح."
    ],
    "g": [
     {
@@ -268,9 +271,10 @@
     }
    ],
    "h": [
-    "Built over the grotto where Christians believe Jesus was born.",
-    "شُيدت فوق المغارة التي يؤمن المسيحيون بأن المسيح وُلد فيها."
+    "Bow your head to enter",
+    "احنِ رأسك لتدخل"
    ],
+   "own": 1,
    "c": [
     31.7043,
     35.2076
@@ -287,8 +291,8 @@
     "كنيسة القيامة، القدس"
    ],
    "d": [
-    "The Church of the Holy Sepulchre, also known as the Church of the Resurrection, is a fourth-century church in the Christian Quarter of the Old City of Jerusalem. The church is simultaneously the seat of the Armenian Patriarchate of Jerusalem, the Greek Orthodox Patriarchate of Jerusalem, and the Catholic Latin Patriarchate of Jerusalem. It is the holiest site in Christianity, and it has been an important pilgrimage site for Christians since the fourth century.",
-    "كنيسة القيامة أو كنيسة القبر المقدس أو بازيليك القبر المقدس هي كنيسة بحارة النصارى في أسوار البلدة القديمة في القدس. بنيت الكنيسة فوق جلجثة أو الجلجثة، وهي مكان الصخرة التي يعتقد أن يسوع صلب عليها. تعتبر من أقدس الكنائس المسيحية، وأكثرها أهمية في العالم المسيحي، وتحتوي الكنيسة وفق المعتقدات المسيحية على المكان الذي دفن فيه يسوع واسمه القبر المقدس. استخدام موقعها سابقا مقبرة يهودية ومعبد وثني. بنيت الكنيسة في القرن الرابع في حكم قسطنطين العظيم وبقيت حتى دمرها الحاكم بأمر الله في 1009، أعيد بناؤها لاحقا مع إضافات من الإمبراطور قسطنطين التاسع والصليبيين وأصبح المبنى الحالي أكبر عن المبنى الأصلي."
+    "Candlelight, incense and chant fill chapels that pilgrims have crossed the world to reach since the fourth century.",
+    "ضوء الشموع والبخور والترانيم تملأ كنائس يقصدها الحجاج من أقاصي الأرض منذ القرن الرابع."
    ],
    "g": [
     {
@@ -325,9 +329,10 @@
     }
    ],
    "h": [
-    "The holiest church of Christian pilgrimage.",
-    "أقدس كنائس الحج المسيحي."
+    "The heart of Christian pilgrimage",
+    "قلب الحج المسيحي"
    ],
+   "own": 1,
    "c": [
     31.7783,
     35.2297
@@ -344,8 +349,8 @@
     "المسجد الإبراهيمي"
    ],
    "d": [
-    "The Cave of the Patriarchs or Tomb of the Patriarchs, known to Jews by its Biblical name Cave of Machpelah and to Muslims as the Ibrahami Mosque, or Sanctuary of Ibrahim, is a series of caves situated in the heart of the Old City of Hebron in the West Bank, 30 kilometres (19 mi) south of Jerusalem. According to the Abrahamic religions, the cave and adjoining field were purchased by Abraham as a burial plot. The site is considered a holy place in Judaism, Christianity, and Islam.",
-    "المسجد الإبراهيميّ، أو الحرم الإبراهيميّ الشريف، وهو عند اليهود باسم كهف البطاركة أو مغارة المكفيلة (العبرية: מערת המכפלה)، يُعتبر أقدم بناء مُقدّس مُستخدم حتى اليوم دون انقطاع تقريباً، وهو رابع الأماكن المُقدّسة عند المسلمين، وثاني الأماكن المقدّسة عند اليهود بعد جبل الهيكل. جاءت قُدسيته كونه بُني فوق مغارة مدفونٌ فيه كلٌّ من النبي إبراهيم وزوجته سارة، وولدهما إسحاق وولده يعقوب وزوجتيهما رفقة وليئة، كما يُوجد بعض الروايات تذكر أن يوسف وآدم وسام ونوح مدفونون هناك أيضاً."
+    "Behind massive ancient walls lie the tombs honoured by Muslims, Jews and Christians as those of Abraham's family.",
+    "خلف أسوار عتيقة ضخمة أضرحة يجلّها المسلمون واليهود والمسيحيون لآل إبراهيم."
    ],
    "g": [
     {
@@ -381,6 +386,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
     }
    ],
+   "h": [
+    "The sanctuary of Abraham in Hebron",
+    "مقام إبراهيم في الخليل"
+   ],
+   "own": 1,
    "c": [
     31.5247,
     35.1107
@@ -397,8 +407,8 @@
     "قصر هشام، أريحا"
    ],
    "d": [
-    "Hisham's Palace, also known as Khirbat al-Mafjar, is an important early Islamic archaeological site in the city of Jericho, in the West Bank in Palestine. Built by the Umayyad dynasty in the first half of the 8th century, it is one of the so-called Umayyad desert castles. It is located 3 kilometres (2 mi) north of Jericho's city center, in an area governed by the Palestinian National Authority (PNA). The palace was used until the 11th century, and it may have been destroyed by an earthquake in 1033.",
-    "قصر هشام ويعرف باسم خربة المفجر، هو موقع أثري إسلامي يقع في فلسطين على بعد 5 كيلومتر إلى الشمال من مدينة أريحا في الضفة الغربية، ويعتبر من أهم المعالم السياحية في فلسطين. شُيد في عهد الدولة الأموية في النصف الأول من القرن الثامن، على يد الخليفة الأموي هشام بن عبد الملك والوليد بن يزيد، وكان مقرًا للدولة، فمن المعروف أن السلالة الأموية الإسلامية قد حكمت إمبراطورية تمتد من الهند إلى فرنسا، وكما هو الحال مع معظم الخلفاء المسلمين فضّل الخليفة هشام بن عبد الملك حرية الصحراء على حياة المدينة في العاصمة دمشق."
+    "One of the largest floor mosaics of the region, and the beloved tree of life, shine in an Umayyad palace.",
+    "من أكبر أرضيات الفسيفساء في المنطقة، وشجرة الحياة الشهيرة، تتألق في قصر أموي."
    ],
    "g": [
     {
@@ -435,9 +445,10 @@
     }
    ],
    "h": [
-    "An Umayyad palace with the celebrated Tree of Life mosaic.",
-    "قصر أموي بفسيفساء «شجرة الحياة» الشهيرة."
+    "A carpet made of stone",
+    "سجادة من حجر"
    ],
+   "own": 1,
    "c": [
     31.8825,
     35.4597
@@ -454,8 +465,8 @@
     "تل السلطان"
    ],
    "d": [
-    "Tell es-Sultan, also known as Tel Jericho or Ancient Jericho, is an archaeological site and a UNESCO World Heritage Site (since 2023) in Palestine, in the city of Jericho, consisting of the remains of the oldest fortified city in the world. The site is managed as a National Archaeological Park by the Palestinian Ministry of Tourism and Antiquities/Department of Antiquities and Cultural Heritage (MoTA–DACH), which oversees on-site conservation in continued partnership with the Sapienza University of Rome archaeological expedition.",
-    "تل السطان يعرف أيضاً بِتل أريحا، أو بأريحا القديمة. هو أحد المواقع الاثرية التاريخية الموجودة في مدينة أريحا في فلسطين، ويتبع لمنظمة اليونسكو العالمية. في سهل وادي الأردن، على بعد عشرة كيلومترات شمال البحر الميت. على عمق 250 مترا تحت سطح البحر يعتبر أخفض بقعة على وجه الأرض. يمثل أقدم مدينة مأهولة في العالم. يرتفع 21 متراً عن مستوى الأرض المحيطة به، وتصل مساحته إلى حوالي 5 هكتارات. ويقع بالقرب من نبع عين السلطان، وهو نبع ماء فوار على مدار العام، في وسط منطقة زراعية خصبة ذات تربة طمية ومناخ شبه استوائي حار صيفاً ومعتدل شتاءً."
+    "This mound in Jericho holds a stone tower raised some ten thousand years ago.",
+    "يضم هذا التل في أريحا برجاً حجرياً شُيّد قبل نحو عشرة آلاف عام."
    ],
    "g": [
     {
@@ -491,6 +502,11 @@
      "lu": ""
     }
    ],
+   "h": [
+    "Stand where one of the first towns began",
+    "قف حيث بدأت إحدى أولى المدن"
+   ],
+   "own": 1,
    "c": [
     31.8711,
     35.4439
@@ -507,8 +523,8 @@
     "جبل الفريديس"
    ],
    "d": [
-    "The Herodeion, in Latin: Herodium, in Modern Hebrew: הרודיון Herodion, known in Arabic as Jabal al-Fureidis is a fortified desert palace built by Herod the Great, king of Judaea, in the first century BCE. The complex stands atop a hill in the Judaean Desert, approximately 12 kilometres (7.5 mi) south of Jerusalem and 5 kilometres (3.1 mi) southeast of Bethlehem, between Beit Ta'mir, Za'atara to the east and Jannatah, Tekoa and Nokdim to the west. The site is located at an elevation of 758 meters (2,487 ft) above sea level.",
-    "هيروديون أو جبل فريديس أو جبل الإفرنج (اليونانية: Ἡρώδειον) (العبرية: הרודיון) هي قلعة وبلدة قديمة في الضفة الغربية تقع على مرتفع صناعي مخروطي الشكل كالبركان، قطره 100 م. يبلغ ارتفاع جبل الفريديس 758 مترًا (2,487 قدمًا) فوق مستوى سطح البحر. وهو يشرف على مدينة القدس، ومنطقة الأغوار وما حولها، أقامه هيرودوس الكبير خلال الفترة (72 – 4 ق.م)، أواخر القرن الأول قبل الميلاد، وجعله حصناً منيعاً محاطاً بخندق يملئه الماء، ووراء الخندق سور مستدير حول المنطقة، وقد بني بالحجارة الضخمة، وأقيمت فيه أبراج للمراقبة، وبنى حوله مدينة أطلق عليها اسم (هيروديا)، وزينها بعدد من الحدائق وبرك السباحة."
+    "Climb the cone-shaped mountain to find halls and tunnels, with the desert and Bethlehem spread around you.",
+    "اصعد الجبل المخروطي لتجد القاعات والأنفاق، والصحراء وبيت لحم من حولك."
    ],
    "g": [
     {
@@ -544,6 +560,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/2.0"
     }
    ],
+   "h": [
+    "A palace hidden inside a hill",
+    "قصر مخبأ في جوف تلة"
+   ],
+   "own": 1,
    "c": [
     31.6658,
     35.2414
@@ -560,8 +581,8 @@
     "دير مار سابا"
    ],
    "d": [
-    "The Holy Lavra of Saint Sabbas, known in Arabic and Syriac as Mar Saba and historically as the Great Laura of Saint Sabas, is a Greek Orthodox Christian monastery overlooking the Kidron Valley in the Bethlehem Governorate of Palestine in the West Bank, at a point halfway between Bethlehem and the Dead Sea. The monks of Mar Saba and those of subsidiary houses are known as Sabaites. Mar Saba is considered one of the world's oldest (almost) continuously inhabited monasteries, and it maintains many of its ancient traditions.",
-    "دير مار سابا (باليونانية: Λαύρα Σάββα τοῦ Ἡγιασμένου) هو دير للروم الأرثوذكس يطل على وادي الجوز (القدرون) في بلدة العبيدية (عرب ابن عبيد) شرقي بيت لحم في فلسطين. تم بناؤه بين عامي (478 - 484)، على يد الراهب سابا بمشاركة 5000 راهب، وهو بهذا يُعتبر واحد من أقدم الأديرة المأهولة في العالم."
+    "Blue domes and ochre walls have sheltered monks above the Kidron gorge since the fifth century.",
+    "قباب زرقاء وجدران بلون الصحراء تؤوي الرهبان فوق وادي قدرون منذ القرن الخامس."
    ],
    "g": [
     {
@@ -598,9 +619,10 @@
     }
    ],
    "h": [
-    "A monastery clinging to a desert gorge since the 5th century.",
-    "دير معلق على وادٍ صحراوي منذ القرن الخامس."
+    "A monastery clinging to a canyon wall",
+    "دير يتعلق بجدار الوادي"
    ],
+   "own": 1,
    "c": [
     31.705,
     35.3311
@@ -617,8 +639,8 @@
     "دير قرنطل"
    ],
    "d": [
-    "The Monastery of the Temptation is a Greek Orthodox monastery located in Jericho, Palestine. It was built on the slopes of the Mount of Temptation 350 meters above sea level, situated along a cliff overlooking the city of Jericho and the Jordan Valley. Its most ancient structures date back to the 6th century, having been built above the cave traditionally said to be that where Jesus spent forty days and forty nights fasting and meditating while he was tempted by Satan.",
-    "دير قرنطل (اليونانية: Μοναστήρι του Πειρασμού) هو دير أرثوذكسي يوناني يقع في أريحا، فلسطين، تم بناؤه على سفوح جبل الأربعين على ارتفاع 350 متر فوق مستوى سطح البحر، ويقع على طول جرف يطل على مدينة أريحا ووادي الأردن. يعمل حاليا كمنطقة جذب سياحي وأرضه خاضعة للسلطة الوطنية الفلسطينية بالكامل، على الرغم من أن الدير يمتلك وتديره الكنيسة الأرثوذكسية اليونانية في القدس."
+    "Ride or climb to cells carved in the rock and gaze across the oasis to the Jordan Valley.",
+    "اصعد إلى صوامع منحوتة في الصخر وتأمل الواحة وغور الأردن."
    ],
    "g": [
     {
@@ -654,6 +676,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    ],
+   "h": [
+    "A balcony in the cliffs above Jericho",
+    "شرفة في الجرف فوق أريحا"
+   ],
+   "own": 1,
    "c": [
     31.8747,
     35.4322
@@ -670,8 +697,8 @@
     "برية الخليل"
    ],
    "d": [
-    "The Judaean Desert or Judean Desert is a desert in the West Bank and Israel that stretches east of the ridge of the Judaean Mountains and in their rain shadow, so east of Jerusalem, and descends to the Dead Sea. According to the Hebrew Bible, David took shelter there while fleeing from King Saul. The Hasmonean rulers of Judaea, and their successor, Herod the Great, built several monumental fortresses in the region, including Herodium, Hyrcania, and Masada.",
-    "برية الخليل أو برّ الخليل، (بالعبرية: מִדְבַּר יְהוּדָה) مدبار يهودا) هي صحراء تمتد من شرق القدس وتنحدر إلى البحر الميت، تمتدّ من الشمال الشرقي في النقب إلى شرق القدس، وتتميّز بمطلات طبيعية مع جروف وتنتهي بجرف شديد الانحدار إلى البحر الميت وغور الأردن. تعتبر برية الخليل موئلًا للعديد من الحيوانات مثل الوعل الفلسطيني، وتجري فيها الكثير من الوديان من الشمال الشرقي إلى الجنوب الشرقي، يصل عمقها من 1200 قدم في الغرب إلى 600 قدم في الشرق. برية الخليل هي منطقة ذات بنية مورفولوجية خاصة على طول شرق جبال الخليل."
+    "Folded slopes and deep ravines east of Jerusalem glow at sunrise, a landscape of hermits and prophets.",
+    "سفوح متموجة وأودية عميقة شرق القدس تتوهج عند الشروق، أرض النساك والأنبياء."
    ],
    "g": [
     {
@@ -707,6 +734,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    ],
+   "h": [
+    "Golden hills of silence",
+    "تلال ذهبية من السكون"
+   ],
+   "own": 1,
    "c": [
     31.7,
     35.3
@@ -723,8 +755,8 @@
     "وادي القلط"
    ],
    "d": [
-    "Wadi Qelt, in Hebrew Nahal Prat, formerly Naḥal Faran (Pharan brook), is a valley, riverine gulch or stream in the West Bank, originating near Jerusalem and running into the Jordan River near Jericho, shortly before it flows into the Dead Sea. Wadi Qelt is currently the generic name used for the entire stream, but in Arabic each sections has its own name: the upper course is called Wadi Fara, the middle one - Wadi Fawar, and just the lower - Wadi Qelt. The wadi attracts with a number of natural, biblical, and archaeological highlights: a well preserved natural environment with a rich wild bird population.",
-    "وادي القلط هو انحدار طبيعي بين الهضاب المجاورة، وهو مكون من جدران صخرية عالية تمتد لمسافة 45 كيلو متر بين أريحا والقدس، الطريق الضيقة والوعرة التي تمتد بمحاذاة الوادي كانت في يوم من الأيام الطريق الرئيسي لمدينة أريحا ولكنها تستعمل الآن من قبل السياح الزائرين لدير القديس جورج."
+    "Follow springs and old aqueducts past a cliffside monastery on a rewarding walk to Jericho.",
+    "اتبع الينابيع والقنوات القديمة قرب دير معلق في مسير ممتع إلى أريحا."
    ],
    "g": [
     {
@@ -761,9 +793,10 @@
     }
    ],
    "h": [
-    "A spring-fed canyon walk to the Monastery of Saint George.",
-    "مسير في واد ترويه الينابيع إلى دير القديس جورج."
+    "A green thread through dry mountains",
+    "خيط أخضر في جبال قاحلة"
    ],
+   "own": 1,
    "c": [
     31.8443,
     35.4143
@@ -780,8 +813,8 @@
     "نهر الأردن"
    ],
    "d": [
-    "The Jordan River or River Jordan, also known as Nahr Al-Sharieat, is a 251-kilometre-long (156 mi) endorheic river in the Levant that flows roughly north to south through the Sea of Galilee and drains to the Dead Sea. The river passes by or through Jordan, Syria, Israel, and Palestine. Both Jordan and the West Bank derive their names in relation to the river. The river holds major significance in Islam, Judaism, and Christianity. According to the Bible, the Israelites crossed it into the Promised Land and Jesus of Nazareth was baptized by John the Baptist in it.",
-    "نهر الأردن هو نهر في بلاد الشام وهو أحد أهم الأنهار العربية المشتركة في منطقة الشرق الأوسط، يبلغ طوله حوالي 251 كم وطول سهله حوالي 360 كم ويتكون عند التقاء ثلاثة روافد هي نهر بانياس القادم من سوريا ونهر اللدان القادم من شمالي إسرائيل ونهر الحاصباني القادم من لبنان والتي تشكل مجتمعة نهر الأردن العلوي. يمر نهر الأردن العلوي في بحيرة الحولة في فلسطين ثم يصب في بحيرة طبرية وعند خروجه من بحيرة طبرية يكون نهر الأردن السفلي ويصب فيه أيضا روافد نهر اليرموك ونهر الزرقاء ووادي كفرنجة وجالوت، إلى أن يصب في مياه البحر الميت."
+    "Pilgrims come in white to stand in the river of the baptism.",
+    "يأتي الحجاج بثيابهم البيضاء ليقفوا في نهر المعمودية."
    ],
    "g": [
     {
@@ -817,6 +850,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/2.0"
     }
    ],
+   "h": [
+    "Water known to the whole world",
+    "ماء يعرفه العالم كله"
+   ],
+   "own": 1,
    "c": [
     33.1875,
     35.6194
@@ -833,8 +871,8 @@
     "جبل جرزيم"
    ],
    "d": [
-    "Mount Gerizim is one of two mountains near the Palestinian city of Nablus and the biblical city of Shechem, located in the north of Palestine's West Bank. It forms the southern side of the valley in which Nablus is situated, the northern side being formed by Mount Ebal. The mountain is one of the highest peaks in the West Bank and rises to 881 m (2,890 ft) above sea level, 70 m (230 ft) lower than Mount Ebal. The mountain is particularly steep on the northern side, is sparsely covered at the top with shrubbery, and lower down there is a spring with a high yield of fresh water.",
-    "جرزيم (بالعبرية السامرية: ࠄࠟࠓࠬࠂࠟࠓࠩࠉࠆࠝࠉࠌࠬ - آرْغَارِيزِمْ) جبل يقع جنوبي مدينة نابلس في فلسطين ويرتفع 881 متراً عن سطح البحر، ويطلق عليه اسم \"جبل الطور\" أو \"جبل البركة\". ويضم الجبل مساحات مشجرة بأشجار حرجية. تسكن الطائفة السامرية على قمته، والتي تعدّ من أصغر الطوائف الدينية وأقّلها عدداً في العالم؛ حيث يبلغ عدد أفرادها حوالي 712 نسمة موزعين بين قرية لوزة على جبل جرزيم في نابلس، ومنطقة حولون بالقرب من يافا. آمنت هذه الطائفة بالنبي موسى واتخذت التوراة كتاباً مقدساً (الأسفار الخمسة الأولى من العهد القديم فقط)."
+    "Meet one of the world's smallest and oldest communities, with all of Nablus below.",
+    "تعرّف على إحدى أصغر طوائف العالم وأقدمها ونابلس كلها أسفلك."
    ],
    "g": [
     {
@@ -870,6 +908,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
     }
    ],
+   "h": [
+    "The sacred summit of the Samaritans",
+    "قمة السامريين المقدسة"
+   ],
+   "own": 1,
    "c": [
     32.2009,
     35.2733
@@ -886,8 +929,8 @@
     "البلدة القديمة في نابلس"
    ],
    "d": [
-    "Nablus is a city in the West Bank, Palestine, and the capital of the Nablus Governorate. It is located approximately 49 kilometres (30 mi) north of Jerusalem, between Mount Ebal and Mount Gerizim with a population of 156,906. The city is a commercial and cultural centre of Palestine, home to An-Najah National University, one of the largest institutions of higher learning in Palestine, and the Palestine Stock Exchange. Nablus is under the administration of the Palestinian National Authority (PNA).",
-    "نَابُلُس إحدى أكبر المدن الفلسطينية سكانًا وأهمها موقعًا. وهي مقر جامعة النجاح الوطنية أكبر الجامعات الفلسطينية. تعتبر نابلس مركزاً لشمال الضفة الغربية إضافةً إلى كونها عاصمة لمحافظة نابلس التي تضم 56 قرية ويُقدر عدد سكانها بقرابة (388,321) نسمة حسب إحصاءات عام 2017. تُعرف أيضا بأسماء جبل النار ودمشق الصغرى وعش العلماء وملكة فلسطين غير المتوجة. لعبت المدينة أدوارًا مهمة خلال النزاعات في بلاد الشام، ويعتقد أنها كانت أكبر مدينة في فلسطين في أواسط القرن الثامن عشر والنصف الأول من القرن التاسع عشر."
+    "Vaulted markets, olive oil soap works and the sweet that made the city famous.",
+    "أسواق مقببة ومصابن زيت الزيتون والحلوى التي اشتهرت بها المدينة."
    ],
    "g": [
     {
@@ -924,9 +967,10 @@
     }
    ],
    "h": [
-    "Olive-oil soap works and the city's famous knafeh.",
-    "مصابن زيت الزيتون والكنافة النابلسية الشهيرة."
+    "Follow the scent of hot kunafa",
+    "اتبع رائحة الكنافة الساخنة"
    ],
+   "own": 1,
    "c": [
     32.2211,
     35.2608
@@ -943,8 +987,8 @@
     "بيت لحم"
    ],
    "d": [
-    "Bethlehem is a city in the West Bank, Palestine, located about ten kilometres (six miles) south of Jerusalem, and the capital of the Bethlehem Governorate. It had a population of 28,591 people, as of 2017. The city's economy is strongly linked to tourism, especially during the Christmas period, when Christians embark on a pilgrimage to the Church of the Nativity, which is revered as the location of the birth of Jesus. A possible first mention of Bethlehem is in the Amarna correspondence of ancient Egypt, dated to 1350–1330 BCE, although that reading is uncertain.",
-    "بَيْت لَحم هي مدينة فلسطينية، ومركز محافظة بيت لحم. تقع في الضفة الغربية التابعة للسلطة الفلسطينية على بعد 10 كم إلى الجنوب من القدس. يبلغ عدد سكانها 30,000 نسمة بدون سكان مخيمات اللاجئين. وتعتبر مركزًا للثقافة والسياحة في فلسطين. للمدينة أهمية عظيمة لدى المسيحيين لكونها مسقط رأس يسوع (عيسى). تضم بيت لحم العديد من الكنائس، ولعل أهمها كنيسة المهد، التي بنيت على يد قسطنطين الأكبر (330 م). وقد بنيت الكنيسة فوق كهف أو مغارة يعتقد أنها مذود البقر الذي ولد فيه يسوع."
+    "Olive wood carvers, lively cafés and a square that welcomes the world every Christmas.",
+    "نحاتو خشب الزيتون ومقاهٍ عامرة وساحة تستقبل العالم كل ميلاد."
    ],
    "g": [
     {
@@ -980,6 +1024,11 @@
      "lu": "https://creativecommons.org/licenses/by/3.0/pl/deed.en"
     }
    ],
+   "h": [
+    "Carols, craftsmen and stone lanes",
+    "ترانيم وحرفيون وأزقة حجرية"
+   ],
+   "own": 1,
    "c": [
     31.7044,
     35.2064
@@ -996,8 +1045,8 @@
     "الخليل"
    ],
    "d": [
-    "Hebron is a city in the southern West Bank, Palestine, and the capital of the Hebron Governorate, which is the largest in the West Bank. It is located 30 kilometers (19 mi) south of Jerusalem. The population inside in the city limits is 201,063, while the adjacent metropolitan area within the governorate is home to over 700,000 people. Hebron spans across an area of 74.1 square kilometers (28.6 sq mi). It is the third largest city in the country after Gaza and East Jerusalem.",
-    "الخَلِيل مدينة فلسطينية، ومركز محافظة الخليل إداريًا، تقع في الضفة الغربية إلى الجنوب من القدس بحوالي 35 كم. أسسها الكَنعَانِيون في العصر البرونزي المبكر، وتُعد اليوم أكبر مدن الضفة الغربية من حيث عدد السكان والمساحة، حيث بلغ عدد سكانها في عام 2016 قرابة 215 ألف نسمة، وتبلغ مساحتها 42 كم2. تمتاز المدينة بأهمية اقتصادية، حيث تُعد من أكبر المراكز الاقتصادية في الضفة الغربية. وللخليل أهمية دينية للديانات الإبراهيمية الثلاث، حيث يتوسط المدينة المسجد الإبراهيمي الذي يحوي مقامات للأنبياء إبراهيم، وإسحق، ويعقوب، وزوجاتهم."
+    "An old stone market, famous pottery and glass, and generous hosts.",
+    "سوق حجري عتيق وخزف وزجاج شهير ومضيفون كرماء."
    ],
    "g": [
     {
@@ -1033,6 +1082,11 @@
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    ],
+   "h": [
+    "Glass blown by hand, grapes on the vine",
+    "زجاج يُنفخ باليد وعنب على الدوالي"
+   ],
+   "own": 1,
    "c": [
     31.5286,
     35.0969
@@ -1041,6 +1095,22 @@
     "Hebron",
     "الخليل"
    ]
+  }
+ ],
+ "reels": [
+  {
+   "k": "rel",
+   "t": [
+    "The Dome of the Rock",
+    "قبة الصخرة"
+   ],
+   "hd": "https://videos.pexels.com/video-files/40756075/17406801_1080_1920_30fps.mp4",
+   "max": "https://videos.pexels.com/video-files/40756075/17406805_2160_3840_30fps.mp4",
+   "q": "4K",
+   "v": true,
+   "poster": "https://images.pexels.com/videos/40756075/pexels-photo-40756075.jpeg",
+   "a": "Eser Tokas",
+   "page": "https://www.pexels.com/video/40756075/"
   }
  ]
 }
