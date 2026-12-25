@@ -2,7 +2,7 @@
 <html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://upload.wikimedia.org https://thumb.wikimedia.org https://i.ytimg.com https://images.pexels.com https://images.unsplash.com; frame-src https://www.youtube-nocookie.com; media-src 'self' https://videos.pexels.com; connect-src 'self' https://en.wikipedia.org; base-uri 'none'; form-action 'self'; object-src 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>AAUTT · Afro-Arab Union for Tourism and Travel</title>
@@ -59,7 +59,7 @@ button,input,textarea,select{font:inherit;color:inherit}
 .brand small{display:block;font:400 12px/1 var(--f-body);color:var(--on-nile-2)}
 .links{display:flex;gap:4px}
 .links a,.menu-btn{padding:10px 12px;border-radius:999px;text-decoration:none;font-size:15px;background:none;border:0;cursor:pointer;color:var(--on-nile);transition:background-color .2s}
-.links a:hover,.menu-btn:hover,.menu-btn[aria-expanded=true]{background:var(--k1)}
+.menu-btn[aria-expanded=true]{background:var(--k1)}@media (hover:hover){.links a:hover,.menu-btn:hover{background:var(--k1)}}
 @media(max-width:900px){.links{display:none}}
 /* Search expand */
 .search{--sw:min(320px,52vw);position:relative;height:44px;width:44px;flex:none}
@@ -74,7 +74,7 @@ button,input,textarea,select{font:inherit;color:inherit}
 .results{position:absolute;top:52px;inset-inline-end:0;width:min(340px,86vw);background:var(--paper);color:var(--ink);border-radius:var(--r1);box-shadow:0 20px 50px -12px var(--k2);padding:6px;display:none;max-height:60vh;overflow:auto}
 .results.show{display:block}
 .results button{display:flex;gap:10px;align-items:center;width:100%;text-align:start;padding:10px;border:0;background:none;border-radius:10px;cursor:pointer}
-.results button:hover,.results button.act{background:var(--sand-2)}
+.results button.act{background:var(--sand-2)}@media (hover:hover){.results button:hover{background:var(--sand-2)}}
 .results img{width:28px;height:28px;flex:none}
 .results small{display:block;color:var(--ink-2);font-size:13px}
 .results p{padding:12px;color:var(--ink-2);font-size:14px}
@@ -82,7 +82,7 @@ button,input,textarea,select{font:inherit;color:inherit}
 .pop{position:fixed;z-index:60;background:var(--paper);color:var(--ink);border-radius:var(--r2);padding:10px;box-shadow:0 30px 70px -20px var(--k3);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px;width:min(440px,calc(100% - 24px));opacity:0;transform:scale(.6);pointer-events:none;transition:opacity .18s,transform .32s var(--spring)}
 .pop.show{opacity:1;transform:scale(1);pointer-events:auto}
 .pop button{display:flex;align-items:center;gap:10px;padding:10px;border:0;border-radius:12px;background:none;cursor:pointer;text-align:start}
-.pop button:hover{background:var(--sand-2)}
+@media (hover:hover){.pop button:hover{background:var(--sand-2)}}
 .pop img{width:30px;height:30px;flex:none}
 .pop span small{display:block;color:var(--ink-2);font-size:13px}
 /* Toggle squash */
@@ -129,8 +129,8 @@ button,input,textarea,select{font:inherit;color:inherit}
       <span><span data-i="brand">AAUTT</span><small data-i="brandSub">الاتحاد الأفريقي العربي للسياحة والأسفار</small></span>
     </a>
     <nav class="links" aria-label="Main">
-      <button class="menu-btn" id="menuBtn" aria-haspopup="true" aria-expanded="false" aria-controls="pop" data-i="navCountries">Countries</button>
       <a href="#types" data-i="navThemes">Tourism types</a>
+      <button class="menu-btn" id="menuBtn" aria-haspopup="true" aria-expanded="false" aria-controls="pop" data-i="navCountries">Countries</button>
       <a href="#films" data-i="navFilms">Films</a>
       <a href="#journey" data-i="navJourney">My journey</a>
     </nav>
@@ -157,9 +157,9 @@ button,input,textarea,select{font:inherit;color:inherit}
 .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
 .btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;border:0;cursor:pointer;font-weight:500;font-size:16px;text-decoration:none;transition:background-color .2s,transform .35s var(--spring),box-shadow .2s}
 .btn-sun{background:var(--sun);color:var(--sun-ink);box-shadow:0 12px 30px -12px var(--sun)}
-.btn-sun:hover{box-shadow:0 18px 40px -12px var(--sun)}
+@media (hover:hover){.btn-sun:hover{box-shadow:0 18px 40px -12px var(--sun)}}
 .btn-ghost{box-shadow:inset 0 0 0 1.5px var(--on-nile-2);background:transparent;--unused:var(--k1);color:var(--on-nile)}
-.btn-ghost:hover{background:var(--k5)}
+@media (hover:hover){.btn-ghost:hover{background:var(--k5)}}
 .btn:active{transform:scale(.96)}
 .btn[disabled]{opacity:.5;cursor:not-allowed}
 .mag{will-change:transform}.mag .mag-in{display:inline-flex;gap:10px;align-items:center;transition:transform .35s var(--spring)}
@@ -170,15 +170,15 @@ button,input,textarea,select{font:inherit;color:inherit}
 .orbit .core .cf{position:absolute;right:2%;bottom:4%;width:20%;height:20%;border-radius:50%;box-shadow:0 0 0 4px var(--k9),0 10px 20px -6px var(--k7);transition:opacity .4s}
 .orbit .core span{position:absolute;inset:auto 0 7%;margin-inline:auto;width:max-content;max-width:74%;padding:3px 12px;border-radius:999px;background:var(--k2);text-align:center;font:500 15px/1.4 var(--f-body);color:var(--on-nile);pointer-events:none}
 .orbit .ring{position:absolute;inset:0;border-radius:50%;border:1.5px dashed var(--k8);animation:spin 80s linear infinite}
-.orbit:hover .ring,.orbit:focus-within .ring{animation-play-state:paused}
+.orbit:has(:focus-visible) .ring{animation-play-state:paused}@media (hover:hover){.orbit:hover .ring{animation-play-state:paused}}
 .orbit .fl{position:absolute;left:50%;top:50%;width:clamp(34px,7.6%,46px);aspect-ratio:1;margin:calc(clamp(34px,7.6%,46px)/-2);border-radius:50%;border:0;padding:0;background:none;cursor:pointer;
  transform:rotate(var(--a)) translate(var(--rad)) rotate(calc(var(--a) * -1))}
 .orbit .fl .in{display:block;width:100%;height:100%;border-radius:50%;animation:spin 80s linear infinite reverse;animation-play-state:inherit}
-.orbit:hover .fl .in,.orbit:focus-within .fl .in{animation-play-state:paused}
+.orbit:has(:focus-visible) .fl .in{animation-play-state:paused}@media (hover:hover){.orbit:hover .fl .in{animation-play-state:paused}}
 .orbit .fl img{width:100%;height:100%;border-radius:50%;box-shadow:0 0 0 3px var(--k9),0 12px 24px -8px var(--k10);transition:transform .35s var(--spring)}
-.orbit .fl:hover img,.orbit .fl:focus-visible img{transform:scale(1.18)}
+.orbit .fl:focus-visible img{transform:scale(1.18)}@media (hover:hover){.orbit .fl:hover img{transform:scale(1.18)}}
 .orbit .fl .tip{position:absolute;top:calc(100% + 8px);left:50%;transform:translateX(-50%);white-space:nowrap;font-size:13px;background:var(--paper);color:var(--ink);padding:4px 10px;border-radius:999px;opacity:0;pointer-events:none;transition:opacity .2s}
-.orbit .fl:hover .tip,.orbit .fl:focus-visible .tip{opacity:1}
+.orbit .fl:focus-visible .tip{opacity:1}@media (hover:hover){.orbit .fl:hover .tip{opacity:1}}
 @keyframes spin{to{transform:rotate(360deg)}}
 .hint{font-size:14px;color:var(--on-nile-2);text-align:center;margin-top:8px}
 @media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr);min-height:0;padding-block:40px 56px;text-align:center}.hero p{margin-inline:auto}.ctas{justify-content:center}.orbit{width:min(100%,420px)}}
@@ -189,7 +189,7 @@ button,input,textarea,select{font:inherit;color:inherit}
 @media(max-width:860px){.hero-scrim,[dir=rtl] .hero-scrim{background:linear-gradient(180deg,color-mix(in srgb,var(--nile-2) 90%,transparent) 0%,color-mix(in srgb,var(--nile-2) 70%,transparent) 55%,color-mix(in srgb,var(--nile-2) 55%,transparent) 100%)}}
 .hero .wrap{z-index:1}
 .hero-ctl{position:absolute;z-index:2;inset-block-end:14px;inset-inline-end:14px;width:44px;height:44px;border-radius:50%;border:0;display:grid;place-items:center;cursor:pointer;background:var(--k2);color:var(--on-nile);transition:background-color .2s}
-.hero-ctl:hover{background:var(--k3)}
+@media (hover:hover){.hero-ctl:hover{background:var(--k3)}}
 .hero-ctl[hidden]{display:none}
 .hero-ctl .i-play,.hero-ctl[aria-pressed=true] .i-pause{display:none}
 .hero-ctl[aria-pressed=true] .i-play{display:block}
@@ -229,7 +229,7 @@ button,input,textarea,select{font:inherit;color:inherit}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:20px;perspective:1100px}
 .card{position:relative;display:flex;flex-direction:column;text-align:start;padding:0;border:0;border-radius:var(--r2);background:var(--paper);cursor:pointer;overflow:hidden;
  box-shadow:0 1px 0 var(--line),0 18px 40px -26px var(--k2);transform-style:preserve-3d;will-change:transform;transition:box-shadow .3s,opacity .35s}
-.card:hover{box-shadow:0 1px 0 var(--line),0 30px 60px -28px var(--k3)}
+@media (hover:hover){.card:hover{box-shadow:0 1px 0 var(--line),0 30px 60px -28px var(--k3)}}
 .card.hide{display:none}
 .ph{position:relative;aspect-ratio:4/3;overflow:hidden;background:linear-gradient(135deg,var(--c1),var(--c2))}
 .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent,var(--k12),transparent);transform:translateX(-100%);animation:shim 1.4s infinite}
@@ -241,7 +241,7 @@ img.bad{visibility:hidden}
 .ph.noimg .mark{opacity:1}
 .ph .mark img{width:38%;height:auto;aspect-ratio:1;opacity:.92;border-radius:50%;box-shadow:0 0 0 6px var(--k13)}
 .ph .mark i{position:absolute;inset-inline:16px;bottom:12px;font-style:normal;font-size:13px;color:var(--k11);text-shadow:0 1px 6px var(--k7)}
-.card:hover .ph.ok > img{transform:scale(1.05)}
+@media (hover:hover){.card:hover .ph.ok > img{transform:scale(1.05)}}
 @keyframes shim{to{transform:translateX(100%)}}
 .card .body{padding:18px 20px 22px;display:grid;gap:6px}
 .card .flag{position:absolute;top:14px;inset-inline-start:14px;width:44px;height:44px;border-radius:50%;box-shadow:0 0 0 3px var(--k11),0 8px 16px -6px var(--k10)}
@@ -251,20 +251,11 @@ img.bad{visibility:hidden}
 .card .cap{font-size:14px;color:var(--ink-2);margin-top:6px;display:flex;gap:6px;align-items:center}
 .card .cap svg{color:var(--sun)}
 </style>
-<section class="sec" id="countries" aria-labelledby="hC">
-  <div class="wrap">
-    <div class="head">
-      <div><h2 id="hC" data-i="cTitle">Choose a country</h2><p class="lede" data-i="cSub">The 22 members of the Arab League, from the Atlantic to the Gulf. Each opens onto its own landmarks, history, food, crafts and music.</p></div>
-      <div class="pills" role="tablist" aria-label="Regions" id="regionPills"><span class="ind" aria-hidden="true"></span></div>
-    </div>
-    <div class="grid" id="grid"></div>
-    <noscript><p class="lede">Egypt, Tunisia, Morocco, Algeria, Libya, Sudan, Mauritania, Somalia, Djibouti, Comoros. Enable JavaScript to open each country.</p></noscript>
-  </div>
-</section>
-
 <!-- ============ TOURISM TYPES ============ -->
 <style>
 .types{background:var(--nile);color:var(--on-nile)}
+.sec.types{padding-top:clamp(40px,5vw,64px)}
+#films{padding-top:0}
 .types .lede{color:var(--on-nile-2)}
 .tpills{display:flex;flex-wrap:nowrap;max-width:100%;overflow-x:auto;scrollbar-width:none;background:var(--k6)}
 .tpills::-webkit-scrollbar{display:none}
@@ -275,25 +266,25 @@ img.bad{visibility:hidden}
 .tvid{position:relative;aspect-ratio:16/9;border-radius:var(--r2);overflow:hidden;background:var(--nile-2);box-shadow:0 30px 60px -30px var(--k7)}
 .tvid video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .tvid .tpl{position:absolute;inset-block-end:10px;inset-inline-end:10px;width:44px;height:44px;border-radius:50%;border:0;display:grid;place-items:center;cursor:pointer;background:var(--k2);color:var(--on-nile);transition:background-color .2s}
-.tvid .tpl:hover{background:var(--k3)}
+@media (hover:hover){.tvid .tpl:hover{background:var(--k3)}}
 .tvid .tpl[hidden]{display:none}
 .tvid .tpl .i-play,.tvid .tpl[aria-pressed=true] .i-pause{display:none}
 .tvid .tpl[aria-pressed=true] .i-play{display:block}
 .tcap{font-size:13px;line-height:1.5;color:var(--on-nile-2);margin-top:10px}
 .tcap a{color:inherit;text-decoration-color:var(--k8);text-underline-offset:3px}
-.tcap a:hover{color:var(--on-nile)}
+@media (hover:hover){.tcap a:hover{color:var(--on-nile)}}
 .tinfo h3{font-size:clamp(28px,3.4vw,44px)}
 .tinfo>p{color:var(--on-nile-2);margin-top:12px;max-width:52ch}
 .tsub{margin:26px 0 12px;font:500 15px/1.3 var(--f-body);color:var(--on-nile-2)}
 .tplaces{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 .tplaces button{display:flex;gap:10px;align-items:center;width:100%;min-height:52px;padding-block:6px;padding-inline:6px 14px;border-radius:999px;border:0;background:var(--k6);color:var(--on-nile);cursor:pointer;text-align:start;transition:background-color .2s}
-.tplaces button:hover{background:var(--k14)}
+@media (hover:hover){.tplaces button:hover{background:var(--k14)}}
 .tplaces img{flex:none;width:36px;height:36px;border-radius:50%;box-shadow:0 0 0 2px var(--k15)}
 .tplaces b{display:block;font-weight:500;font-size:15px;line-height:1.25}
 .tplaces small{display:block;color:var(--on-nile-2);font-size:13px;line-height:1.3}
 .flags{display:flex;flex-wrap:wrap;gap:8px}
 .flags button{width:46px;height:46px;padding:0;border:0;border-radius:50%;background:none;cursor:pointer;transition:transform .35s var(--spring)}
-.flags button:hover{transform:translateY(-4px) scale(1.08)}
+@media (hover:hover){.flags button:hover{transform:translateY(-4px) scale(1.08)}}
 .flags img{width:100%;height:100%;border-radius:50%;box-shadow:0 0 0 3px var(--k15)}
 @media(max-width:860px){.tstage{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:520px){.tplaces{grid-template-columns:minmax(0,1fr)}}
@@ -319,6 +310,18 @@ img.bad{visibility:hidden}
   </div>
 </section>
 
+<!-- ============ COUNTRY GUIDE ============ -->
+<section class="sec" id="countries" aria-labelledby="hC">
+  <div class="wrap">
+    <div class="head">
+      <div><h2 id="hC" data-i="cTitle">Country guide</h2><p class="lede" data-i="cSub">The 22 members of the Arab League, from the Atlantic to the Gulf. Each opens onto its own landmarks, history, food, crafts and music.</p></div>
+      <div class="pills" role="tablist" aria-label="Regions" id="regionPills"><span class="ind" aria-hidden="true"></span></div>
+    </div>
+    <div class="grid" id="grid"></div>
+    <noscript><p class="lede">Egypt, Tunisia, Morocco, Algeria, Libya, Sudan, Mauritania, Somalia, Djibouti, Comoros. Enable JavaScript to open each country.</p></noscript>
+  </div>
+</section>
+
 
 <!-- ============ FILMS ============ -->
 <style>
@@ -330,7 +333,7 @@ img.bad{visibility:hidden}
 .facade img{width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .5s}
 .facade img.ok{opacity:1}
 .facade .play{position:absolute;left:50%;top:50%;width:84px;height:84px;margin:-42px;border-radius:50%;background:var(--sun);display:grid;place-items:center;box-shadow:0 0 0 12px var(--k5);transition:transform .35s var(--spring)}
-.facade:hover .play{transform:scale(1.1)}
+@media (hover:hover){.facade:hover .play{transform:scale(1.1)}}
 .facade .fl{position:absolute;top:16px;inset-inline-start:16px;width:48px;height:48px;border-radius:50%;box-shadow:0 0 0 3px var(--k11)}
 .facade .tt{position:absolute;inset-inline:20px;bottom:18px;text-align:start;font:700 clamp(20px,2.4vw,28px)/1.1 var(--f-head);text-shadow:0 2px 12px var(--k7)}
 .feature .meta h3{font-size:clamp(26px,3vw,36px)}
@@ -347,7 +350,7 @@ img.bad{visibility:hidden}
 .strip small{color:var(--ink-2);font-size:13px}
 .snav{display:flex;gap:8px}
 .ibtn{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--paper);cursor:pointer;display:grid;place-items:center;transition:background-color .2s}
-.ibtn:hover{background:var(--sand-2)}
+@media (hover:hover){.ibtn:hover{background:var(--sand-2)}}
 [dir=rtl] .ibtn svg.flip{transform:scaleX(-1)}
 </style>
 <section class="sec" id="films" aria-labelledby="hF">
@@ -370,7 +373,7 @@ img.bad{visibility:hidden}
 [dir=rtl] .chip{padding:6px 6px 6px 8px}
 .chip img{width:30px;height:30px;border-radius:50%}
 .chip .x{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;color:var(--ink-2)}
-.chip:hover .x{background:var(--sand-2);color:var(--ink)}
+@media (hover:hover){.chip:hover .x{background:var(--sand-2);color:var(--ink)}}
 @keyframes pop{from{transform:scale(.6);opacity:0}}
 .empty{color:var(--ink-2);font-size:15px}
 /* Hold to confirm */
@@ -414,8 +417,8 @@ img.bad{visibility:hidden}
     </div>
     <form class="form" id="form" novalidate>
       <div class="row2">
-        <div class="fld"><label for="fName" data-i="fName">Route name</label><input id="fName" name="name" maxlength="60" placeholder="Nile to Atlantic" required><span class="err" id="eName"></span></div>
-        <div class="fld"><label for="fFrom" data-i="fFrom">Travelling from</label><input id="fFrom" name="from" autocomplete="country-name" maxlength="60" placeholder="Muscat, Oman"></div>
+        <div class="fld"><label for="fName" data-i="fName">Route name</label><input id="fName" name="name" maxlength="60" data-ip="fNamePh" placeholder="Nile to Atlantic" required><span class="err" id="eName"></span></div>
+        <div class="fld"><label for="fFrom" data-i="fFrom">Travelling from</label><input id="fFrom" name="from" autocomplete="country-name" maxlength="60" data-ip="fFromPh" placeholder="Muscat, Oman"></div>
       </div>
       <div class="fld"><label for="fWhen" data-i="fWhen">Trip length</label><select id="fWhen" name="when"><option value="3" data-i="w1">3 days</option><option value="5" data-i="w2">5 days</option><option value="7" selected data-i="w3">7 days</option><option value="10" data-i="w4">10 days</option><option value="14" data-i="w5">14 days</option></select></div>
       <button class="prog" id="send" type="submit"><span class="bar"></span><span class="t" id="sendT" data-i="send">Build my route card</span></button>
@@ -434,7 +437,7 @@ footer .big{font:700 clamp(30px,4vw,46px)/1.05 var(--f-head);color:var(--on-nile
 footer h3{font:500 15px var(--f-body);color:var(--on-nile);margin-bottom:10px}
 footer ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
 footer button.lk{background:none;border:0;padding:4px 0;cursor:pointer;color:inherit;text-align:start}
-footer button.lk:hover,footer a:hover{color:var(--on-nile)}
+@media (hover:hover){footer button.lk:hover,footer a:hover{color:var(--on-nile)}}
 footer .fine{margin-top:44px;padding-top:22px;border-top:1px solid var(--k17);display:grid;gap:10px;line-height:1.5}
 footer .credits a{color:inherit}
 footer .creditsbox summary{display:inline-flex;align-items:center;gap:10px;min-height:44px;cursor:pointer;list-style:none;color:var(--on-nile);font:500 14px var(--f-body)}
@@ -477,7 +480,7 @@ footer .creditsbox .cbody{display:grid;gap:10px;margin-top:6px;max-height:min(50
 .dhero .bg img.ok{opacity:1;transform:scale(1)}
 .dhero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,var(--k2),var(--k18) 35%,var(--k19))}
 .dhero .dcredit{position:absolute;z-index:2;inset-block-end:10px;inset-inline-end:14px;max-width:calc(100% - 28px);padding:2px 10px;border-radius:999px;background:var(--k2);color:var(--k11);font:400 12px/1.6 var(--f-body);text-decoration:none;opacity:.8;transition:opacity .2s;overflow-wrap:anywhere}
-.dhero .dcredit:hover,.dhero .dcredit:focus-visible{opacity:1;text-decoration:underline}
+.dhero .dcredit:focus-visible{opacity:1;text-decoration:underline}@media (hover:hover){.dhero .dcredit:hover{opacity:1;text-decoration:underline}}
 .dhero .dcredit[hidden]{display:none}
 .dhero .wrap{position:relative;z-index:1;padding-block:110px 34px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:24px;align-items:end}
 .dflag{width:clamp(84px,12vw,128px);aspect-ratio:1;border-radius:50%;box-shadow:0 0 0 5px var(--k11),0 20px 40px -10px var(--k7);transform:scale(.2) rotate(-200deg);opacity:0;transition:transform .9s var(--spring) .25s,opacity .3s .25s}
@@ -488,9 +491,9 @@ footer .creditsbox .cbody{display:grid;gap:10px;margin-top:6px;max-height:min(50
 .dtop{position:fixed;z-index:3;top:14px;inset-inline:14px;display:flex;justify-content:space-between;pointer-events:none}
 .dtop > *{pointer-events:auto}
 .round{width:48px;height:48px;border-radius:50%;border:0;background:var(--k20);color:var(--k21);cursor:pointer;display:grid;place-items:center;box-shadow:0 10px 24px -10px var(--k10);transition:transform .3s var(--spring)}
-.round:hover{transform:scale(1.08) rotate(90deg)}
+@media (hover:hover){.round:hover{transform:scale(1.08) rotate(90deg)}}
 .dnav{display:flex;gap:8px}
-.dnav .round:hover{transform:scale(1.08)}
+@media (hover:hover){.dnav .round:hover{transform:scale(1.08)}}
 .dtabs{position:sticky;top:64px;z-index:2;background:var(--sand);border-bottom:1px solid var(--line)}
 .dtabs.stuck::before{content:"";position:absolute;inset-inline:0;bottom:100%;height:65px;background:var(--sand)}
 .dtabs .wrap{padding-block:12px;overflow-x:auto;scrollbar-width:none}
@@ -575,13 +578,13 @@ body.lock{overflow:hidden}
 .toast{position:fixed;z-index:90;left:50%;bottom:96px;transform:translate(-50%,20px);background:var(--ink);color:var(--sand);padding:10px 18px;border-radius:999px;font-size:14px;opacity:0;pointer-events:none;transition:opacity .25s,transform .35s var(--spring)}
 .toast.show{opacity:1;transform:translate(-50%,0)}
 .dhero .dzoom{position:absolute;z-index:2;inset-block-end:40px;inset-inline-end:14px;min-height:34px;min-width:52px;padding:4px 14px;border-radius:999px;border:1px solid var(--k11);background:var(--k2);color:var(--k11);font:600 14px/1.4 var(--f-head);cursor:pointer}
-.dhero .dzoom:hover{background:var(--sun);color:var(--sun-ink);border-color:var(--sun)}
+@media (hover:hover){.dhero .dzoom:hover{background:var(--sun);color:var(--sun-ink);border-color:var(--sun)}}
 .dhero .dzoom[hidden]{display:none}
 /* phones: flag above the name, clear of the round buttons on top and the 4K button and credit below */
 @media(max-width:640px){.dhero .wrap{grid-template-columns:minmax(0,1fr);justify-items:start;gap:14px;padding-block:80px 104px}.dhero .dzoom{inset-block-end:60px}.dflag{width:68px}.dhero h2{font-size:34px;line-height:1.2;text-wrap:balance}.dhero .arn{font-size:19px}}
 .tnav{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:36px}
 .tnav button{min-height:44px;padding:6px 18px;border-radius:999px;border:1.5px solid var(--line);background:var(--paper);cursor:pointer;font-size:15px;transition:border-color .2s,background-color .2s}
-.tnav button:hover{border-color:var(--sun)}
+@media (hover:hover){.tnav button:hover{border-color:var(--sun)}}
 .tnav span{margin-inline-start:6px;color:var(--ink-2);font-size:13px}
 .tsec+.tsec{margin-top:56px}
 .thead{max-width:70ch;margin-bottom:20px;padding-inline-start:16px;border-inline-start:4px solid var(--sun)}
@@ -610,7 +613,7 @@ body.lock{overflow:hidden}
 .tfilm h3{font-size:clamp(22px,2.6vw,30px);margin-bottom:12px}
 .tfilm .player{max-width:960px}
 .vplay{display:inline-flex;align-items:center;gap:8px;min-height:44px;margin-top:14px;padding:0 18px;border-radius:999px;border:1.5px solid var(--sun);background:transparent;color:var(--ink);cursor:pointer;font-size:14px;transition:background-color .2s}
-.vplay:hover{background:var(--sun);color:var(--sun-ink)}
+@media (hover:hover){.vplay:hover{background:var(--sun);color:var(--sun-ink)}}
 .vplay[hidden]{display:none}
 .tcard .links{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:14px;font-size:14px}
 .tcard .links a{color:var(--ink);text-decoration-color:var(--sun);text-underline-offset:3px}
@@ -626,6 +629,75 @@ body.lock .orbit *{animation-play-state:paused}
 .zoom p{font-size:13px;text-align:center;overflow-wrap:anywhere}
 .zoom p a{color:var(--on-nile)}
 .zoom .round{position:absolute;inset-block-start:14px;inset-inline-end:14px;z-index:1}
+/* ---------- phones and touch ---------- */
+html{-webkit-tap-highlight-color:transparent;-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-padding-top:calc(80px + env(safe-area-inset-top))}
+button,a,summary,select,[role=button]{touch-action:manipulation}
+button,summary,[role=button],.btn{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.nav{-webkit-backdrop-filter:blur(12px);padding-top:env(safe-area-inset-top)}
+.wrap{width:min(var(--wrap),100% - 32px - env(safe-area-inset-left) - env(safe-area-inset-right))}
+.dtop{top:calc(14px + env(safe-area-inset-top));inset-inline:calc(14px + max(env(safe-area-inset-left),env(safe-area-inset-right)))}
+@media(max-width:999px){.dtabs{top:calc(64px + env(safe-area-inset-top))}.dtabs.stuck::before{height:calc(65px + env(safe-area-inset-top))}}
+.zoom{padding:calc(16px + env(safe-area-inset-top)) calc(16px + env(safe-area-inset-right)) calc(16px + env(safe-area-inset-bottom)) calc(16px + env(safe-area-inset-left))}
+.zoom .round{inset-block-start:calc(14px + env(safe-area-inset-top))}
+.toast{bottom:calc(96px + env(safe-area-inset-bottom))}
+.search input{-webkit-appearance:none;appearance:none}
+.fld select{-webkit-appearance:none;appearance:none;padding-inline-end:40px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' viewBox='0 0 14 9'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%23888' stroke-width='2'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center}
+[dir=rtl] .fld select{background-position:left 14px center}
+/* Arabic letters need more room than Latin ones at heading sizes */
+html[dir=rtl] h1,html[dir=rtl] h2,html[dir=rtl] h3{line-height:1.35;letter-spacing:0}
+html[dir=rtl] .card .h3,html[dir=rtl] .facade .tt{line-height:1.35}
+/* overview figures: the number large, its source small */
+.stats small{display:block;margin-top:4px;font:400 12.5px/1.5 var(--f-body);color:var(--ink-2)}
+.stats b.long{font:500 14.5px/1.55 var(--f-body)}
+.stats b,.stats small{overflow-wrap:anywhere}
+html[dir=rtl] .stats b:not(.long){line-height:1.45}
+@media(pointer:coarse){
+.meta a{display:inline-flex;align-items:center;min-height:44px}
+.meta .more button,.dbody a.dlink,.tcard a,.dzoom{min-height:44px}
+.dhero .dzoom{min-height:44px}
+.dhero .dcredit::after{content:"";position:absolute;inset:-11px 0}
+footer button.lk{min-height:44px}
+.tgl::before{content:"";position:absolute;inset:-8px}
+button:active,summary:active,.btn:active,.links a:active{opacity:.75}
+.card:active{transform:scale(.985)}
+}
+/* phones and tablets: the menu is a second header row that steps aside while you scroll down */
+@media(max-width:900px){
+.nav .links{display:flex;position:absolute;inset-inline:0;top:100%;gap:2px;padding:0 6px;overflow-x:auto;scrollbar-width:none;background:color-mix(in srgb,var(--nile-2) 96%,transparent);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-top:1px solid var(--k17);transition:transform .25s var(--ease),opacity .25s,visibility .25s}
+.nav .links::-webkit-scrollbar{display:none}
+.nav .links>:first-child{margin-inline-start:auto}
+.nav .links>:last-child{margin-inline-end:auto}
+.nav .links a,.nav .links .menu-btn{flex:none;display:inline-flex;align-items:center;min-height:44px;padding:0 12px;font-size:14px;white-space:nowrap;color:var(--on-nile)}
+.nav.tight .links:not(:focus-within){transform:translateY(-8px);opacity:0;visibility:hidden}
+.hero .wrap{padding-top:68px}
+}
+@media(max-width:380px){.nav .links a,.nav .links .menu-btn{padding:0 7px;font-size:13px}}
+@media(max-width:640px){
+#regionPills,.tnav{flex-wrap:nowrap;max-width:100%;overflow-x:auto;scrollbar-width:none}
+#regionPills::-webkit-scrollbar,.tnav::-webkit-scrollbar{display:none}
+#regionPills button,.tnav button{flex:none;white-space:nowrap}
+.results{position:fixed;inset-inline:12px;top:calc(72px + env(safe-area-inset-top));width:auto}
+.journey h2+.lede{margin-top:12px}
+.tnav{margin-bottom:28px;padding-block:2px}
+}
+/* phone held sideways: tabs share the top row with the buttons and the action bar scrolls with the page */
+@media (max-height:500px) and (orientation:landscape){
+.dfoot{position:static}
+.dbody{padding-bottom:24px;min-height:0}
+.dtop{top:calc(6px + env(safe-area-inset-top))}
+.dtabs{top:0}.dtabs.stuck::before{display:none}
+.dtabs .wrap{display:flex;justify-content:center;width:calc(100% - 290px - env(safe-area-inset-left) - env(safe-area-inset-right));padding-block:6px}
+.dtabs .pills{display:flex;flex-wrap:nowrap;width:auto;max-width:100%;overflow-x:auto;scrollbar-width:none;border-radius:999px}
+.dtabs .pills button{flex:none;padding:0 12px}
+}
+/* small film frames: a smaller play button, raised so it never covers the title */
+@media(max-width:640px){
+.facade .play{top:40%;width:56px;height:56px;margin:-28px;box-shadow:0 0 0 7px var(--k5)}
+.facade .play svg{width:24px;height:24px}
+.facade .fl{top:10px;inset-inline-start:10px;width:34px;height:34px}
+.facade .tt{font-size:15px;line-height:1.35}
+}
+@media(max-width:360px){.dfoot .main{padding-inline:14px;font-size:15px}.dfoot .wrap{gap:8px}}
 </style>
 <div class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="dName" hidden>
   <div class="dtop">

@@ -7,8 +7,8 @@ const STR = {
 en:{brand:'AAUTT',brandSub:'Afro-Arab Union for Tourism and Travel',navCountries:'Countries',navThemes:'Tourism types',navFilms:'Films',navJourney:'My journey',
 searchLabel:'Search countries and places',searchPh:'Search a country or place',
 heroTitle:'Twenty-two Arab nations. One world.',heroSub:'From the Atlantic to the Gulf, tap a flag to step inside.',
-heroCta:'Explore the countries',heroCta2:'Watch the films',heroHint:'Hover to pause the ring, tap a flag to open.',
-cTitle:'Choose a country',cSub:'The 22 members of the Arab League, from the Atlantic to the Gulf. Each opens onto its own landmarks, history, food, crafts and music.',
+heroCta:'Explore the countries',heroCta2:'Watch the films',heroHint:'Hover to pause the ring, tap a flag to open.',heroHintTouch:'Tap a flag to open.',fNamePh:'Nile to Atlantic',fFromPh:'Muscat, Oman',
+cTitle:'Country guide',cSub:'The 22 members of the Arab League, from the Atlantic to the Gulf. Each opens onto its own landmarks, history, food, crafts and music.',
 tTitle:'Tourism types',tSub:'Seven ways to travel across the Arab world. Pick one to see its places and the countries that offer it.',tPlaces:'Featured places',tCountries:'Countries',tClip:'Footage',tTabs:'Tourism types',heroPause:'Pause the background video',tourTypes:{cul:'Cultural tourism',rel:'Religious tourism',arc:'Archaeological tourism',des:'Desert tourism',sea:'Coastal tourism',nat:'Nature tourism',urb:'Cities and souqs'},photoBy:'Photo',zoom:'View the full-size photo',onStock:'on',tourPhotos:'Tourism photos: Wikimedia Commons, with author and licence shown beside each, and Unsplash, with the photographer named. Tourism clips: Pexels. “Read more” links go to Wikipedia.',full4k:'Open the 4K file',filmTitle:'See it in 4K',mapLink:'Open on the map',readMore:'Read more on Wikipedia',textSrc:'Text',tPhotos:'Photos',clip:'Clip',tourNav:'Jump to a tourism type',tourLoad:'Loading the places…',tourErr:'The places could not be loaded.',retry:'Try again',heroPlay:'Play the background video',tPause:'Pause this video',tPlay:'Play this video',
 fTitle:'22 countries on film',fSub:'Short travel films from each country. Videos play from YouTube.',
 jTitle:'My journey',jSub:'Save countries from any panel, then turn them into a route card you can copy and share.',
@@ -23,8 +23,8 @@ credTitle:'Credits and sources',photos:'Photographs from Wikimedia Commons: ',ba
 ar:{brand:'AAUTT',brandSub:'الاتحاد الأفريقي العربي للسياحة والأسفار',navCountries:'الدول',navThemes:'أنواع السياحة',navFilms:'الأفلام',navJourney:'رحلتي',
 searchLabel:'ابحث عن دولة أو مكان',searchPh:'ابحث عن دولة أو مكان',
 heroTitle:'اثنتان وعشرون دولة عربية، عالم واحد.',heroSub:'من الأطلسي إلى الخليج، المس علماً لتدخل الدولة.',
-heroCta:'استكشف الدول',heroCta2:'شاهد الأفلام',heroHint:'مرّر المؤشر لإيقاف الدائرة، والمس علماً للفتح.',
-cTitle:'اختر دولة',cSub:'الدول الاثنتان والعشرون الأعضاء في جامعة الدول العربية، من الأطلسي إلى الخليج. كل واحدة تفتح على معالمها وتاريخها ومطبخها وحرفها وموسيقاها.',
+heroCta:'استكشف الدول',heroCta2:'شاهد الأفلام',heroHint:'مرّر المؤشر لإيقاف الدائرة، والمس علماً للفتح.',heroHintTouch:'المس علماً للفتح.',fNamePh:'من النيل إلى الأطلسي',fFromPh:'مسقط، عُمان',
+cTitle:'دليل الدول',cSub:'الدول الاثنتان والعشرون الأعضاء في جامعة الدول العربية، من الأطلسي إلى الخليج. كل واحدة تفتح على معالمها وتاريخها ومطبخها وحرفها وموسيقاها.',
 tTitle:'أنواع السياحة',tSub:'سبع طرق للسفر في العالم العربي. اختر واحدة لتتعرف على أماكنها والدول التي تقدمها.',tPlaces:'أماكن مميزة',tCountries:'الدول',tClip:'اللقطات',tTabs:'أنواع السياحة',heroPause:'إيقاف فيديو الخلفية',tourTypes:{cul:'السياحة الثقافية',rel:'السياحة الدينية',arc:'السياحة الأثرية',des:'السياحة الصحراوية',sea:'السياحة الشاطئية',nat:'السياحة الطبيعية',urb:'سياحة المدن والأسواق'},photoBy:'الصورة',zoom:'عرض الصورة بالحجم الكامل',onStock:'على',tourPhotos:'صور السياحة: ويكيميديا كومنز، مع اسم المصوّر والرخصة بجانب كل صورة، وUnsplash مع اسم المصوّر. المقاطع السياحية: Pexels. روابط «اقرأ المزيد» تقود إلى ويكيبيديا.',full4k:'افتح ملف 4K',filmTitle:'شاهدها بدقة 4K',mapLink:'افتح على الخريطة',readMore:'اقرأ المزيد في ويكيبيديا',textSrc:'النص',tPhotos:'الصور',clip:'المقطع',tourNav:'انتقل إلى نوع السياحة',tourLoad:'جارٍ تحميل المواقع…',tourErr:'تعذّر تحميل المواقع.',retry:'حاول مرة أخرى',heroPlay:'تشغيل فيديو الخلفية',tPause:'إيقاف هذا الفيديو',tPlay:'تشغيل هذا الفيديو',
 fTitle:'22 دولة في أفلام',fSub:'أفلام سفر قصيرة من كل دولة. تُعرض الفيديوهات من يوتيوب.',
 jTitle:'رحلتي',jSub:'احفظ الدول من أي لوحة، ثم حوّلها إلى بطاقة مسار تنسخها وتشاركها.',
@@ -53,7 +53,9 @@ let saved=new Set((store.get().saved||[]).filter(byId));
 const persist=()=>store.set({saved:[...saved],lang});
 const toastEl=$('#toast');let tT;
 const toast=m=>{toastEl.textContent=m;toastEl.classList.add('show');clearTimeout(tT);tT=setTimeout(()=>toastEl.classList.remove('show'),1800)};
-const photo=(src,c,label,extra='')=>`<div class="ph" style="--c1:${c.c1};--c2:${c.c2}">${src?`<img src="${esc(src)}" alt="${esc(label)}" loading="lazy" decoding="async" referrerpolicy="no-referrer">`:''}<div class="mark"><img src="${flagSrc(c.code)}" alt=""><i>${esc(label)}</i></div>${extra}</div>`;
+// a phone card never needs more than 960px
+const narrow=u=>innerWidth<700&&+(u.match(/\/(\d+)px-/)||[0,0])[1]>960?u.replace(/\/\d+px-/,'/960px-'):u;
+const photo=(src,c,label,extra='')=>`<div class="ph" style="--c1:${c.c1};--c2:${c.c2}">${src?`<img src="${esc(narrow(src))}" alt="${esc(label)}" loading="lazy" decoding="async" referrerpolicy="no-referrer">`:''}<div class="mark"><img src="${flagSrc(c.code)}" alt=""><i>${esc(label)}</i></div>${extra}</div>`;
 
 /* Skeleton handoff: image load / error state on every .ph */
 const phOf=t=>t.parentElement?.classList.contains('ph')?t.parentElement:null;
@@ -66,11 +68,16 @@ function applyLang(){
   const s=S();document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'?'rtl':'ltr';
   $$('[data-i]').forEach(el=>{const v=s[el.dataset.i];if(typeof v==='string')el.textContent=v});
   $$('[data-ip]').forEach(el=>el.placeholder=s[el.dataset.ip]);
+  if(matchMedia('(hover: none)').matches)$('.hero .hint').textContent=s.heroHintTouch;
   $('#langTgl').setAttribute('aria-checked',lang==='ar');$('#lEn').classList.toggle('on',lang==='en');$('#lAr').classList.toggle('on',lang==='ar');
   document.title=s.brand+' · '+s.brandSub;
   renderAll();
   if(cur)renderDrawer(false);
 }
+
+/* a figure such as "109.5 million (CAPMAS, 2026)": the number stays large, the source goes underneath */
+function figure(v){const i=v.indexOf(' ('),split=i>0&&v.endsWith(')'),main=split?v.slice(0,i):v;
+  return`<b${main.length>30?' class="long"':''}>${esc(main)}${split?`<small>${esc(v.slice(i+2,-1))}</small>`:''}</b>`}
 
 /* ---------- pill guide (tabs with sliding indicator) ---------- */
 function pills(box,items,sel,onSel){
@@ -108,16 +115,20 @@ const coreCap=$('#coreCap'),coreEl=$('#core'),coreFlag={};
 const GEO={egypt:[30.8,26.8],tunisia:[9.5,34],morocco:[-6.5,32],algeria:[2.6,28],libya:[17.2,27],sudan:[30,15.5],mauritania:[-10.9,20.3],somalia:[46,5.5],djibouti:[42.6,11.8],comoros:[43.3,-11.7],saudi:[44.5,24],uae:[54.3,23.9],qatar:[51.2,25.3],bahrain:[50.55,26.05],kuwait:[47.6,29.3],oman:[57,20.6],yemen:[47.5,15.8],iraq:[43.7,33],syria:[38.5,35],lebanon:[35.85,33.85],jordan:[36.5,31],palestine:[35.2,31.9]};
 const ISO={eg:'818',tn:'788',ma:'504',dz:'012',ly:'434',sd:'729',mr:'478',so:'706',dj:'262',km:'174',sa:'682',ae:'784',qa:'634',bh:'048',kw:'414',om:'512',ye:'887',iq:'368',sy:'760',lb:'422',jo:'400',ps:'275'};
 const globe=(()=>{
-  const cv=$('#globe'),ctx=cv.getContext('2d'),proj=D3G.geoOrthographic().clipAngle(90).precision(.6),path=D3G.geoPath(proj,ctx),grat=D3G.geoGraticule10();
-  const feats=WORLD.map(f=>({id:f.id,type:'Feature',geometry:f.g}));
+  const lite=matchMedia('(pointer: coarse), (max-width: 860px)').matches;
+  const cv=$('#globe'),ctx=cv.getContext('2d'),proj=D3G.geoOrthographic().clipAngle(90).precision(lite?1.6:.6),path=D3G.geoPath(proj,ctx),grat=D3G.geoGraticule10();
+  // phones draw a coarser outline: points closer than about a degree are invisible at that size
+  const thin=ring=>{const out=[ring[0]];for(let i=1;i<ring.length-1;i++){const [x,y]=ring[i],[a,b]=out[out.length-1];if(Math.abs(x-a)+Math.abs(y-b)>1.1)out.push(ring[i])}out.push(ring[ring.length-1]);return out.length<5?ring:out};
+  const coarse=g=>!lite?g:g.type==='Polygon'?{type:g.type,coordinates:g.coordinates.map(thin)}:g.type==='MultiPolygon'?{type:g.type,coordinates:g.coordinates.map(p=>p.map(thin))}:g;
+  const feats=WORLD.map(f=>({id:f.id,type:'Feature',geometry:coarse(f.g)}));
   const arab=new Set(COUNTRIES.map(c=>ISO[c.code]));
   const others=feats.filter(f=>!arab.has(f.id)),arabF=feats.filter(f=>arab.has(f.id));
   const col=n=>{const e=document.createElement('i');e.style.color=`var(${n})`;e.style.display='none';document.body.appendChild(e);const c=getComputedStyle(e).color;e.remove();return c};
   let C={},rot=[-20,-24,0],tgt=[-20,-24],act=null,px=0,raf=0,t0=performance.now();
   const palette=()=>{C={ocean:col('--nile-2'),sea2:col('--nile'),land:col('--on-nile-2'),arab:col('--dune-1'),act:col('--sun'),line:col('--on-nile-2')}};
-  const size=()=>{const r=cv.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,2);px=r.width;cv.width=cv.height=Math.round(r.width*d);ctx.setTransform(d,0,0,d,0,0);proj.scale(r.width/2-1).translate([r.width/2,r.width/2]);draw()};
+  const size=()=>{const r=cv.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,lite?1.5:2);px=r.width;cv.width=cv.height=Math.round(r.width*d);ctx.setTransform(d,0,0,d,0,0);proj.scale(r.width/2-1).translate([r.width/2,r.width/2]);draw()};
   const draw=(now=performance.now())=>{
-    const w=(now-t0)/1000,wob=reduce?0:5*Math.sin(w*.55);
+    const w=(now-t0)/1000,wob=reduce||lite?0:5*Math.sin(w*.55);
     proj.rotate([rot[0]+wob,rot[1]+wob*.25,0]);
     ctx.clearRect(0,0,px,px);
     const g=ctx.createRadialGradient(px*.38,px*.3,px*.05,px/2,px/2,px*.55);g.addColorStop(0,C.sea2);g.addColorStop(1,C.ocean);
@@ -129,17 +140,20 @@ const globe=(()=>{
     paintSet(others,C.land,.34);paintSet(arabF,C.arab,.95);
     if(act)paintSet(feats.filter(f=>f.id===ISO[act.code]),C.act,1);
     ctx.globalAlpha=1;
-    if(act){const p=proj(GEO[act.id]);if(p&&D3G.geoDistance(GEO[act.id],[-(rot[0]+wob),-(rot[1]+wob*.25)])<1.5){const k=reduce?0:(w*1.2)%1;ctx.beginPath();ctx.arc(p[0],p[1],5+k*16,0,6.283);ctx.strokeStyle=C.act;ctx.globalAlpha=.9*(1-k);ctx.lineWidth=2;ctx.stroke();ctx.globalAlpha=1;ctx.beginPath();ctx.arc(p[0],p[1],4.5,0,6.283);ctx.fillStyle=C.act;ctx.fill();ctx.lineWidth=1.5;ctx.strokeStyle=C.ocean;ctx.stroke()}}
+    if(act){const p=proj(GEO[act.id]);if(p&&D3G.geoDistance(GEO[act.id],[-(rot[0]+wob),-(rot[1]+wob*.25)])<1.5){const k=reduce||lite?0:(w*1.2)%1;ctx.beginPath();ctx.arc(p[0],p[1],5+k*16,0,6.283);ctx.strokeStyle=C.act;ctx.globalAlpha=.9*(1-k);ctx.lineWidth=2;ctx.stroke();ctx.globalAlpha=1;ctx.beginPath();ctx.arc(p[0],p[1],4.5,0,6.283);ctx.fillStyle=C.act;ctx.fill();ctx.lineWidth=1.5;ctx.strokeStyle=C.ocean;ctx.stroke()}}
     ctx.beginPath();path({type:'Sphere'});const sh=ctx.createRadialGradient(px*.4,px*.35,px*.3,px/2,px/2,px*.52);sh.addColorStop(0,'rgba(0,0,0,0)');sh.addColorStop(1,'rgba(0,0,0,.38)');ctx.fillStyle=sh;ctx.fill();
   };
   // 30 frames a second, and nothing while the page is scrolling or a country page covers the globe
-  let last=0,hold=0;
+  let last=0,hold=0,gap=30,dirty=true;
   addEventListener('scroll',()=>{hold=performance.now()+180},{passive:true});
-  const step=now=>{raf=requestAnimationFrame(step);if(now<hold||now-last<30||covered())return;last=now;
-    let d0=tgt[0]-rot[0];d0=((d0+540)%360)-180;rot[0]+=d0*.09;rot[1]+=(tgt[1]-rot[1])*.09;draw(now)};
+  const step=now=>{raf=requestAnimationFrame(step);if(now<hold||now-last<gap||covered())return;last=now;
+    let d0=tgt[0]-rot[0];d0=((d0+540)%360)-180;const d1=tgt[1]-rot[1];
+    // phones: draw only while turning to the next country, then rest
+    if(lite&&!dirty&&Math.abs(d0)<.5&&Math.abs(d1)<.5)return;dirty=false;
+    const ease=lite?.22:.09;rot[0]+=d0*ease;rot[1]+=d1*ease;const at=performance.now();draw(now);gap=Math.min(200,Math.max(30,(performance.now()-at)*3))};
   const vis=new IntersectionObserver(es=>{const on=es[0].isIntersecting;cancelAnimationFrame(raf);if(on&&!reduce)raf=requestAnimationFrame(step);else if(on)draw()});
   palette();new ResizeObserver(size).observe(cv);vis.observe(cv);matchMedia('(prefers-color-scheme: dark)').addEventListener('change',()=>{palette();draw()});
-  return{show(c){act=c;const g=GEO[c.id];tgt=[-g[0],-g[1]*.7];if(reduce){rot=tgt.slice();draw()}},redraw:draw};
+  return{show(c){act=c;dirty=true;const g=GEO[c.id];tgt=[-g[0],-g[1]*.7];if(reduce){rot=tgt.slice();draw()}},redraw:draw};
 })();
 let coreI=0,coreC=COUNTRIES[0];
 function cycleCore(){const c=COUNTRIES[coreI%COUNTRIES.length];coreC=c;coreFlag.src=flagSrc(c.code);coreCap.textContent=tx(c.name);globe.show(c);coreI++}
@@ -311,7 +325,9 @@ $('#chips').addEventListener('click',e=>{const o=e.target.closest('[data-open]')
     pop.style.left=left+'px';pop.style.top=top+'px';pop.style.transformOrigin=`${r.left+r.width/2-left}px -10px`};
   const open=()=>{fill();pop.classList.add('show');place();btn.setAttribute('aria-expanded','true');pop.querySelector('button')?.focus()};
   const close=(f=true)=>{pop.classList.remove('show');btn.setAttribute('aria-expanded','false');if(f)btn.focus()};
-  btn.onclick=()=>pop.classList.contains('show')?close():open();
+  // phones have the country cards right there, so the menu item scrolls to them instead of opening a list
+  btn.onclick=()=>{if(matchMedia('(max-width:900px)').matches)$('#countries').scrollIntoView({behavior:reduce?'auto':'smooth'});else pop.classList.contains('show')?close():open()};
+  {const nav=$('.nav');let y=scrollY;addEventListener('scroll',()=>{const n=scrollY;if(n<=140)nav.classList.remove('tight');else if(Math.abs(n-y)>8)nav.classList.toggle('tight',n>y);else return;y=n},{passive:true})}
   pop.addEventListener('click',e=>{const b=e.target.closest('button');if(b){close(false);openCountry(b.dataset.id,btn)}});
   pop.addEventListener('keydown',e=>{const bs=[...pop.querySelectorAll('button')],i=bs.indexOf(document.activeElement);
     if(e.key==='Escape')close();else if(['ArrowDown','ArrowRight'].includes(e.key)){e.preventDefault();bs[(i+1)%bs.length].focus()}else if(['ArrowUp','ArrowLeft'].includes(e.key)){e.preventDefault();bs[(i-1+bs.length)%bs.length].focus()}else if(e.key==='Tab')close(false)});
@@ -432,7 +448,7 @@ const ICON={food:'<path d="M4 11h16a8 8 0 0 1-16 0zM8 4v3M12 3v4M16 4v3"/>',craf
 function panelHTML(c,t){
   const s=S();
   if(t==='tourism')return tourHTML(c);
-  if(t==='overview')return`<div class="panel"><div class="stats">${['pop','area','unesco','arrivals'].map(k=>`<div style="--c1:${c.c1}"><b>${esc(tx(c.facts[k]))}</b><span>${esc(s[k])}</span></div>`).join('')}</div><div class="ov"><div><p class="intro">${esc(tx(c.intro))}</p>${c.note?`<p class="cnote">${esc(tx(c.note))}</p>`:''}</div><dl class="facts">${['capital','lang','cur','best','climate'].map(k=>`<div><dt>${esc(s[k])}</dt><dd>${esc(tx(c.facts[k]))}</dd></div>`).join('')}</dl></div></div>`;
+  if(t==='overview')return`<div class="panel"><div class="stats">${['pop','area','unesco','arrivals'].map(k=>`<div style="--c1:${c.c1}">${figure(tx(c.facts[k]))}<span>${esc(s[k])}</span></div>`).join('')}</div><div class="ov"><div><p class="intro">${esc(tx(c.intro))}</p>${c.note?`<p class="cnote">${esc(tx(c.note))}</p>`:''}</div><dl class="facts">${['capital','lang','cur','best','climate'].map(k=>`<div><dt>${esc(s[k])}</dt><dd>${esc(tx(c.facts[k]))}</dd></div>`).join('')}</dl></div></div>`;
   if(t==='history')return`<div class="panel"><ol class="tl">${c.history.map(h=>`<li><b>${esc(lang==='ar'?h[1]:h[0])}</b><p>${esc(lang==='ar'?h[3]:h[2])}</p></li>`).join('')}</ol></div>`;
   if(t==='places')return`<div class="panel places">${c.places.map(p=>`<article class="place">${photo(p.img,c,tx(p.n))}<div class="b">${p.c?`<div class="meta2"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>${esc(tx(p.c))}</div>`:''}<h3>${esc(tx(p.n))}</h3><p>${esc(tx(p.d))}</p>${p.t?`<p class="tip">${esc(s.tip)}: ${esc(tx(p.t))}</p>`:''}${p.u?`<span class="badge">${esc(s.unesco)}</span>`:''}</div></article>`).join('')}</div>`;
   if(t==='culture'){const secs=[['food','secFood'],['craft','secCraft'],['music','secMusic'],['nature','secNature']];
