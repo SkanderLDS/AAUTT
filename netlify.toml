@@ -7,12 +7,15 @@
   [headers.values]
     X-Content-Type-Options = "nosniff"
     X-Frame-Options = "DENY"
+    Content-Security-Policy = "frame-ancestors 'none'"
+    Strict-Transport-Security = "max-age=31536000"
+    Cross-Origin-Opener-Policy = "same-origin"
     Referrer-Policy = "strict-origin-when-cross-origin"
     Permissions-Policy = "camera=(), microphone=(), geolocation=()"
     # Preview only: keeps search engines away until the owner approves. Delete this line at launch.
     X-Robots-Tag = "noindex, nofollow"
 
-# Videos and posters: cache for a day so a repeat visit does not re-download them.
+# Photos: cache for a day so a repeat visit does not re-download them.
 [[headers]]
   for = "/media/*"
   [headers.values]

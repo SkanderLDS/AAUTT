@@ -1,35 +1,64 @@
-# What is live on the site (2026-12-20)
+# What is live on the site (2027-01-01)
 
-Banners chosen after looking at the candidate images (contact sheets), not by metadata alone.
-Credits are in `src/data_heroes.js` (`HC`) and shown in the country drawer and the footer.
+Every page photograph is a Wikimedia Commons file, resized and saved as WebP in `assets/media/img/` (1280 px and 640 px copies).
+Credits are in `src/data_heroes.js` (`HC` for countries, `PC` for the other pages) and shown on the page and in the footer.
+Each was chosen by looking at contact sheets, preferring landmarks, heritage and places of learning and worship over resort views.
 
-| Country | Banner (Commons file) | Author | Licence | Status |
-|---|---|---|---|---|
-| Egypt | Pyramids of the Giza Necropolis.jpg | KennyOMG | CC BY-SA 4.0 | kept |
-| Tunisia | Sidi Chebaan.jpg | Mohamed Moslem Mosbah | CC BY-SA 3.0 | kept |
-| Morocco | Chefchaouen-the-blue-city-of-morocco-with-palm-trees-and-the-mountain-view-in-the-backrgound.jpg | Badr Rachadi | CC BY-SA 4.0 | kept |
-| Algeria | Roman Ruins of Djemila in Sétif, Algeria.jpg | Alioueche Mokhtar | CC BY-SA 4.0 | kept |
-| Libya | Leptis Magna (29) (8288918733).jpg | joepyrek | CC BY-SA 2.0 | kept |
-| Sudan | Sudan, Nubian pyramids (31444835441).jpg | Nina R from Africa | CC BY 2.0 | **new** (was 796 px) |
-| Mauritania | Chinguetti-Vue Goblale Vieille ville.jpg | François COLIN | CC BY-SA 2.5 | kept |
-| Somalia | Lido Beach 2023C.jpg | Dan Sloan | CC BY-SA 2.0 | **new** (was 500 px) |
-| Djibouti | Lac assal (cropped).JPG | Benlilkon93 | CC BY-SA 4.0 | **new** (was a satellite image) |
-| Comoros | Friday Mosk.jpg | GeGki | CC BY-SA 4.0 | **new** (was 1024 px) |
-| Saudi Arabia | 27, Hegra (Mada'in Salih), Saudi Arabia.jpg | Following Hadrian | CC BY-SA 2.0 | new |
-| UAE | Dubai Skyline mit Burj Khalifa (cropped).jpg | Tim Reckmann | CC BY-SA 3.0 | new |
-| Qatar | Doha West Bay Skyline Qatar Jan 2020.jpg | Thameur Belghith | CC BY-SA 4.0 | new |
-| Bahrain | Bahrain Fort March 2015.JPG | Martin Falbisoner | CC BY-SA 4.0 | new |
-| Kuwait | Kuwait City Grand Mosque Exterior South Facade 5.jpg | Zairon | CC BY 4.0 | new |
-| Oman | Muscat, moschea del sultano qaboos, esterno 01.jpg | Francesco Bini | CC BY-SA 4.0 | new |
-| Yemen | Dragon blood trees in Socotra Island, Yemen.jpg | Valerian Guillot | CC BY 2.0 | new |
-| Iraq | مأذنة الملوية في سامراء Malwiya Minaret Samarra.jpg | حكمت العياشي | CC BY-SA 4.0 | new |
-| Syria | Krak des Chevaliers landscape (cropped).jpg | Ergo; derivative work: Nev1 | CC BY 2.0 | new |
-| Lebanon | BeirutPigeonRocksR.jpg | Elgaard | CC BY-SA 3.0 | new |
-| Jordan | Al-Khazneh (The Treasury) 2, Petra, Jordan.jpg | Vyacheslav Argenberg | CC BY 4.0 | new |
-| Palestine | Jerusalem-2013(2)-View of the Dome of the Rock & Temple Mount 02.jpg | Godot13 | CC BY-SA 4.0 | new |
+## Country banners
 
-Good alternates seen in the visual check: Mauritania, Richat Structure (ISS, public domain); Libya, Tadrart01 (Acacus); Somalia, Laas Geel 2024;
-Saudi Arabia, Riyadh skyline at sunset; Bahrain, Qal'at al-Bahrain wall; Iraq, Ziggurat of Ur; Egypt, Great Sphinx of Giza and Pyramid of Cheops.
+| Country | Commons file | Author | Licence |
+|---|---|---|---|
+| egypt | Great Sphinx of Giza and Pyramid of Cheops.jpg | kallerna | CC BY-SA 4.0 |
+| tunisia | Minaret et patio de la mosquée Zitouna au centre de la Médina de Tunis.jpg | T A | CC BY-SA 2.0 |
+| morocco | Ksar Aït Benhaddou, Marocco (أيت بن حدو، المغرب, ⴰⵢⵜ ⵃⴰⴷⴷⵓ).jpg | Petar Milošević | CC BY-SA 4.0 |
+| algeria | Roman Ruins of Djemila in Sétif, Algeria.jpg | Alioueche Mokhtar | CC BY-SA 4.0 |
+| libya | Ancient Theatre - Sabratha - Libya 07.jpg | Houss 2020 | CC BY-SA 4.0 |
+| sudan | Naqa Apedamak temple.jpg | User:LassiHU | CC BY-SA 4.0 |
+| mauritania | Chinguetti-Vue Goblale Vieille ville.jpg | François COLIN | CC BY-SA 2.5 |
+| somalia | Newly renovated Sayid Mohamed Abdulle monument in Mogadishu.jpg | AMISOM | CC0 |
+| djibouti | Salt deposits - Flickr - gailhampshire.jpg | gailhampshire from Cradley, Malvern, U.K | CC BY 2.0 |
+| comoros | Friday Mosk.jpg | GeGki | CC BY-SA 4.0 |
+| saudi | Great Mosque of Mecca1.jpg | Saudipics.com | CC BY-SA 4.0 |
+| uae | LouvreAD cuneiform.jpg | Boubloub | CC BY-SA 4.0 |
+| qatar | Doha - towards the islamic art museum.jpg | Chainwit. | CC BY-SA 4.0 |
+| bahrain | Qal'at al-Bahrain, Karbabad, Baréin, 2024-08-18, DD 67.jpg | Diego Delso | CC BY-SA 4.0 |
+| kuwait | Kuwait City Grand Mosque Exterior Grand Courtyard 3.jpg | Zairon | CC BY 4.0 |
+| oman | Muscat, moschea del sultano qaboos, esterno 01.jpg | Francesco Bini | CC BY-SA 4.0 |
+| yemen | شبام حضرموت.jpg | Mohammed faisal batheeb | CC BY-SA 4.0 |
+| iraq | مأذنة الملوية في سامراء Malwiya Minaret Samarra.jpg | حكمت العياشي | CC BY-SA 4.0 |
+| syria | Krak des Chevaliers landscape (cropped).jpg | Ergo; derivative work: Nev1 | CC BY 2.0 |
+| lebanon | Baalbek, Temple of Bacchus (6842814197).jpg | Arian Zwegers | CC BY 2.0 |
+| jordan | Al-Khazneh (The Treasury) 2, Petra, Jordan.jpg | Vyacheslav Argenberg | CC BY 4.0 |
+| palestine | Jerusalem-2013(2)-View of the Dome of the Rock & Temple Mount 02.jpg | Godot13 | CC BY-SA 4.0 |
+
+## Other page photographs
+
+| Used for | Commons file | Author | Licence |
+|---|---|---|---|
+| about | Medina old Town of Tunis.jpeg | IssamBarhoumi | CC BY-SA 3.0 |
+| tunis2027 | La Kasbah, Tunis, 16 janvier 2016.jpg | Habib M'henni | CC BY-SA 4.0 |
+| t-leisure | Plage agir djerba 2.jpg | Noomen9 | CC BY-SA 4.0 |
+| t-cultural | Templo funerario de Hatshepsut, Valle de las Reyes, Luxor, Egipto, 2022-04-03, DD 118.jpg | Diego Delso | CC BY-SA 4.0 |
+| t-archaeological | Dougga Theatre - Looking Down from the Top.jpg | Dennis G. Jarvis | CC BY-SA 2.0 |
+| t-religious | Große Moschee Kairouan 20260719 1.jpg | Z thomas | CC BY-SA 4.0 |
+| t-medical | Guelma-Hammam Meskhoutine.jpg | Michaelayda | CC BY-SA 3.0 |
+| t-business | Cité de la culture, Tunis 27 décembre 2014.jpg | Habib M'henni | CC BY-SA 4.0 |
+| t-education | University karawiyine.jpg | Momed.salhi | CC BY-SA 4.0 |
+| t-shopping | Souq Waqif, Doha, Catar, 2013-08-05, DD 09.JPG | Diego Delso | CC BY-SA 3.0 |
+| t-food | طبق كسكسي.jpg | HGGI 777 | CC BY-SA 4.0 |
+| t-art | Royal Opera House Muscat - Interior View I.jpg | Taha Al-Hayali | CC BY-SA 4.0 |
+| t-events | Amphithéâtre d'El Jem.jpg | Iheb Ezzaier | CC BY-SA 4.0 |
+| t-urban | Riyadh Skyline showing the King Abdullah Financial District (KAFD) and the famous Kingdom Tower .jpg | B.alotaby | CC BY-SA 4.0 |
+| t-eco | Dragon blood trees in Socotra Island, Yemen.jpg | Valerian Guillot | CC BY 2.0 |
+| t-adventure | Mountain in Wadi Rum, Jordan.jpg | Daniel Case | CC BY-SA 3.0 |
+| t-desert | Dunes in Wahiba Sands, Oman.jpg | Christoph Strässler | CC BY-SA 2.0 |
+| t-coastal | تنوع الاسماك والشعاب بمحمية رأس محمد.jpg | Heshamsamir | CC BY-SA 4.0 |
+| t-nature | Cedars of God reserve.jpg | Sleimanjoe7 | CC BY-SA 4.0 |
+| t-sports | Bahrain International Circuit.jpg | United Autosports | CC BY-SA 2.0 |
+| t-rural | Step Gardens of Jebel Akhdar - Oman.jpg | Ketan Mehta | CC BY-SA 3.0 |
+| t-cruise | Costa Victoria in Port Sultan Qaboos, Muscat, Oman 20120408 1.jpg | DXR | CC BY-SA 3.0 |
+
+`president.webp` is cropped from the Union's own leaflet. It is small (164 px); replace it with an original photo when one is available.
 
 ## Videos replaced (the two that YouTube reported as unusable)
 
@@ -40,37 +69,10 @@ Saudi Arabia, Riyadh skyline at sunset; Bahrain, Qal'at al-Bahrain wall; Iraq, Z
 
 Both were confirmed playing in the site's own player when served over http://localhost. The Sudan clip carries Polish on-screen titles.
 
-## Known caveats
+## Other media
 
-- The Tunisia banner (Sidi Bou Said terrace) has visible café guests; Commons licences cover the photo, not the people in it.
-- Banner pictures load from Wikimedia at runtime (CSP already allows `thumb.wikimedia.org`), so they only show when the site is online.
+The stock video montage and tourism-type loops were removed on 2027-01-01.
 
-## Footage on the site (2026-12-20)
-
-Local files in `assets/media/` (built into `dist/media/`). Credits are in `src/data_types.js` and in the footer; the clips were chosen after looking at contact sheets.
-All modern clips share one warm grade (slight contrast and saturation lift, warmer highlights, light vignette) and are silent.
-
-### Hero montage, 15.3 s (`hero-720.mp4`, `hero-360.mp4`)
-
-| Shot | Source | Creator | Licence |
-|---|---|---|---|
-| Giza, aerial | Pexels 10717893 | Blanka Og | Pexels licence |
-| Sidi Bou Said | Commons, Sidi Chebaan.jpg, panned (no suitable video found) | Mohamed Moslem Mosbah | CC BY-SA 3.0 |
-| Wadi Rum, aerial | Pexels 14874855 | Ezmari Nabizadeh | Pexels licence |
-| Marrakech street | Pexels 26731547 | So Kenobi | Pexels licence |
-
-### Tourism-type loops (17 clips, 6.5 s each, `types/`)
-
-Cultural: Pixabay 137535 (Natures_Embrace), Pexels 39890022 (Othmane Ettalbi). Religious: Pixabay 198048 (muhammadarhamamin77800), Pexels 31946772 (Earth PhotArt).
-Archaeological: Pexels 4361412 (Adrien Jacta), Pexels 20284255 (Matheus de Moraes Gugelmim). Desert: Pexels 38605571 (Irshad Ahmad), Pexels 7518266 (profile 47133254).
-Coastal: Pexels 20271099 (Adrien Jacta), Pixabay 117430 (puhoff), Pixabay 31926 (2427999). Nature: Pixabay 136748 (RyanHaddad), Pixabay 35785 (tayseeralfalah1).
-Cities and souqs: Pixabay 31956 (RicardoVallejos), Pixabay 48504 (winzerep), Pixabay 137604 and 137528 (Natures_Embrace).
-Pexels and Pixabay licences were read on 2026-12-20: free use and modification, no attribution required. Pexels creator names come from their profile handles.
-
-## Changes (2026-12-22)
-
-- Saudi Arabia banner: Commons, Great Mosque of Mecca1.jpg (3891 px), Saudipics.com, CC BY-SA 4.0.
-- The archive-film section was removed from the site.
 - Country tourism photos: every file, author and licence is recorded in `src/tourism/` and shown on the page.
 - Unsplash photos: 68 photos (Unsplash licence) on 36 places in 20 countries, listed with photographer and page in `tools/unsplash.json`. Each was looked at before use. Mauritania and Comoros have none: the searches returned nothing usable.
 - Country tourism clips: 36 Pexels clips (Pexels licence), listed with page, creator and file addresses in `tools/reels.json`. Posters were checked by eye. Creator names come from profile handles.
