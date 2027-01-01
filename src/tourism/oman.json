@@ -42,22 +42,6 @@
    ],
    "g": [
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Nizwa_%285%29.jpg/500px-Nizwa_%285%29.jpg",
-     "w": 4368,
-     "f": "Nizwa (5).jpg",
-     "a": "Andries Oudshoorn",
-     "l": "CC BY-SA 2.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/2.0"
-    },
-    {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Nizwa_by_night_03.jpg/500px-Nizwa_by_night_03.jpg",
-     "w": 4032,
-     "f": "Nizwa by night 03.jpg",
-     "a": "Davide Mauro",
-     "l": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
-    },
-    {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Men_in_Nizw%C3%A1%2C_Ad_Dakhiliyah.jpg/500px-Men_in_Nizw%C3%A1%2C_Ad_Dakhiliyah.jpg",
      "w": 7225,
      "f": "Men in Nizwá, Ad Dakhiliyah.jpg",
@@ -72,6 +56,14 @@
      "a": "Francesco Bini",
      "l": "CC BY-SA 4.0",
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Nizwa_%285%29.jpg/500px-Nizwa_%285%29.jpg",
+     "w": 4368,
+     "f": "Nizwa (5).jpg",
+     "a": "Andries Oudshoorn",
+     "l": "CC BY-SA 2.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/2.0"
     }
    ],
    "h": [
@@ -100,6 +92,14 @@
    ],
    "g": [
     {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Royal_Opera_House_Muscat_-_Outside_View_II.jpg/500px-Royal_Opera_House_Muscat_-_Outside_View_II.jpg",
+     "w": 4624,
+     "f": "Royal Opera House Muscat - Outside View II.jpg",
+     "a": "Taha Al-Hayali",
+     "l": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Royal_Opera_House_Muscat_2.jpg/500px-Royal_Opera_House_Muscat_2.jpg",
      "w": 4592,
      "f": "Royal Opera House Muscat 2.jpg",
@@ -108,25 +108,9 @@
      "lu": "https://creativecommons.org/licenses/by/2.0"
     },
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Royal_Opera_House%2CMuscat_Bridge.jpg/500px-Royal_Opera_House%2CMuscat_Bridge.jpg",
-     "w": 3897,
-     "f": "Royal Opera House,Muscat Bridge.jpg",
-     "a": "Pravinpisolkar",
-     "l": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
-    },
-    {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Royal_Opera_House_Muscat_-_Interior_View_I.jpg/500px-Royal_Opera_House_Muscat_-_Interior_View_I.jpg",
      "w": 4624,
      "f": "Royal Opera House Muscat - Interior View I.jpg",
-     "a": "Taha Al-Hayali",
-     "l": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
-    },
-    {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Royal_Opera_House_Muscat_-_Outside_View_II.jpg/500px-Royal_Opera_House_Muscat_-_Outside_View_II.jpg",
-     "w": 4624,
-     "f": "Royal Opera House Muscat - Outside View II.jpg",
      "a": "Taha Al-Hayali",
      "l": "CC BY-SA 4.0",
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
@@ -162,12 +146,12 @@
      "lu": "https://creativecommons.org/licenses/by/2.0"
     },
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Bahla_Fort%2C_Oman_%2836948538196%29.jpg/500px-Bahla_Fort%2C_Oman_%2836948538196%29.jpg",
-     "w": 4608,
-     "f": "Bahla Fort, Oman (36948538196).jpg",
-     "a": "Fabio Achilli from Milano, Italy",
-     "l": "CC BY 2.0",
-     "lu": "https://creativecommons.org/licenses/by/2.0"
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Bahla_Fort_-_panoramio_%281%29.jpg/500px-Bahla_Fort_-_panoramio_%281%29.jpg",
+     "w": 4288,
+     "f": "Bahla Fort - panoramio (1).jpg",
+     "a": "Gonzo Gooner",
+     "l": "CC BY 3.0",
+     "lu": "https://creativecommons.org/licenses/by/3.0"
     },
     {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Bahla_Fort_in_Oman_2.JPG/500px-Bahla_Fort_in_Oman_2.JPG",
@@ -176,14 +160,6 @@
      "a": "Dudva",
      "l": "CC BY-SA 4.0",
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
-    },
-    {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Bahla_Fort_-_panoramio_%281%29.jpg/500px-Bahla_Fort_-_panoramio_%281%29.jpg",
-     "w": 4288,
-     "f": "Bahla Fort - panoramio (1).jpg",
-     "a": "Gonzo Gooner",
-     "l": "CC BY 3.0",
-     "lu": "https://creativecommons.org/licenses/by/3.0"
     }
    ],
    "h": [
@@ -212,18 +188,6 @@
    ],
    "g": [
     {
-     "u": "https://images.unsplash.com/photo-1603966134455-e7a7d76d1c8e?ixid=M3wxMTczMTkwfDB8MXxzZWFyY2h8M3x8U3VsdGFuJTIwUWFib29zJTIwR3JhbmQlMjBNb3NxdWV8ZW58MXwwfHx8MTc5ODExMzkyOHww&ixlib=rb-4.1.0",
-     "w": 4303,
-     "a": "Saj Shafique",
-     "au": "https://unsplash.com/@saj_shafique"
-    },
-    {
-     "u": "https://images.unsplash.com/photo-1596891347912-212c389463b9?ixid=M3wxMTczMTkwfDB8MXxzZWFyY2h8NHx8U3VsdGFuJTIwUWFib29zJTIwR3JhbmQlMjBNb3NxdWV8ZW58MXwwfHx8MTc5ODExMzkyOHww&ixlib=rb-4.1.0",
-     "w": 4160,
-     "a": "Mr MaroX",
-     "au": "https://unsplash.com/@yeassin619"
-    },
-    {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Muscat%2C_moschea_del_sultano_qaboos%2C_cortile_03_cupola.jpg/500px-Muscat%2C_moschea_del_sultano_qaboos%2C_cortile_03_cupola.jpg",
      "w": 6720,
      "f": "Muscat, moschea del sultano qaboos, cortile 03 cupola.jpg",
@@ -232,10 +196,10 @@
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Sultan_Qaboos_Grand_Mosque_%2826%29.jpg/500px-Sultan_Qaboos_Grand_Mosque_%2826%29.jpg",
-     "w": 5000,
-     "f": "Sultan Qaboos Grand Mosque (26).jpg",
-     "a": "Mostafameraji",
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Muscat%2C_moschea_del_sultano_qaboos%2C_esterno_00%2C1.jpg/500px-Muscat%2C_moschea_del_sultano_qaboos%2C_esterno_00%2C1.jpg",
+     "w": 6000,
+     "f": "Muscat, moschea del sultano qaboos, esterno 00,1.jpg",
+     "a": "Francesco Bini",
      "l": "CC BY-SA 4.0",
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     },
@@ -248,12 +212,10 @@
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Muscat%2C_moschea_del_sultano_qaboos%2C_esterno_00%2C1.jpg/500px-Muscat%2C_moschea_del_sultano_qaboos%2C_esterno_00%2C1.jpg",
-     "w": 6000,
-     "f": "Muscat, moschea del sultano qaboos, esterno 00,1.jpg",
-     "a": "Francesco Bini",
-     "l": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+     "u": "https://images.unsplash.com/photo-1603966134455-e7a7d76d1c8e?ixid=M3wxMTczMTkwfDB8MXxzZWFyY2h8M3x8U3VsdGFuJTIwUWFib29zJTIwR3JhbmQlMjBNb3NxdWV8ZW58MXwwfHx8MTc5ODExMzkyOHww&ixlib=rb-4.1.0",
+     "w": 4303,
+     "a": "Saj Shafique",
+     "au": "https://unsplash.com/@saj_shafique"
     }
    ],
    "h": [
@@ -324,14 +286,6 @@
    ],
    "g": [
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/World_Heritage_Grave_Al_Ayn_Oman.JPG/500px-World_Heritage_Grave_Al_Ayn_Oman.JPG",
-     "w": 3535,
-     "f": "World Heritage Grave Al Ayn Oman.JPG",
-     "a": "F igy",
-     "l": "Public domain",
-     "lu": ""
-    },
-    {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Al_Ayn%2C_tombs_%286871088461%29.jpg/500px-Al_Ayn%2C_tombs_%286871088461%29.jpg",
      "w": 4272,
      "f": "Al Ayn, tombs (6871088461).jpg",
@@ -340,12 +294,12 @@
      "lu": "https://creativecommons.org/licenses/by/2.0"
     },
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Bat%2C_al-khutm_and_al-Ayn.jpg/500px-Bat%2C_al-khutm_and_al-Ayn.jpg",
-     "w": 4917,
-     "f": "Bat, al-khutm and al-Ayn.jpg",
-     "a": "SaraFida",
-     "l": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/World_Heritage_Grave_Al_Ayn_Oman.JPG/500px-World_Heritage_Grave_Al_Ayn_Oman.JPG",
+     "w": 3535,
+     "f": "World Heritage Grave Al Ayn Oman.JPG",
+     "a": "F igy",
+     "l": "Public domain",
+     "lu": ""
     },
     {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Dunst_Oman_scan0525_-_Wadi_Al-Ayn.jpg/500px-Dunst_Oman_scan0525_-_Wadi_Al-Ayn.jpg",
@@ -390,14 +344,6 @@
      "lu": "https://creativecommons.org/licenses/by/2.0"
     },
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Al_Baleed_Archaeological_Park.jpg/500px-Al_Baleed_Archaeological_Park.jpg",
-     "w": 4428,
-     "f": "Al Baleed Archaeological Park.jpg",
-     "a": "Juozas Šalna",
-     "l": "CC BY 2.0",
-     "lu": "https://creativecommons.org/licenses/by/2.0"
-    },
-    {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Al-Baleed_%28Zafar%2912.jpg/500px-Al-Baleed_%28Zafar%2912.jpg",
      "w": 2816,
      "f": "Al-Baleed (Zafar)12.jpg",
@@ -406,12 +352,12 @@
      "lu": "https://creativecommons.org/licenses/by/2.5"
     },
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Al_Baleed_park_famous_Fortress_in_Oman.jpg/500px-Al_Baleed_park_famous_Fortress_in_Oman.jpg",
-     "w": 2048,
-     "f": "Al Baleed park famous Fortress in Oman.jpg",
-     "a": "Mohthearthlover",
-     "l": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Al_Baleed_Archaeological_Park.jpg/500px-Al_Baleed_Archaeological_Park.jpg",
+     "w": 4428,
+     "f": "Al Baleed Archaeological Park.jpg",
+     "a": "Juozas Šalna",
+     "l": "CC BY 2.0",
+     "lu": "https://creativecommons.org/licenses/by/2.0"
     }
    ],
    "h": [
@@ -446,22 +392,6 @@
      "a": "Juozas Šalna",
      "l": "CC BY 2.0",
      "lu": "https://creativecommons.org/licenses/by/2.0"
-    },
-    {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/OM-sumhuram-weihrauchstr.jpg/500px-OM-sumhuram-weihrauchstr.jpg",
-     "w": 4741,
-     "f": "OM-sumhuram-weihrauchstr.jpg",
-     "a": "Balou46",
-     "l": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
-    },
-    {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Beach_of_the_Arabian_Sea.jpg/500px-Beach_of_the_Arabian_Sea.jpg",
-     "w": 6000,
-     "f": "Beach of the Arabian Sea.jpg",
-     "a": "Neux-Neux",
-     "l": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Sumharam.jpg/500px-Sumharam.jpg",
@@ -510,14 +440,6 @@
      "lu": "https://creativecommons.org/licenses/by/2.0"
     },
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Camel_in_Wahiba_Sands%2C_Oman.jpg/500px-Camel_in_Wahiba_Sands%2C_Oman.jpg",
-     "w": 8256,
-     "f": "Camel in Wahiba Sands, Oman.jpg",
-     "a": "Christoph Strässler",
-     "l": "CC BY-SA 2.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/2.0"
-    },
-    {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Camels_in_Wahiba_Sands%2C_Oman.jpg/500px-Camels_in_Wahiba_Sands%2C_Oman.jpg",
      "w": 8194,
      "f": "Camels in Wahiba Sands, Oman.jpg",
@@ -560,20 +482,20 @@
      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Rub_al_khali_sunset_Nov_2007.jpg/500px-Rub_al_khali_sunset_Nov_2007.jpg",
-     "w": 4000,
-     "f": "Rub al khali sunset Nov 2007.jpg",
-     "a": "Javierblas",
-     "l": "CC BY-SA 3.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/3.0/"
-    },
-    {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/09_proti_Hadramavtu_%289%29.jpg/500px-09_proti_Hadramavtu_%289%29.jpg",
      "w": 2272,
      "f": "09 proti Hadramavtu (9).jpg",
      "a": "Ljuba brank",
      "l": "CC BY-SA 3.0",
      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Rub_al_khali_sunset_Nov_2007.jpg/500px-Rub_al_khali_sunset_Nov_2007.jpg",
+     "w": 4000,
+     "f": "Rub al khali sunset Nov 2007.jpg",
+     "a": "Javierblas",
+     "l": "CC BY-SA 3.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/3.0/"
     }
    ],
    "h": [
@@ -610,28 +532,20 @@
      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Balcony_Walk%2C_Jebel_Shams%2C_Oman_%2836729358660%29.jpg/500px-Balcony_Walk%2C_Jebel_Shams%2C_Oman_%2836729358660%29.jpg",
-     "w": 4608,
-     "f": "Balcony Walk, Jebel Shams, Oman (36729358660).jpg",
-     "a": "Fabio Achilli from Milano, Italy",
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Khor_Ash_Sham_%2838529258240%29.jpg/500px-Khor_Ash_Sham_%2838529258240%29.jpg",
+     "w": 6529,
+     "f": "Khor Ash Sham (38529258240).jpg",
+     "a": "Robert Haandrikman",
      "l": "CC BY 2.0",
      "lu": "https://creativecommons.org/licenses/by/2.0"
     },
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Jebel_Qiwhi_%2816755252461%29.jpg/500px-Jebel_Qiwhi_%2816755252461%29.jpg",
-     "w": 4928,
-     "f": "Jebel Qiwhi (16755252461).jpg",
-     "a": "Laith Wark from Dubai, United Arab Emirates",
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Dhow_trip_in_the_fjords_of_Musandam%2C_Oman_%2836208102524%29.jpg/500px-Dhow_trip_in_the_fjords_of_Musandam%2C_Oman_%2836208102524%29.jpg",
+     "w": 6720,
+     "f": "Dhow trip in the fjords of Musandam, Oman (36208102524).jpg",
+     "a": "Robert Haandrikman",
      "l": "CC BY 2.0",
      "lu": "https://creativecommons.org/licenses/by/2.0"
-    },
-    {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Yemen_Highlands_%2810263628893%29.jpg/500px-Yemen_Highlands_%2810263628893%29.jpg",
-     "w": 5706,
-     "f": "Yemen Highlands (10263628893).jpg",
-     "a": "Rod Waddington from Kergunyah, Australia",
-     "l": "CC BY-SA 2.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/2.0"
     }
    ],
    "h": [
@@ -668,14 +582,6 @@
      "lu": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Ras_al-Jinz_beach_overview.jpg/500px-Ras_al-Jinz_beach_overview.jpg",
-     "w": 4032,
-     "f": "Ras al-Jinz beach overview.jpg",
-     "a": "Albinfo",
-     "l": "CC BY 4.0",
-     "lu": "https://creativecommons.org/licenses/by/4.0"
-    },
-    {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Dunst_Oman_scan0219_-_Morgenspaziergang.jpg/500px-Dunst_Oman_scan0219_-_Morgenspaziergang.jpg",
      "w": 6688,
      "f": "Dunst Oman scan0219 - Morgenspaziergang.jpg",
@@ -684,12 +590,12 @@
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Hazy_Coastal_View.jpg/500px-Hazy_Coastal_View.jpg",
-     "w": 4032,
-     "f": "Hazy Coastal View.jpg",
-     "a": "Daredeep33",
-     "l": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Ras_Al_Jinz_turtle_reserve_%2814746801408%29.jpg/500px-Ras_Al_Jinz_turtle_reserve_%2814746801408%29.jpg",
+     "w": 2816,
+     "f": "Ras Al Jinz turtle reserve (14746801408).jpg",
+     "a": "Kim Kash",
+     "l": "CC BY-SA 2.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/2.0"
     }
    ],
    "h": [
@@ -724,6 +630,22 @@
      "a": "Ji-Elle",
      "l": "CC BY-SA 3.0",
      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Wadi_Shab_2.jpg/500px-Wadi_Shab_2.jpg",
+     "w": 4912,
+     "f": "Wadi Shab 2.jpg",
+     "a": "albinfo",
+     "l": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Tiwi%2C_wadi_shabt%2C_06.jpg/500px-Tiwi%2C_wadi_shabt%2C_06.jpg",
+     "w": 4096,
+     "f": "Tiwi, wadi shabt, 06.jpg",
+     "a": "Francesco Bini",
+     "l": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    ],
    "h": [
@@ -752,25 +674,9 @@
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Dunst_Oman_scan0322_-_Burj_al_Nahda.jpg/500px-Dunst_Oman_scan0322_-_Burj_al_Nahda.jpg",
-     "w": 6804,
-     "f": "Dunst Oman scan0322 - Burj al Nahda.jpg",
-     "a": "Bernhard Dunst",
-     "l": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
-    },
-    {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Oman%2C_Salalah%2C_Haffa_Souq_%28Souq_al-Hosn%29%2C_Frankincense.jpg/500px-Oman%2C_Salalah%2C_Haffa_Souq_%28Souq_al-Hosn%29%2C_Frankincense.jpg",
      "w": 5016,
      "f": "Oman, Salalah, Haffa Souq (Souq al-Hosn), Frankincense.jpg",
-     "a": "Dr. Thomas Liptak",
-     "l": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
-    },
-    {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Oman%2C_Salalah%2C_Qasr_al-Hosn_Palace_2.jpg/500px-Oman%2C_Salalah%2C_Qasr_al-Hosn_Palace_2.jpg",
-     "w": 5116,
-     "f": "Oman, Salalah, Qasr al-Hosn Palace 2.jpg",
      "a": "Dr. Thomas Liptak",
      "l": "CC BY-SA 4.0",
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
@@ -810,14 +716,6 @@
      "lu": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Jebel_Shams_Balcony_Walk_Hike_2019.jpg/500px-Jebel_Shams_Balcony_Walk_Hike_2019.jpg",
-     "w": 6000,
-     "f": "Jebel Shams Balcony Walk Hike 2019.jpg",
-     "a": "Incredibleusername",
-     "l": "CC BY 4.0",
-     "lu": "https://creativecommons.org/licenses/by/4.0"
-    },
-    {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/View_from_the_Balcony_Walk_Hike_at_Jebel_Shams_2019.jpg/500px-View_from_the_Balcony_Walk_Hike_at_Jebel_Shams_2019.jpg",
      "w": 5393,
      "f": "View from the Balcony Walk Hike at Jebel Shams 2019.jpg",
@@ -826,12 +724,12 @@
      "lu": "https://creativecommons.org/licenses/by/4.0"
     },
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Jabal_Al_Jais.jpg/500px-Jabal_Al_Jais.jpg",
-     "w": 2592,
-     "f": "Jabal Al Jais.jpg",
-     "a": "Sumiya Anjum",
-     "l": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Jebel_Shams_Balcony_Walk_Hike_2019.jpg/500px-Jebel_Shams_Balcony_Walk_Hike_2019.jpg",
+     "w": 6000,
+     "f": "Jebel Shams Balcony Walk Hike 2019.jpg",
+     "a": "Incredibleusername",
+     "l": "CC BY 4.0",
+     "lu": "https://creativecommons.org/licenses/by/4.0"
     }
    ],
    "h": [
@@ -874,22 +772,6 @@
      "a": "Andries Oudshoorn",
      "l": "CC BY-SA 2.0",
      "lu": "https://creativecommons.org/licenses/by-sa/2.0"
-    },
-    {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Sayq_Plateau_Oman.jpg/500px-Sayq_Plateau_Oman.jpg",
-     "w": 3888,
-     "f": "Sayq Plateau Oman.jpg",
-     "a": "Marco Zanferrari",
-     "l": "CC BY-SA 2.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/2.0"
-    },
-    {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Hiking_on_the_Jebel_Akhdar%2C_Oman_%2836235658843%29.jpg/500px-Hiking_on_the_Jebel_Akhdar%2C_Oman_%2836235658843%29.jpg",
-     "w": 5145,
-     "f": "Hiking on the Jebel Akhdar, Oman (36235658843).jpg",
-     "a": "Robert Haandrikman",
-     "l": "CC BY 2.0",
-     "lu": "https://creativecommons.org/licenses/by/2.0"
     }
    ],
    "h": [
@@ -926,6 +808,14 @@
      "lu": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Oman%2C_Muscat%2C_Muttrah_Souq.jpg/500px-Oman%2C_Muscat%2C_Muttrah_Souq.jpg",
+     "w": 4753,
+     "f": "Oman, Muscat, Muttrah Souq.jpg",
+     "a": "Dr. Thomas Liptak",
+     "l": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Corniche_Streetscape_Muttrah.jpg/500px-Corniche_Streetscape_Muttrah.jpg",
      "w": 5160,
      "f": "Corniche Streetscape Muttrah.jpg",
@@ -940,14 +830,6 @@
      "a": "Andries Oudshoorn",
      "l": "CC BY-SA 2.0",
      "lu": "https://creativecommons.org/licenses/by-sa/2.0"
-    },
-    {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Oman%2C_Muscat%2C_Muttrah_Souq.jpg/500px-Oman%2C_Muscat%2C_Muttrah_Souq.jpg",
-     "w": 4753,
-     "f": "Oman, Muscat, Muttrah Souq.jpg",
-     "a": "Dr. Thomas Liptak",
-     "l": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    ],
    "h": [
@@ -992,14 +874,6 @@
      "lu": "https://creativecommons.org/licenses/by/2.0"
     },
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Costa_Victoria_in_Port_Sultan_Qaboos%2C_Muscat%2C_Oman_20120408_1.jpg/500px-Costa_Victoria_in_Port_Sultan_Qaboos%2C_Muscat%2C_Oman_20120408_1.jpg",
-     "w": 7932,
-     "f": "Costa Victoria in Port Sultan Qaboos, Muscat, Oman 20120408 1.jpg",
-     "a": "DXR",
-     "l": "CC BY-SA 3.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/3.0"
-    },
-    {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Sultan_Qaboos_Street_in_Muscat_2019-11-30.jpg/500px-Sultan_Qaboos_Street_in_Muscat_2019-11-30.jpg",
      "w": 4926,
      "f": "Sultan Qaboos Street in Muscat 2019-11-30.jpg",
@@ -1042,22 +916,6 @@
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Beach_view_of_Sur.jpg/500px-Beach_view_of_Sur.jpg",
-     "w": 5184,
-     "f": "Beach view of Sur.jpg",
-     "a": "Izeberg007",
-     "l": "CC0",
-     "lu": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
-    },
-    {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Street_along_beach%2C_Sur_%282%29_%2841956565651%29.jpg/500px-Street_along_beach%2C_Sur_%282%29_%2841956565651%29.jpg",
-     "w": 3973,
-     "f": "Street along beach, Sur (2) (41956565651).jpg",
-     "a": "Hans Birger Nilsen",
-     "l": "CC BY-SA 2.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/2.0"
-    },
-    {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Sur%2C_Oman_%2814%29.jpg/500px-Sur%2C_Oman_%2814%29.jpg",
      "w": 4368,
      "f": "Sur, Oman (14).jpg",
@@ -1079,50 +937,6 @@
     "Sur, Oman",
     "ولاية صور"
    ]
-  }
- ],
- "reels": [
-  {
-   "k": "rel",
-   "t": [
-    "Inside the Sultan Qaboos Grand Mosque",
-    "داخل جامع السلطان قابوس الأكبر"
-   ],
-   "hd": "https://videos.pexels.com/video-files/9308037/9308037-hd_1920_1080_30fps.mp4",
-   "max": "https://videos.pexels.com/video-files/9308037/9308037-uhd_3840_2160_30fps.mp4",
-   "q": "4K",
-   "v": false,
-   "poster": "https://images.pexels.com/videos/9308037/pexels-photo-9308037.jpeg",
-   "a": "Said Alrubkhi",
-   "page": "https://www.pexels.com/video/9308037/"
-  },
-  {
-   "k": "arc",
-   "t": [
-    "An Omani fort at sunset",
-    "قلعة عُمانية عند الغروب"
-   ],
-   "hd": "https://videos.pexels.com/video-files/30226373/12959202_1080_1920_30fps.mp4",
-   "max": "https://videos.pexels.com/video-files/30226373/12959204_2160_3840_30fps.mp4",
-   "q": "4K",
-   "v": true,
-   "poster": "https://images.pexels.com/videos/30226373/ancient-architecture-middle-east-oman-30226373.jpeg",
-   "a": "Cleireny",
-   "page": "https://www.pexels.com/video/30226373/"
-  },
-  {
-   "k": "sea",
-   "t": [
-    "Dhows in the fjords",
-    "السفن في الفيوردات"
-   ],
-   "hd": "https://videos.pexels.com/video-files/36852906/15614323_1080_1920_60fps.mp4",
-   "max": "https://videos.pexels.com/video-files/36852906/15614325_2160_3840_60fps.mp4",
-   "q": "4K",
-   "v": true,
-   "poster": "https://images.pexels.com/videos/36852906/pexels-photo-36852906.jpeg",
-   "a": "Siarhei Nester",
-   "page": "https://www.pexels.com/video/36852906/"
   }
  ]
 }

@@ -50,28 +50,20 @@
      "lu": "https://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/20100924_madaba59a.jpg/500px-20100924_madaba59a.jpg",
-     "w": 3872,
-     "f": "20100924 madaba59a.jpg",
-     "a": "Jean Housen",
-     "l": "CC BY-SA 3.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/3.0"
-    },
-    {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Jerusalem-Tower-of-David-V2-495.jpg/500px-Jerusalem-Tower-of-David-V2-495.jpg",
-     "w": 5472,
-     "f": "Jerusalem-Tower-of-David-V2-495.jpg",
-     "a": "Bukvoed",
-     "l": "CC BY 4.0",
-     "lu": "https://creativecommons.org/licenses/by/4.0"
-    },
-    {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Sapsaphas_Madaba.jpg/500px-Sapsaphas_Madaba.jpg",
      "w": 2560,
      "f": "Sapsaphas Madaba.jpg",
      "a": "Disdero",
      "l": "CC BY-SA 2.5",
      "lu": "https://creativecommons.org/licenses/by-sa/2.5"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/20100924_madaba59a.jpg/500px-20100924_madaba59a.jpg",
+     "w": 3872,
+     "f": "20100924 madaba59a.jpg",
+     "a": "Jean Housen",
+     "l": "CC BY-SA 3.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/3.0"
     }
    ],
    "h": [
@@ -138,14 +130,6 @@
    ],
    "g": [
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Um_er-Rasas_%28Kastrom_Mefa%27a%29-114820.jpg/500px-Um_er-Rasas_%28Kastrom_Mefa%27a%29-114820.jpg",
-     "w": 3872,
-     "f": "Um er-Rasas (Kastrom Mefa'a)-114820.jpg",
-     "a": "Maria Gropa",
-     "l": "CC BY-SA 3.0 igo",
-     "lu": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en"
-    },
-    {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Umm_ar-Rasas_Arcs.jpg/500px-Umm_ar-Rasas_Arcs.jpg",
      "w": 2500,
      "f": "Umm ar-Rasas Arcs.jpg",
@@ -154,20 +138,20 @@
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Umm_Rasas_House_ruins.JPG/500px-Umm_Rasas_House_ruins.JPG",
-     "w": 2592,
-     "f": "Umm Rasas House ruins.JPG",
-     "a": "Daniel Kirk",
-     "l": "Public domain",
-     "lu": ""
-    },
-    {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Umm_Rasas_Fisherman.JPG/500px-Umm_Rasas_Fisherman.JPG",
      "w": 2558,
      "f": "Umm Rasas Fisherman.JPG",
      "a": "Daniel Kirk",
      "l": "Public domain",
      "lu": ""
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Um_er-Rasas_%28Kastrom_Mefa%27a%29-114820.jpg/500px-Um_er-Rasas_%28Kastrom_Mefa%27a%29-114820.jpg",
+     "w": 3872,
+     "f": "Um er-Rasas (Kastrom Mefa'a)-114820.jpg",
+     "a": "Maria Gropa",
+     "l": "CC BY-SA 3.0 igo",
+     "lu": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en"
     }
    ],
    "h": [
@@ -196,12 +180,12 @@
    ],
    "g": [
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Jesus_baptism_site_-_River_Jordan_015.jpg/500px-Jesus_baptism_site_-_River_Jordan_015.jpg",
-     "w": 3888,
-     "f": "Jesus baptism site - River Jordan 015.jpg",
-     "a": "Bob McCaffrey",
-     "l": "CC BY-SA 2.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/2.0"
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Bethany_%285%29.JPG/500px-Bethany_%285%29.JPG",
+     "w": 3648,
+     "f": "Bethany (5).JPG",
+     "a": "Producer (talk)",
+     "l": "CC BY 2.5",
+     "lu": "https://creativecommons.org/licenses/by/2.5"
     },
     {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Al-Maghtas_-_Steps_to_the_baptism_pool.jpg/500px-Al-Maghtas_-_Steps_to_the_baptism_pool.jpg",
@@ -212,12 +196,12 @@
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Bethany_%285%29.JPG/500px-Bethany_%285%29.JPG",
-     "w": 3648,
-     "f": "Bethany (5).JPG",
-     "a": "Producer (talk)",
-     "l": "CC BY 2.5",
-     "lu": "https://creativecommons.org/licenses/by/2.5"
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Jesus_baptism_site_-_River_Jordan_015.jpg/500px-Jesus_baptism_site_-_River_Jordan_015.jpg",
+     "w": 3888,
+     "f": "Jesus baptism site - River Jordan 015.jpg",
+     "a": "Bob McCaffrey",
+     "l": "CC BY-SA 2.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/The_Baptism_Site_of_Jesus_Christ_8.JPG/500px-The_Baptism_Site_of_Jesus_Christ_8.JPG",
@@ -254,22 +238,6 @@
    ],
    "g": [
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Mount_Nebo_BW_6.JPG/500px-Mount_Nebo_BW_6.JPG",
-     "w": 3872,
-     "f": "Mount Nebo BW 6.JPG",
-     "a": "Berthold Werner",
-     "l": "CC BY 3.0",
-     "lu": "https://creativecommons.org/licenses/by/3.0"
-    },
-    {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/MtNeboBaptismal.jpg/500px-MtNeboBaptismal.jpg",
-     "w": 2560,
-     "f": "MtNeboBaptismal.jpg",
-     "a": "Disdero",
-     "l": "CC BY-SA 2.5",
-     "lu": "https://creativecommons.org/licenses/by-sa/2.5"
-    },
-    {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Jordan_D-028.jpg/500px-Jordan_D-028.jpg",
      "w": 3648,
      "f": "Jordan D-028.jpg",
@@ -284,6 +252,14 @@
      "a": "Vyacheslav Argenberg from Seattle, WA, USA",
      "l": "CC BY 2.0",
      "lu": "https://creativecommons.org/licenses/by/2.0"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Mount_Nebo_BW_6.JPG/500px-Mount_Nebo_BW_6.JPG",
+     "w": 3872,
+     "f": "Mount Nebo BW 6.JPG",
+     "a": "Berthold Werner",
+     "l": "CC BY 3.0",
+     "lu": "https://creativecommons.org/licenses/by/3.0"
     }
    ],
    "h": [
@@ -326,22 +302,6 @@
      "a": "xorge",
      "l": "CC BY-SA 2.0",
      "lu": "https://creativecommons.org/licenses/by-sa/2.0"
-    },
-    {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/King_Abdullah_I_Mosque2019.jpg/500px-King_Abdullah_I_Mosque2019.jpg",
-     "w": 4032,
-     "f": "King Abdullah I Mosque2019.jpg",
-     "a": "Aya Reyad",
-     "l": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
-    },
-    {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/King_Abdullah_Mosque_%28Blue_Mosque%29_%282%29.jpg/500px-King_Abdullah_Mosque_%28Blue_Mosque%29_%282%29.jpg",
-     "w": 4032,
-     "f": "King Abdullah Mosque (Blue Mosque) (2).jpg",
-     "a": "Ankur Panchbudhe",
-     "l": "CC BY 2.0",
-     "lu": "https://creativecommons.org/licenses/by/2.0"
     }
    ],
    "h": [
@@ -370,18 +330,6 @@
    ],
    "g": [
     {
-     "u": "https://images.unsplash.com/photo-1666689464584-eaf83dc3ac70?ixid=M3wxMTczMTkwfDB8MXxzZWFyY2h8OHx8UGV0cmElMjBKb3JkYW58ZW58MXwwfHx8MTc5ODExMzkyMnww&ixlib=rb-4.1.0",
-     "w": 3704,
-     "a": "Florin Gorgan",
-     "au": "https://unsplash.com/@laurentzziu"
-    },
-    {
-     "u": "https://images.unsplash.com/photo-1705628078563-966777473473?ixid=M3wxMTczMTkwfDB8MXxzZWFyY2h8Nnx8UGV0cmElMjBKb3JkYW58ZW58MXwwfHx8MTc5ODExMzkyMnww&ixlib=rb-4.1.0",
-     "w": 4926,
-     "a": "Moxin Wang",
-     "au": "https://unsplash.com/@baifaheipi"
-    },
-    {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Petra_-_Ad_Deir_facade.jpg/500px-Petra_-_Ad_Deir_facade.jpg",
      "w": 5712,
      "f": "Petra - Ad Deir facade.jpg",
@@ -398,20 +346,16 @@
      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/20100926_petra150.JPG/500px-20100926_petra150.JPG",
-     "w": 3872,
-     "f": "20100926 petra150.JPG",
-     "a": "Jean Housen",
-     "l": "CC BY-SA 3.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+     "u": "https://images.unsplash.com/photo-1705628078563-966777473473?ixid=M3wxMTczMTkwfDB8MXxzZWFyY2h8Nnx8UGV0cmElMjBKb3JkYW58ZW58MXwwfHx8MTc5ODExMzkyMnww&ixlib=rb-4.1.0",
+     "w": 4926,
+     "a": "Moxin Wang",
+     "au": "https://unsplash.com/@baifaheipi"
     },
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Temple_of_Dushares%2C_Petra.jpg/500px-Temple_of_Dushares%2C_Petra.jpg",
-     "w": 4032,
-     "f": "Temple of Dushares, Petra.jpg",
-     "a": "Pieter van Eekeren",
-     "l": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+     "u": "https://images.unsplash.com/photo-1666689464584-eaf83dc3ac70?ixid=M3wxMTczMTkwfDB8MXxzZWFyY2h8OHx8UGV0cmElMjBKb3JkYW58ZW58MXwwfHx8MTc5ODExMzkyMnww&ixlib=rb-4.1.0",
+     "w": 3704,
+     "a": "Florin Gorgan",
+     "au": "https://unsplash.com/@laurentzziu"
     }
    ],
    "h": [
@@ -458,14 +402,6 @@
      "a": "Petar Milošević",
      "l": "CC BY-SA 4.0",
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
-    },
-    {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Jerash_Jordan.jpg/500px-Jerash_Jordan.jpg",
-     "w": 3872,
-     "f": "Jerash Jordan.jpg",
-     "a": "The original uploader was Freedom's Falcon at Arabic Wikipedia.",
-     "l": "CC BY-SA 2.5",
-     "lu": "https://creativecommons.org/licenses/by-sa/2.5"
     }
    ],
    "h": [
@@ -494,14 +430,6 @@
    ],
    "g": [
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Qasr_Kharana_in_Jordan.jpg/500px-Qasr_Kharana_in_Jordan.jpg",
-     "w": 2600,
-     "f": "Qasr Kharana in Jordan.jpg",
-     "a": "High Contrast",
-     "l": "CC BY 3.0 de",
-     "lu": "https://creativecommons.org/licenses/by/3.0/de/deed.en"
-    },
-    {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Qusayr_Amra.jpg/500px-Qusayr_Amra.jpg",
      "w": 3408,
      "f": "Qusayr Amra.jpg",
@@ -510,20 +438,20 @@
      "lu": "https://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Jordan_Qusair_Amra_2013_0506.jpg/500px-Jordan_Qusair_Amra_2013_0506.jpg",
-     "w": 4928,
-     "f": "Jordan Qusair Amra 2013 0506.jpg",
-     "a": "Dosseman",
-     "l": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
-    },
-    {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Qasr_Amra_-_interior_-02.JPG/500px-Qasr_Amra_-_interior_-02.JPG",
      "w": 3264,
      "f": "Qasr Amra - interior -02.JPG",
      "a": "High Contrast",
      "l": "CC BY 3.0 de",
      "lu": "https://creativecommons.org/licenses/by/3.0/de/deed.en"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Jordan_Qusair_Amra_2013_0506.jpg/500px-Jordan_Qusair_Amra_2013_0506.jpg",
+     "w": 4928,
+     "f": "Jordan Qusair Amra 2013 0506.jpg",
+     "a": "Dosseman",
+     "l": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    ],
    "h": [
@@ -552,26 +480,6 @@
    ],
    "g": [
     {
-     "u": "https://images.unsplash.com/photo-1597245476963-1df51ad92718?ixid=M3wxMTczMTkwfDB8MXxzZWFyY2h8N3x8V2FkaSUyMFJ1bXxlbnwxfDB8fHwxNzk4MTEzOTM1fDA&ixlib=rb-4.1.0",
-     "w": 6335,
-     "a": "Rinaldo Vadi",
-     "au": "https://unsplash.com/@digitalrv46"
-    },
-    {
-     "u": "https://images.unsplash.com/photo-1602679480654-79bc06608aaf?ixid=M3wxMTczMTkwfDB8MXxzZWFyY2h8Mnx8V2FkaSUyMFJ1bXxlbnwxfDB8fHwxNzk4MTEzOTM1fDA&ixlib=rb-4.1.0",
-     "w": 4032,
-     "a": "lior dahan",
-     "au": "https://unsplash.com/@liordahan"
-    },
-    {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/A_cot%C3%A9_de_Khazali%2C_Wadi_Rum%2C_Jordan%2C_6.05.2010_-_panoramio.jpg/500px-A_cot%C3%A9_de_Khazali%2C_Wadi_Rum%2C_Jordan%2C_6.05.2010_-_panoramio.jpg",
-     "w": 3264,
-     "f": "A coté de Khazali, Wadi Rum, Jordan, 6.05.2010 - panoramio.jpg",
-     "a": "anagh",
-     "l": "CC BY-SA 3.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/3.0"
-    },
-    {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Mountain_in_Wadi_Rum%2C_Jordan.jpg/500px-Mountain_in_Wadi_Rum%2C_Jordan.jpg",
      "w": 3664,
      "f": "Mountain in Wadi Rum, Jordan.jpg",
@@ -580,18 +488,22 @@
      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Wadi_Rum_12.jpg/500px-Wadi_Rum_12.jpg",
-     "w": 5472,
-     "f": "Wadi Rum 12.jpg",
-     "a": "Tom Corser",
-     "l": "CC BY-SA 3.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+     "u": "https://images.unsplash.com/photo-1602679480654-79bc06608aaf?ixid=M3wxMTczMTkwfDB8MXxzZWFyY2h8Mnx8V2FkaSUyMFJ1bXxlbnwxfDB8fHwxNzk4MTEzOTM1fDA&ixlib=rb-4.1.0",
+     "w": 4032,
+     "a": "lior dahan",
+     "au": "https://unsplash.com/@liordahan"
     },
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Wadi_Rum_BW_6.JPG/500px-Wadi_Rum_BW_6.JPG",
-     "w": 3872,
-     "f": "Wadi Rum BW 6.JPG",
-     "a": "Berthold Werner",
+     "u": "https://images.unsplash.com/photo-1597245476963-1df51ad92718?ixid=M3wxMTczMTkwfDB8MXxzZWFyY2h8N3x8V2FkaSUyMFJ1bXxlbnwxfDB8fHwxNzk4MTEzOTM1fDA&ixlib=rb-4.1.0",
+     "w": 6335,
+     "a": "Rinaldo Vadi",
+     "au": "https://unsplash.com/@digitalrv46"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/A_cot%C3%A9_de_Khazali%2C_Wadi_Rum%2C_Jordan%2C_6.05.2010_-_panoramio.jpg/500px-A_cot%C3%A9_de_Khazali%2C_Wadi_Rum%2C_Jordan%2C_6.05.2010_-_panoramio.jpg",
+     "w": 3264,
+     "f": "A coté de Khazali, Wadi Rum, Jordan, 6.05.2010 - panoramio.jpg",
+     "a": "anagh",
      "l": "CC BY-SA 3.0",
      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
     }
@@ -630,26 +542,10 @@
      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Dana_Nature_Reserve_Capture.jpg/500px-Dana_Nature_Reserve_Capture.jpg",
-     "w": 3879,
-     "f": "Dana Nature Reserve Capture.jpg",
-     "a": "HudaZn",
-     "l": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
-    },
-    {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Dana_Biosphere_Reserve_-_view_point_03.jpg/500px-Dana_Biosphere_Reserve_-_view_point_03.jpg",
      "w": 4032,
      "f": "Dana Biosphere Reserve - view point 03.jpg",
      "a": "Davide Mauro",
-     "l": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
-    },
-    {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Bosc%27s_fringe-toed_lizards_%28Acanthodactylus_boskianus_asper%29_love_bite.jpg/500px-Bosc%27s_fringe-toed_lizards_%28Acanthodactylus_boskianus_asper%29_love_bite.jpg",
-     "w": 3210,
-     "f": "Bosc's fringe-toed lizards (Acanthodactylus boskianus asper) love bite.jpg",
-     "a": "Charles J. Sharp",
      "l": "CC BY-SA 4.0",
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     }
@@ -679,22 +575,6 @@
     "ممرات خشبية فوق المستنقعات وقلعة من البازلت الأسود ومحميات تجعلها رحلة يوم ممتعة من عمّان."
    ],
    "g": [
-    {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/20100922_qasralazrak42.JPG/500px-20100922_qasralazrak42.JPG",
-     "w": 3872,
-     "f": "20100922 qasralazrak42.JPG",
-     "a": "Jean Housen",
-     "l": "CC BY-SA 3.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/3.0"
-    },
-    {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Palm_oases_in_the_middle_of_the_Azraq_Desert.jpg/500px-Palm_oases_in_the_middle_of_the_Azraq_Desert.jpg",
-     "w": 4000,
-     "f": "Palm oases in the middle of the Azraq Desert.jpg",
-     "a": "Mohammad hajeer",
-     "l": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
-    },
     {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Azraq_view.jpg/500px-Azraq_view.jpg",
      "w": 2048,
@@ -744,30 +624,6 @@
      "a": "Joi Ito",
      "l": "CC BY 2.0",
      "lu": "https://creativecommons.org/licenses/by/2.0"
-    },
-    {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/20100927_aqaba023.JPG/500px-20100927_aqaba023.JPG",
-     "w": 3872,
-     "f": "20100927 aqaba023.JPG",
-     "a": "Jean Housen",
-     "l": "CC BY-SA 3.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/3.0"
-    },
-    {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Aqaba_Mosque.jpg/500px-Aqaba_Mosque.jpg",
-     "w": 4000,
-     "f": "Aqaba Mosque.jpg",
-     "a": "xorge",
-     "l": "CC BY-SA 2.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/2.0"
-    },
-    {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Sunset_in_Aqaba.jpg/500px-Sunset_in_Aqaba.jpg",
-     "w": 4561,
-     "f": "Sunset in Aqaba.jpg",
-     "a": "Alexey Komarov",
-     "l": "CC BY 2.0",
-     "lu": "https://creativecommons.org/licenses/by/2.0"
     }
    ],
    "h": [
@@ -802,22 +658,6 @@
      "a": "Adergham2017",
      "l": "CC BY-SA 4.0",
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
-    },
-    {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Mohamed_Ali%27s_castle.jpg/500px-Mohamed_Ali%27s_castle.jpg",
-     "w": 2048,
-     "f": "Mohamed Ali's castle.jpg",
-     "a": "Looma96",
-     "l": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
-    },
-    {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Fortaleza_-_panoramio_%282%29.jpg/500px-Fortaleza_-_panoramio_%282%29.jpg",
-     "w": 1840,
-     "f": "Fortaleza - panoramio (2).jpg",
-     "a": "Jimmy Gómez N",
-     "l": "CC BY-SA 3.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Pharaon_Island_%28997008872599305171.jpg/500px-Pharaon_Island_%28997008872599305171.jpg",
@@ -858,6 +698,14 @@
      "w": 3072,
      "f": "Sinai, Egypt, Canyon through the mountains.jpg",
      "a": "Vyacheslav Argenberg",
+     "l": "CC BY 4.0",
+     "lu": "https://creativecommons.org/licenses/by/4.0"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Aqaba_Fort_may_2024_by_najehphoto_%288%29.jpg/500px-Aqaba_Fort_may_2024_by_najehphoto_%288%29.jpg",
+     "w": 4080,
+     "f": "Aqaba Fort may 2024 by najehphoto (8).jpg",
+     "a": "Justwiki",
      "l": "CC BY 4.0",
      "lu": "https://creativecommons.org/licenses/by/4.0"
     }
@@ -902,14 +750,6 @@
      "a": "لا روسا",
      "l": "CC BY-SA 4.0",
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
-    },
-    {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Dead_Sea_Coastal_Erosion_March_2012.JPG/500px-Dead_Sea_Coastal_Erosion_March_2012.JPG",
-     "w": 4000,
-     "f": "Dead Sea Coastal Erosion March 2012.JPG",
-     "a": "Wilson44691",
-     "l": "CC BY-SA 3.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/3.0"
     }
    ],
    "h": [
@@ -934,10 +774,18 @@
    ],
    "g": [
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/20100924_wadi_mujib01.JPG/500px-20100924_wadi_mujib01.JPG",
-     "w": 3872,
-     "f": "20100924 wadi mujib01.JPG",
-     "a": "Jean Housen",
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/17_Wadi_Mujib_Malaqi_Trail_-_In_the_Siq_-_panoramio.jpg/500px-17_Wadi_Mujib_Malaqi_Trail_-_In_the_Siq_-_panoramio.jpg",
+     "w": 2048,
+     "f": "17 Wadi Mujib Malaqi Trail - In the Siq - panoramio.jpg",
+     "a": "hikinginjordan",
+     "l": "CC BY-SA 3.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/12_Wadi_Mujib_Malaqi_Trail_-Mujib_River_-_panoramio.jpg/500px-12_Wadi_Mujib_Malaqi_Trail_-Mujib_River_-_panoramio.jpg",
+     "w": 2048,
+     "f": "12 Wadi Mujib Malaqi Trail -Mujib River - panoramio.jpg",
+     "a": "hikinginjordan",
      "l": "CC BY-SA 3.0",
      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
     },
@@ -948,22 +796,6 @@
      "a": "Fallaner",
      "l": "CC BY-SA 4.0",
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
-    },
-    {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Jordan_2021_P133_Mujib_Dam.jpg/500px-Jordan_2021_P133_Mujib_Dam.jpg",
-     "w": 5184,
-     "f": "Jordan 2021 P133 Mujib Dam.jpg",
-     "a": "Fallaner",
-     "l": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
-    },
-    {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Jordanien_Wadi_Mujib_05.JPG/500px-Jordanien_Wadi_Mujib_05.JPG",
-     "w": 3444,
-     "f": "Jordanien Wadi Mujib 05.JPG",
-     "a": "Zairon",
-     "l": "CC BY-SA 3.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/3.0"
     }
    ],
    "h": [
@@ -992,20 +824,20 @@
    ],
    "g": [
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Ajlun_Forest_Reserve_09.jpg/500px-Ajlun_Forest_Reserve_09.jpg",
-     "w": 4000,
-     "f": "Ajlun Forest Reserve 09.jpg",
-     "a": "Mohammad hajeer",
-     "l": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
-    },
-    {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Ajloun_forests_JO_2.jpg/500px-Ajloun_forests_JO_2.jpg",
      "w": 3264,
      "f": "Ajloun forests JO 2.jpg",
      "a": "Freedom's Falcon",
      "l": "CC BY-SA 3.0",
      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Ajlun_Forest_Reserve_09.jpg/500px-Ajlun_Forest_Reserve_09.jpg",
+     "w": 4000,
+     "f": "Ajlun Forest Reserve 09.jpg",
+     "a": "Mohammad hajeer",
+     "l": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    ],
    "h": [
@@ -1042,12 +874,12 @@
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Amman_-_Roman_Theatre_seen_from_the_Citadel.jpg/500px-Amman_-_Roman_Theatre_seen_from_the_Citadel.jpg",
-     "w": 5712,
-     "f": "Amman - Roman Theatre seen from the Citadel.jpg",
-     "a": "Alena Belova for Exhibo",
-     "l": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Amman_-_panoramio_%286%29.jpg/500px-Amman_-_panoramio_%286%29.jpg",
+     "w": 4896,
+     "f": "Amman - panoramio (6).jpg",
+     "a": "el ui",
+     "l": "CC BY 3.0",
+     "lu": "https://creativecommons.org/licenses/by/3.0"
     },
     {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Amm%C3%A1n%2C_pohled_na_%C5%99%C3%ADmsk%C3%A9_divadlo.jpg/500px-Amm%C3%A1n%2C_pohled_na_%C5%99%C3%ADmsk%C3%A9_divadlo.jpg",
@@ -1056,14 +888,6 @@
      "a": "I would appreciate being notified if you use my work outside Wikimedia. More of ",
      "l": "CC BY-SA 4.0",
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
-    },
-    {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Amman_-_panoramio_%286%29.jpg/500px-Amman_-_panoramio_%286%29.jpg",
-     "w": 4896,
-     "f": "Amman - panoramio (6).jpg",
-     "a": "el ui",
-     "l": "CC BY 3.0",
-     "lu": "https://creativecommons.org/licenses/by/3.0"
     }
    ],
    "h": [
@@ -1092,22 +916,6 @@
    ],
    "g": [
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Amman_Citadel_140.JPG/500px-Amman_Citadel_140.JPG",
-     "w": 4896,
-     "f": "Amman Citadel 140.JPG",
-     "a": "Tarawneh",
-     "l": "CC BY-SA 3.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/3.0"
-    },
-    {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Amman_Citadel_P1090449.JPG/500px-Amman_Citadel_P1090449.JPG",
-     "w": 4000,
-     "f": "Amman Citadel P1090449.JPG",
-     "a": "Deror_avi",
-     "l": "CC BY-SA 3.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/3.0"
-    },
-    {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/The_Temple_of_Hercules%2C_built_between_162_and_166_AD_when_Geminius_Marcianus_was_governor_of_the_Province_of_Arabia%2C_Amman_Citadel%2C_Jordan_%2838506963415%29.jpg/500px-The_Temple_of_Hercules%2C_built_between_162_and_166_AD_when_Geminius_Marcianus_was_governor_of_the_Province_of_Arabia%2C_Amman_Citadel%2C_Jordan_%2838506963415%29.jpg",
      "w": 4908,
      "f": "The Temple of Hercules, built between 162 and 166 AD when Geminius Marcianus was governor of the Province of Arabia, Amman Citadel, Jordan (38506963415).jpg",
@@ -1122,6 +930,14 @@
      "a": "ほっきー",
      "l": "CC0",
      "lu": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Amman_Citadel_140.JPG/500px-Amman_Citadel_140.JPG",
+     "w": 4896,
+     "f": "Amman Citadel 140.JPG",
+     "a": "Tarawneh",
+     "l": "CC BY-SA 3.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/3.0"
     }
    ],
    "h": [
@@ -1150,14 +966,6 @@
      "w": 4665,
      "f": "Al-Salt City.jpg",
      "a": "Hassan Bushnaq",
-     "l": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
-    },
-    {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Al_Salt_-_Jordan.jpg/500px-Al_Salt_-_Jordan.jpg",
-     "w": 4160,
-     "f": "Al Salt - Jordan.jpg",
-     "a": "Abdelrazzaq al dabbas",
      "l": "CC BY-SA 4.0",
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     },
@@ -1191,64 +999,6 @@
     "As-Salt",
     "السلط"
    ]
-  }
- ],
- "reels": [
-  {
-   "k": "arc",
-   "t": [
-    "The Treasury through the Siq",
-    "الخزنة من خلال السيق"
-   ],
-   "hd": "https://videos.pexels.com/video-files/4361420/4361420-hd_1920_1080_25fps.mp4",
-   "max": "https://videos.pexels.com/video-files/4361420/4361420-uhd_3840_2160_25fps.mp4",
-   "q": "4K",
-   "v": false,
-   "poster": "https://images.pexels.com/videos/4361420/pexels-photo-4361420.jpeg",
-   "a": "Adrien Jacta",
-   "page": "https://www.pexels.com/video/4361420/"
-  },
-  {
-   "k": "arc",
-   "t": [
-    "First sight of the Treasury",
-    "أول إطلالة على الخزنة"
-   ],
-   "hd": "https://videos.pexels.com/video-files/35225085/14923755_1080_1920_30fps.mp4",
-   "max": "https://videos.pexels.com/video-files/35225085/14923757_2160_3840_30fps.mp4",
-   "q": "4K",
-   "v": true,
-   "poster": "https://images.pexels.com/videos/35225085/pexels-photo-35225085.jpeg",
-   "a": "Sefa Demirtas",
-   "page": "https://www.pexels.com/video/35225085/"
-  },
-  {
-   "k": "des",
-   "t": [
-    "Wadi Rum from above",
-    "وادي رم من الأعلى"
-   ],
-   "hd": "https://videos.pexels.com/video-files/38605571/16396316_1920_1080_60fps.mp4",
-   "max": "https://videos.pexels.com/video-files/38605571/16396318_3840_2160_60fps.mp4",
-   "q": "4K",
-   "v": false,
-   "poster": "https://images.pexels.com/videos/38605571/pexels-photo-38605571.jpeg",
-   "a": "Irshad Ahmad",
-   "page": "https://www.pexels.com/video/38605571/"
-  },
-  {
-   "k": "des",
-   "t": [
-    "Over the Wadi Rum reserve",
-    "فوق محمية وادي رم"
-   ],
-   "hd": "https://videos.pexels.com/video-files/14874855/14874855-hd_1920_1080_30fps.mp4",
-   "max": "https://videos.pexels.com/video-files/14874855/14874855-uhd_3840_2160_30fps.mp4",
-   "q": "4K",
-   "v": false,
-   "poster": "https://images.pexels.com/videos/14874855/pexels-photo-14874855.jpeg",
-   "a": "Ezmari Nabizadeh",
-   "page": "https://www.pexels.com/video/14874855/"
   }
  ]
 }

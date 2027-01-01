@@ -42,9 +42,9 @@
    ],
    "g": [
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Muharraq_Bayt_Shaikh_Isa_bin_Ali_1.jpg/500px-Muharraq_Bayt_Shaikh_Isa_bin_Ali_1.jpg",
-     "w": 4592,
-     "f": "Muharraq Bayt Shaikh Isa bin Ali 1.jpg",
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Muharraq_Bayt_Siyadi_Minarett.jpg/500px-Muharraq_Bayt_Siyadi_Minarett.jpg",
+     "w": 4150,
+     "f": "Muharraq Bayt Siyadi Minarett.jpg",
      "a": "Zairon",
      "l": "CC BY-SA 4.0",
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
@@ -58,10 +58,18 @@
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Muharraq_Suq.jpg/500px-Muharraq_Suq.jpg",
-     "w": 3894,
-     "f": "Muharraq Suq.jpg",
-     "a": "Gasschh",
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Muharraq_Bayt_Shaikh_Isa_bin_Ali_1.jpg/500px-Muharraq_Bayt_Shaikh_Isa_bin_Ali_1.jpg",
+     "w": 4592,
+     "f": "Muharraq Bayt Shaikh Isa bin Ali 1.jpg",
+     "a": "Zairon",
+     "l": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Muharraq_17.jpg/500px-Muharraq_17.jpg",
+     "w": 3935,
+     "f": "Muharraq 17.jpg",
+     "a": "Dobroš",
      "l": "CC BY-SA 4.0",
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     }
@@ -92,6 +100,14 @@
    ],
    "g": [
     {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Manama_Bahrain_National_Museum_Exterior_1.jpg/500px-Manama_Bahrain_National_Museum_Exterior_1.jpg",
+     "w": 4263,
+     "f": "Manama Bahrain National Museum Exterior 1.jpg",
+     "a": "Zairon",
+     "l": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Hellenic_tombstones_from_Bahrain_National_Museum.jpg/500px-Hellenic_tombstones_from_Bahrain_National_Museum.jpg",
      "w": 2048,
      "f": "Hellenic tombstones from Bahrain National Museum.jpg",
@@ -100,17 +116,9 @@
      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Oil_lamps_in_museum_Bahrain_A256.jpg/500px-Oil_lamps_in_museum_Bahrain_A256.jpg",
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Clay_coffin_from_Bahrain_National_Museum_A123.jpg/500px-Clay_coffin_from_Bahrain_National_Museum_A123.jpg",
      "w": 2048,
-     "f": "Oil lamps in museum Bahrain A256.jpg",
-     "a": "Ciacho5",
-     "l": "CC BY-SA 3.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/3.0"
-    },
-    {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Seals_from_Dilmun_A112.JPG/500px-Seals_from_Dilmun_A112.JPG",
-     "w": 2048,
-     "f": "Seals from Dilmun A112.JPG",
+     "f": "Clay coffin from Bahrain National Museum A123.jpg",
      "a": "Ciacho5",
      "l": "CC BY-SA 3.0",
      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
@@ -184,14 +192,6 @@
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/AlFatehMosque.jpg/500px-AlFatehMosque.jpg",
-     "w": 6000,
-     "f": "AlFatehMosque.jpg",
-     "a": "XIDME",
-     "l": "CC BY 4.0",
-     "lu": "https://creativecommons.org/licenses/by/4.0"
-    },
-    {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/MainPrayerHallFromMehrabofAlFatehMosque.jpg/500px-MainPrayerHallFromMehrabofAlFatehMosque.jpg",
      "w": 2560,
      "f": "MainPrayerHallFromMehrabofAlFatehMosque.jpg",
@@ -204,6 +204,14 @@
      "w": 2560,
      "f": "Main Al-Fateh Mosque Entrance, Bahrain.jpg",
      "a": "Ahmed Sadoon",
+     "l": "CC BY 4.0",
+     "lu": "https://creativecommons.org/licenses/by/4.0"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/AlFatehMosque.jpg/500px-AlFatehMosque.jpg",
+     "w": 6000,
+     "f": "AlFatehMosque.jpg",
+     "a": "XIDME",
      "l": "CC BY 4.0",
      "lu": "https://creativecommons.org/licenses/by/4.0"
     }
@@ -234,18 +242,6 @@
    ],
    "g": [
     {
-     "u": "https://images.unsplash.com/photo-1609097160192-8a8709d2537f?ixid=M3wxMTczMTkwfDB8MXxzZWFyY2h8NXx8QmFocmFpbiUyMGZvcnR8ZW58MXwwfHx8MTc5ODExMzkyN3ww&ixlib=rb-4.1.0",
-     "w": 4608,
-     "a": "Omaima Mosharaf",
-     "au": "https://unsplash.com/@omaimamosharaf"
-    },
-    {
-     "u": "https://images.unsplash.com/photo-1716740975436-e973756e526c?ixid=M3wxMTczMTkwfDB8MXxzZWFyY2h8NHx8QmFocmFpbiUyMGZvcnR8ZW58MXwwfHx8MTc5ODExMzkyN3ww&ixlib=rb-4.1.0",
-     "w": 6240,
-     "a": "Aritra Roy",
-     "au": "https://unsplash.com/@aritraroys"
-    },
-    {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Bahrain_Fort_March_2015.JPG/500px-Bahrain_Fort_March_2015.JPG",
      "w": 4957,
      "f": "Bahrain Fort March 2015.JPG",
@@ -254,18 +250,16 @@
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
+     "u": "https://images.unsplash.com/photo-1716740975436-e973756e526c?ixid=M3wxMTczMTkwfDB8MXxzZWFyY2h8NHx8QmFocmFpbiUyMGZvcnR8ZW58MXwwfHx8MTc5ODExMzkyN3ww&ixlib=rb-4.1.0",
+     "w": 6240,
+     "a": "Aritra Roy",
+     "au": "https://unsplash.com/@aritraroys"
+    },
+    {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Manama_Qal%27at_al-Bahrain_Moat_3.jpg/500px-Manama_Qal%27at_al-Bahrain_Moat_3.jpg",
      "w": 4553,
      "f": "Manama Qal'at al-Bahrain Moat 3.jpg",
      "a": "Zairon",
-     "l": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
-    },
-    {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Qal%27at_al-Bahrain%2C_Karbabad%2C_Bar%C3%A9in%2C_2024-08-18%2C_DD_51.jpg/500px-Qal%27at_al-Bahrain%2C_Karbabad%2C_Bar%C3%A9in%2C_2024-08-18%2C_DD_51.jpg",
-     "w": 8491,
-     "f": "Qal'at al-Bahrain, Karbabad, Baréin, 2024-08-18, DD 51.jpg",
-     "a": "Diego Delso",
      "l": "CC BY-SA 4.0",
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     },
@@ -346,18 +340,18 @@
    ],
    "g": [
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Tree_of_life_at_night.jpg/500px-Tree_of_life_at_night.jpg",
-     "w": 5553,
-     "f": "Tree of life at night.jpg",
-     "a": "Desmondgomez",
-     "l": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
-    },
-    {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Tree_of_Life%2C_Bahrain_-_%E0%B4%9C%E0%B5%80%E0%B4%B5%E0%B4%A8%E0%B5%8D%E0%B4%B1%E0%B5%86_%E0%B4%AE%E0%B4%B0%E0%B4%82%2C_%E0%B4%AC%E0%B4%B9%E0%B5%8D%E0%B4%B1%E0%B5%88%E0%B5%BB_01.JPG/500px-Tree_of_Life%2C_Bahrain_-_%E0%B4%9C%E0%B5%80%E0%B4%B5%E0%B4%A8%E0%B5%8D%E0%B4%B1%E0%B5%86_%E0%B4%AE%E0%B4%B0%E0%B4%82%2C_%E0%B4%AC%E0%B4%B9%E0%B5%8D%E0%B4%B1%E0%B5%88%E0%B5%BB_01.JPG",
      "w": 3648,
      "f": "Tree of Life, Bahrain - ജീവന്റെ മരം, ബഹ്റൈൻ 01.JPG",
      "a": "കാക്കര",
+     "l": "CC BY-SA 3.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Tree_of_Life_Bahrain.jpg/500px-Tree_of_Life_Bahrain.jpg",
+     "w": 4272,
+     "f": "Tree of Life Bahrain.jpg",
+     "a": "Alawadhi3000",
      "l": "CC BY-SA 3.0",
      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
     },
@@ -370,12 +364,12 @@
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Tree_of_Life_Bahrain.jpg/500px-Tree_of_Life_Bahrain.jpg",
-     "w": 4272,
-     "f": "Tree of Life Bahrain.jpg",
-     "a": "Alawadhi3000",
-     "l": "CC BY-SA 3.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Tree_of_life_at_night.jpg/500px-Tree_of_life_at_night.jpg",
+     "w": 5553,
+     "f": "Tree of life at night.jpg",
+     "a": "Desmondgomez",
+     "l": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    ],
    "h": [
@@ -410,6 +404,22 @@
      "a": "Nepenthes",
      "l": "CC BY-SA 4.0",
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Wild_Flamingos_%283210517262%29.jpg/500px-Wild_Flamingos_%283210517262%29.jpg",
+     "w": 3264,
+     "f": "Wild Flamingos (3210517262).jpg",
+     "a": "Peter Dowley from Dubai, United Arab Emirates",
+     "l": "CC BY 2.0",
+     "lu": "https://creativecommons.org/licenses/by/2.0"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Relaxed_border_post_%283210523316%29.jpg/500px-Relaxed_border_post_%283210523316%29.jpg",
+     "w": 3264,
+     "f": "Relaxed border post (3210523316).jpg",
+     "a": "Peter Dowley from Dubai, United Arab Emirates",
+     "l": "CC BY 2.0",
+     "lu": "https://creativecommons.org/licenses/by/2.0"
     }
    ],
    "h": [
@@ -446,12 +456,12 @@
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Arad_Qalat_Arad_Blick_auf_Manama_2.jpg/500px-Arad_Qalat_Arad_Blick_auf_Manama_2.jpg",
-     "w": 4483,
-     "f": "Arad Qalat Arad Blick auf Manama 2.jpg",
-     "a": "Zairon",
-     "l": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Arad_Fort%2C_Bahrain%2C_15th_century_%281%29.jpg/500px-Arad_Fort%2C_Bahrain%2C_15th_century_%281%29.jpg",
+     "w": 4000,
+     "f": "Arad Fort, Bahrain, 15th century (1).jpg",
+     "a": "Richard Mortel",
+     "l": "CC BY 2.0",
+     "lu": "https://creativecommons.org/licenses/by/2.0"
     },
     {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Arad_Qalat_Arad_Inner_Courtyard_01.jpg/500px-Arad_Qalat_Arad_Inner_Courtyard_01.jpg",
@@ -460,14 +470,6 @@
      "a": "Zairon",
      "l": "CC BY-SA 4.0",
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
-    },
-    {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Arad_Fort%2C_Bahrain%2C_15th_century_%281%29.jpg/500px-Arad_Fort%2C_Bahrain%2C_15th_century_%281%29.jpg",
-     "w": 4000,
-     "f": "Arad Fort, Bahrain, 15th century (1).jpg",
-     "a": "Richard Mortel",
-     "l": "CC BY 2.0",
-     "lu": "https://creativecommons.org/licenses/by/2.0"
     }
    ],
    "h": [
@@ -525,14 +527,6 @@
     "خليج هادئ تتجمع فيه الطيور الخواضة عند الجزر."
    ],
    "g": [
-    {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/RAS_SANAD_MANGROVE_FOREST_%28cropped%29.jpg/500px-RAS_SANAD_MANGROVE_FOREST_%28cropped%29.jpg",
-     "w": 4694,
-     "f": "RAS SANAD MANGROVE FOREST (cropped).jpg",
-     "a": "Nkssrinivas",
-     "l": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
-    },
     {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Rosaflamingo_Tubli_Bay3.jpg/500px-Rosaflamingo_Tubli_Bay3.jpg",
      "w": 2048,
@@ -598,22 +592,6 @@
      "a": "Jan Michael Pfeiffer",
      "l": "CC BY-SA 2.0",
      "lu": "https://creativecommons.org/licenses/by-sa/2.0"
-    },
-    {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Manama_Bab_al-Bahrain_01.jpg/500px-Manama_Bab_al-Bahrain_01.jpg",
-     "w": 4080,
-     "f": "Manama Bab al-Bahrain 01.jpg",
-     "a": "Zairon",
-     "l": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
-    },
-    {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Manama_Bab_al-Bahrain_bei_Nacht_1.jpg/500px-Manama_Bab_al-Bahrain_bei_Nacht_1.jpg",
-     "w": 4554,
-     "f": "Manama Bab al-Bahrain bei Nacht 1.jpg",
-     "a": "Zairon",
-     "l": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    ],
    "h": [
@@ -652,22 +630,6 @@
      "w": 5568,
      "a": "Ondrej Bocek",
      "au": "https://unsplash.com/@ondrejbocek"
-    },
-    {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Bahrain_WTC_%2846220337331%29.jpg/500px-Bahrain_WTC_%2846220337331%29.jpg",
-     "w": 5970,
-     "f": "Bahrain WTC (46220337331).jpg",
-     "a": "Gabby Canonizado from Dubai, United Arab Emirates",
-     "l": "CC BY 2.0",
-     "lu": "https://creativecommons.org/licenses/by/2.0"
-    },
-    {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Bahrain_World_Trade_Center_%2830040380192%29.jpg/500px-Bahrain_World_Trade_Center_%2830040380192%29.jpg",
-     "w": 5772,
-     "f": "Bahrain World Trade Center (30040380192).jpg",
-     "a": "Francisco Anzola from United States",
-     "l": "CC BY 2.0",
-     "lu": "https://creativecommons.org/licenses/by/2.0"
     }
    ],
    "h": [
@@ -704,20 +666,12 @@
      "lu": "https://creativecommons.org/licenses/by-sa/2.5"
     },
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Bahrain_street.jpg/500px-Bahrain_street.jpg",
-     "w": 4368,
-     "f": "Bahrain street.jpg",
-     "a": "Andries Oudshoorn",
-     "l": "CC BY-SA 2.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/2.0"
-    },
-    {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Bahrain%27s_Pearling_Pathway_%2818640000885%29.jpg/500px-Bahrain%27s_Pearling_Pathway_%2818640000885%29.jpg",
-     "w": 3264,
-     "f": "Bahrain's Pearling Pathway (18640000885).jpg",
-     "a": "Kim Kash",
-     "l": "CC BY-SA 2.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/2.0"
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Noon_in_Muharraq_%2838383880814%29.jpg/500px-Noon_in_Muharraq_%2838383880814%29.jpg",
+     "w": 6016,
+     "f": "Noon in Muharraq (38383880814).jpg",
+     "a": "Francisco Anzola from United States",
+     "l": "CC BY 2.0",
+     "lu": "https://creativecommons.org/licenses/by/2.0"
     }
    ],
    "h": [

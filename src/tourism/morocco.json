@@ -42,18 +42,6 @@
    ],
    "g": [
     {
-     "u": "https://images.unsplash.com/photo-1695601758107-cffeeceace44?ixid=M3wxMTczMTkwfDB8MXxzZWFyY2h8NHx8Q2hlZmNoYW91ZW58ZW58MXwwfHx8MTc5ODExMzkxOXww&ixlib=rb-4.1.0",
-     "w": 13100,
-     "a": "Othman Alghanmi",
-     "au": "https://unsplash.com/@theemanofoth"
-    },
-    {
-     "u": "https://images.unsplash.com/flagged/photo-1555169048-3c4845cfcf1c?ixid=M3wxMTczMTkwfDB8MXxzZWFyY2h8Mnx8Q2hlZmNoYW91ZW58ZW58MXwwfHx8MTc5ODExMzkxOXww&ixlib=rb-4.1.0",
-     "w": 7952,
-     "a": "Milad Alizadeh",
-     "au": "https://unsplash.com/@miladsnaps"
-    },
-    {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Chefchaouen-the-blue-city-of-morocco-with-palm-trees-and-the-mountain-view-in-the-backrgound.jpg/500px-Chefchaouen-the-blue-city-of-morocco-with-palm-trees-and-the-mountain-view-in-the-backrgound.jpg",
      "w": 6048,
      "f": "Chefchaouen-the-blue-city-of-morocco-with-palm-trees-and-the-mountain-view-in-the-backrgound.jpg",
@@ -62,25 +50,21 @@
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Chefchaouen_%2855312834484%29.jpg/500px-Chefchaouen_%2855312834484%29.jpg",
-     "w": 4032,
-     "f": "Chefchaouen (55312834484).jpg",
-     "a": "Dennis Sylvester Hurd",
-     "l": "CC BY 4.0",
-     "lu": "https://creativecommons.org/licenses/by/4.0"
+     "u": "https://images.unsplash.com/flagged/photo-1555169048-3c4845cfcf1c?ixid=M3wxMTczMTkwfDB8MXxzZWFyY2h8Mnx8Q2hlZmNoYW91ZW58ZW58MXwwfHx8MTc5ODExMzkxOXww&ixlib=rb-4.1.0",
+     "w": 7952,
+     "a": "Milad Alizadeh",
+     "au": "https://unsplash.com/@miladsnaps"
+    },
+    {
+     "u": "https://images.unsplash.com/photo-1695601758107-cffeeceace44?ixid=M3wxMTczMTkwfDB8MXxzZWFyY2h8NHx8Q2hlZmNoYW91ZW58ZW58MXwwfHx8MTc5ODExMzkxOXww&ixlib=rb-4.1.0",
+     "w": 13100,
+     "a": "Othman Alghanmi",
+     "au": "https://unsplash.com/@theemanofoth"
     },
     {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Kasbah-de-chefchaouen-in-chefchaouen-morocco.jpg/500px-Kasbah-de-chefchaouen-in-chefchaouen-morocco.jpg",
      "w": 6048,
      "f": "Kasbah-de-chefchaouen-in-chefchaouen-morocco.jpg",
-     "a": "Badr Rachadi",
-     "l": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
-    },
-    {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Kasbah-de-chefchaouen-with-rif-mountains-in-chefchaouen.jpg/500px-Kasbah-de-chefchaouen-with-rif-mountains-in-chefchaouen.jpg",
-     "w": 6048,
-     "f": "Kasbah-de-chefchaouen-with-rif-mountains-in-chefchaouen.jpg",
      "a": "Badr Rachadi",
      "l": "CC BY-SA 4.0",
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
@@ -120,14 +104,6 @@
      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Djemaa_el_Fna_Night_Market.jpg/500px-Djemaa_el_Fna_Night_Market.jpg",
-     "w": 3840,
-     "f": "Djemaa el Fna Night Market.jpg",
-     "a": "Max221B",
-     "l": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
-    },
-    {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Arset_Moulay_Moussa%2C_Marrakesh%2C_Morocco_-_panoramio_%283%29.jpg/500px-Arset_Moulay_Moussa%2C_Marrakesh%2C_Morocco_-_panoramio_%283%29.jpg",
      "w": 4608,
      "f": "Arset Moulay Moussa, Marrakesh, Morocco - panoramio (3).jpg",
@@ -142,6 +118,14 @@
      "a": "Miguel Discart",
      "l": "CC BY-SA 2.0",
      "lu": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Djemaa_el_Fna_Night_Market.jpg/500px-Djemaa_el_Fna_Night_Market.jpg",
+     "w": 3840,
+     "f": "Djemaa el Fna Night Market.jpg",
+     "a": "Max221B",
+     "l": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    ],
    "h": [
@@ -176,14 +160,6 @@
      "a": "Petar Milošević",
      "l": "CC BY-SA 4.0",
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
-    },
-    {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Ait_Ben_Haddou_%2816112394620%29.jpg/500px-Ait_Ben_Haddou_%2816112394620%29.jpg",
-     "w": 6000,
-     "f": "Ait Ben Haddou (16112394620).jpg",
-     "a": "jjmusgrove from Glen Allen, VA, United States",
-     "l": "CC BY 2.0",
-     "lu": "https://creativecommons.org/licenses/by/2.0"
     },
     {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Ait_Zineb_-_Ksar_of_A%C3%AFt_Benhaddou_-_20190716174408.jpg/500px-Ait_Zineb_-_Ksar_of_A%C3%AFt_Benhaddou_-_20190716174408.jpg",
@@ -240,34 +216,18 @@
      "au": "https://unsplash.com/@localize"
     },
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Sunshine_on_mosque_Hassan_II_in_Casablanca%2C_Morocco_-_Flickr_-_Milamber%27s_portfolio.jpg/500px-Sunshine_on_mosque_Hassan_II_in_Casablanca%2C_Morocco_-_Flickr_-_Milamber%27s_portfolio.jpg",
-     "w": 3008,
-     "f": "Sunshine on mosque Hassan II in Casablanca, Morocco - Flickr - Milamber's portfolio.jpg",
-     "a": "Milamber's portfolio",
-     "l": "CC BY 2.0",
-     "lu": "https://creativecommons.org/licenses/by/2.0"
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/%D9%81%D8%B3%D9%8A%D9%81%D8%B3%D8%A7%D8%A1_%D9%85%D9%86_%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%AD%D8%B3%D9%86_%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A.jpg/500px-%D9%81%D8%B3%D9%8A%D9%81%D8%B3%D8%A7%D8%A1_%D9%85%D9%86_%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%AD%D8%B3%D9%86_%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A.jpg",
+     "w": 4320,
+     "f": "فسيفساء من مسجد الحسن الثاني.jpg",
+     "a": "Dortiti عبد الله فكري",
+     "l": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Inside_the_Masjid.jpg/500px-Inside_the_Masjid.jpg",
      "w": 4096,
      "f": "Inside the Masjid.jpg",
      "a": "Signaling dogs",
-     "l": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
-    },
-    {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Minaret_de_Casablanca.jpg/500px-Minaret_de_Casablanca.jpg",
-     "w": 5312,
-     "f": "Minaret de Casablanca.jpg",
-     "a": "Farid mernissi",
-     "l": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
-    },
-    {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/%D9%81%D8%B3%D9%8A%D9%81%D8%B3%D8%A7%D8%A1_%D9%85%D9%86_%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%AD%D8%B3%D9%86_%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A.jpg/500px-%D9%81%D8%B3%D9%8A%D9%81%D8%B3%D8%A7%D8%A1_%D9%85%D9%86_%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%AD%D8%B3%D9%86_%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A.jpg",
-     "w": 4320,
-     "f": "فسيفساء من مسجد الحسن الثاني.jpg",
-     "a": "Dortiti عبد الله فكري",
      "l": "CC BY-SA 4.0",
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     }
@@ -302,14 +262,6 @@
      "w": 4608,
      "f": "University karawiyine.jpg",
      "a": "Momed.salhi",
-     "l": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
-    },
-    {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Fez_waterclock_model%2C_Istanbul_Museum_of_History_of_Science_and_Technology_3.jpg/500px-Fez_waterclock_model%2C_Istanbul_Museum_of_History_of_Science_and_Technology_3.jpg",
-     "w": 4032,
-     "f": "Fez waterclock model, Istanbul Museum of History of Science and Technology 3.jpg",
-     "a": "Mustafa-trit20",
      "l": "CC BY-SA 4.0",
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     },
@@ -356,20 +308,12 @@
    ],
    "g": [
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Koutoubia_bab_ali_or_first_minaret_remains_DSCF6364.jpg/500px-Koutoubia_bab_ali_or_first_minaret_remains_DSCF6364.jpg",
-     "w": 3815,
-     "f": "Koutoubia bab ali or first minaret remains DSCF6364.jpg",
-     "a": "R Prazeres",
-     "l": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
-    },
-    {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Koutoubia_first_mosque_mihrab.jpg/500px-Koutoubia_first_mosque_mihrab.jpg",
-     "w": 1895,
-     "f": "Koutoubia first mosque mihrab.jpg",
-     "a": "Robert Prazeres",
-     "l": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/MoroccoMarrakech_KoutoubiaMosqueTop.jpg/500px-MoroccoMarrakech_KoutoubiaMosqueTop.jpg",
+     "w": 2304,
+     "f": "MoroccoMarrakech KoutoubiaMosqueTop.jpg",
+     "a": "Daniel Csörföly",
+     "l": "CC BY-SA 3.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Koutoubia_minaret_south_side_top_tier2_%28retouched%29.jpg/500px-Koutoubia_minaret_south_side_top_tier2_%28retouched%29.jpg",
@@ -380,12 +324,12 @@
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/MoroccoMarrakech_KoutoubiaMosqueTop.jpg/500px-MoroccoMarrakech_KoutoubiaMosqueTop.jpg",
-     "w": 2304,
-     "f": "MoroccoMarrakech KoutoubiaMosqueTop.jpg",
-     "a": "Daniel Csörföly",
-     "l": "CC BY-SA 3.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/3.0/"
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Koutoubia_first_mosque_mihrab.jpg/500px-Koutoubia_first_mosque_mihrab.jpg",
+     "w": 1895,
+     "f": "Koutoubia first mosque mihrab.jpg",
+     "a": "Robert Prazeres",
+     "l": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    ],
    "h": [
@@ -414,20 +358,20 @@
    ],
    "g": [
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Volubilis_Tingis_Gate.jpg/500px-Volubilis_Tingis_Gate.jpg",
-     "w": 3369,
-     "f": "Volubilis Tingis Gate.jpg",
-     "a": "I, the copyright holder of this work, hereby publish it u...",
-     "l": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
-    },
-    {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Volubilis_Longshot_II.jpg/500px-Volubilis_Longshot_II.jpg",
      "w": 1920,
      "f": "Volubilis Longshot II.jpg",
      "a": "Subhros",
      "l": "CC BY-SA 3.0",
      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Decumanus_Maximus.jpg/500px-Decumanus_Maximus.jpg",
+     "w": 3000,
+     "f": "Decumanus Maximus.jpg",
+     "a": "Christian Rosenbaum",
+     "l": "CC BY-SA 3.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/3.0/"
     },
     {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Volubilis%2C_Morocco_%285416204476%29_%284%29.jpg/500px-Volubilis%2C_Morocco_%285416204476%29_%284%29.jpg",
@@ -438,12 +382,12 @@
      "lu": "https://creativecommons.org/licenses/by/2.0"
     },
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Decumanus_Maximus.jpg/500px-Decumanus_Maximus.jpg",
-     "w": 3000,
-     "f": "Decumanus Maximus.jpg",
-     "a": "Christian Rosenbaum",
-     "l": "CC BY-SA 3.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/3.0/"
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Volubilis_Tingis_Gate.jpg/500px-Volubilis_Tingis_Gate.jpg",
+     "w": 3369,
+     "f": "Volubilis Tingis Gate.jpg",
+     "a": "I, the copyright holder of this work, hereby publish it u...",
+     "l": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    ],
    "h": [
@@ -480,12 +424,12 @@
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Chellah_%2821415929326%29.jpg/500px-Chellah_%2821415929326%29.jpg",
-     "w": 4608,
-     "f": "Chellah (21415929326).jpg",
-     "a": "Rob Dozier",
-     "l": "CC BY 2.0",
-     "lu": "https://creativecommons.org/licenses/by/2.0"
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Main_Gate_Chellah_Rabat_Nov25_A7CR_08921.jpg/500px-Main_Gate_Chellah_Rabat_Nov25_A7CR_08921.jpg",
+     "w": 5721,
+     "f": "Main Gate Chellah Rabat Nov25 A7CR 08921.jpg",
+     "a": "This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but pl",
+     "l": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Chellah_DSCF7080.jpg/500px-Chellah_DSCF7080.jpg",
@@ -496,12 +440,12 @@
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Main_Gate_Chellah_Rabat_Nov25_A7CR_08921.jpg/500px-Main_Gate_Chellah_Rabat_Nov25_A7CR_08921.jpg",
-     "w": 5721,
-     "f": "Main Gate Chellah Rabat Nov25 A7CR 08921.jpg",
-     "a": "This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but pl",
-     "l": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Chellah_%2821415929326%29.jpg/500px-Chellah_%2821415929326%29.jpg",
+     "w": 4608,
+     "f": "Chellah (21415929326).jpg",
+     "a": "Rob Dozier",
+     "l": "CC BY 2.0",
+     "lu": "https://creativecommons.org/licenses/by/2.0"
     }
    ],
    "h": [
@@ -530,12 +474,36 @@
    ],
    "g": [
     {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Ruins_at_Lixus_archaeological_site.jpg/500px-Ruins_at_Lixus_archaeological_site.jpg",
+     "w": 3264,
+     "f": "Ruins at Lixus archaeological site.jpg",
+     "a": "Ideophagous",
+     "l": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Ruins_at_Lixus_archaeological_site_171.jpg/500px-Ruins_at_Lixus_archaeological_site_171.jpg",
+     "w": 3264,
+     "f": "Ruins at Lixus archaeological site 171.jpg",
+     "a": "Ideophagous",
+     "l": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Lixus%2C_Morocco_%2838382286005%29.jpg/500px-Lixus%2C_Morocco_%2838382286005%29.jpg",
      "w": 4928,
      "f": "Lixus, Morocco (38382286005).jpg",
      "a": "Carole Raddato from FRANKFURT, Germany",
      "l": "CC BY-SA 2.0",
      "lu": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Ruins_at_Lixus_archaeological_site_167.jpg/500px-Ruins_at_Lixus_archaeological_site_167.jpg",
+     "w": 3264,
+     "f": "Ruins at Lixus archaeological site 167.jpg",
+     "a": "Ideophagous",
+     "l": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    ],
    "h": [
@@ -564,16 +532,12 @@
    ],
    "g": [
     {
-     "u": "https://images.unsplash.com/photo-1706804198725-fa51050a1047?ixid=M3wxMTczMTkwfDB8MXxzZWFyY2h8NXx8TWVyem91Z2ElMjBkdW5lc3xlbnwxfDB8fHwxNzk4MTEzOTM0fDA&ixlib=rb-4.1.0",
-     "w": 3854,
-     "a": "Siem",
-     "au": "https://unsplash.com/@justsiempie"
-    },
-    {
-     "u": "https://images.unsplash.com/photo-1706804198752-a8fba3070c1f?ixid=M3wxMTczMTkwfDB8MXxzZWFyY2h8OHx8TWVyem91Z2ElMjBkdW5lc3xlbnwxfDB8fHwxNzk4MTEzOTM0fDA&ixlib=rb-4.1.0",
-     "w": 4032,
-     "a": "Siem",
-     "au": "https://unsplash.com/@justsiempie"
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Merzouga_Dunes_2011.jpg/500px-Merzouga_Dunes_2011.jpg",
+     "w": 3338,
+     "f": "Merzouga Dunes 2011.jpg",
+     "a": "Bjørn Christian Tørrissen",
+     "l": "CC BY-SA 3.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Caravan_in_the_desert.jpg/500px-Caravan_in_the_desert.jpg",
@@ -584,28 +548,18 @@
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Erg_Chebbi_pano.jpg/500px-Erg_Chebbi_pano.jpg",
-     "w": 5110,
-     "f": "Erg Chebbi pano.jpg",
-     "a": "User:China_Crisis",
-     "l": "CC BY-SA 2.5",
-     "lu": "https://creativecommons.org/licenses/by-sa/2.5"
-    },
-    {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Merzouga_Dunes_2011.jpg/500px-Merzouga_Dunes_2011.jpg",
-     "w": 3338,
-     "f": "Merzouga Dunes 2011.jpg",
-     "a": "Bjørn Christian Tørrissen",
-     "l": "CC BY-SA 3.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/3.0"
-    },
-    {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Erg_Chebbi_Maroc.jpg/500px-Erg_Chebbi_Maroc.jpg",
      "w": 3008,
      "f": "Erg Chebbi Maroc.jpg",
      "a": "Rosino",
      "l": "CC BY-SA 2.0",
      "lu": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    {
+     "u": "https://images.unsplash.com/photo-1706804198725-fa51050a1047?ixid=M3wxMTczMTkwfDB8MXxzZWFyY2h8NXx8TWVyem91Z2ElMjBkdW5lc3xlbnwxfDB8fHwxNzk4MTEzOTM0fDA&ixlib=rb-4.1.0",
+     "w": 3854,
+     "a": "Siem",
+     "au": "https://unsplash.com/@justsiempie"
     }
    ],
    "h": [
@@ -634,14 +588,6 @@
    ],
    "g": [
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Mhamid_desert_in_morocco.JPG/500px-Mhamid_desert_in_morocco.JPG",
-     "w": 3920,
-     "f": "Mhamid desert in morocco.JPG",
-     "a": "Sierramaik",
-     "l": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
-    },
-    {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Desert_landscape%2C_near_Mhamid%2C_Morocco_%2848965822258%29.jpg/500px-Desert_landscape%2C_near_Mhamid%2C_Morocco_%2848965822258%29.jpg",
      "w": 4032,
      "f": "Desert landscape, near Mhamid, Morocco (48965822258).jpg",
@@ -650,20 +596,20 @@
      "lu": "https://creativecommons.org/licenses/by/2.0"
     },
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/M%27hamid-CafeUndShop.jpg/500px-M%27hamid-CafeUndShop.jpg",
-     "w": 2268,
-     "f": "M'hamid-CafeUndShop.jpg",
-     "a": "ArishG",
-     "l": "CC BY-SA 3.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/3.0"
-    },
-    {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Mind_the_Camels_near_M%27Hamid_El_Ghizlane.JPG/500px-Mind_the_Camels_near_M%27Hamid_El_Ghizlane.JPG",
      "w": 3008,
      "f": "Mind the Camels near M'Hamid El Ghizlane.JPG",
      "a": "NearEMPTiness",
      "l": "CC BY-SA 3.0",
      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Mhamid_desert_in_morocco.JPG/500px-Mhamid_desert_in_morocco.JPG",
+     "w": 3920,
+     "f": "Mhamid desert in morocco.JPG",
+     "a": "Sierramaik",
+     "l": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    ],
    "h": [
@@ -700,14 +646,6 @@
      "lu": "https://creativecommons.org/licenses/by/2.0"
     },
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Draa_River_kz02.jpg/500px-Draa_River_kz02.jpg",
-     "w": 4608,
-     "f": "Draa River kz02.jpg",
-     "a": "Krzysztof Ziarnek, Kenraiz",
-     "l": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
-    },
-    {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Draa_River.jpg/500px-Draa_River.jpg",
      "w": 2048,
      "f": "Draa River.jpg",
@@ -720,6 +658,14 @@
      "w": 4752,
      "f": "Zagora, Morocco, AFRICA.jpg",
      "a": "Smael usfi",
+     "l": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Draa_River_kz02.jpg/500px-Draa_River_kz02.jpg",
+     "w": 4608,
+     "f": "Draa River kz02.jpg",
+     "a": "Krzysztof Ziarnek, Kenraiz",
      "l": "CC BY-SA 4.0",
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     }
@@ -750,9 +696,9 @@
    ],
    "g": [
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/%22Breite_Mauern_sch%C3%BCtzen_die_Bev%C3%B6lkerung_von_Essaouira.%22_15.jpg/500px-%22Breite_Mauern_sch%C3%BCtzen_die_Bev%C3%B6lkerung_von_Essaouira.%22_15.jpg",
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/%22Drehort_f%C3%BCr_viele_Filme_und_Serien%22._06.jpg/500px-%22Drehort_f%C3%BCr_viele_Filme_und_Serien%22._06.jpg",
      "w": 5906,
-     "f": "\"Breite Mauern schützen die Bevölkerung von Essaouira.\" 15.jpg",
+     "f": "\"Drehort für viele Filme und Serien\". 06.jpg",
      "a": "Holger Uwe Schmitt",
      "l": "CC BY-SA 4.0",
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
@@ -766,17 +712,9 @@
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/A_Third_Day_in_Essaouira_%2855340697718%29.jpg/500px-A_Third_Day_in_Essaouira_%2855340697718%29.jpg",
-     "w": 4032,
-     "f": "A Third Day in Essaouira (55340697718).jpg",
-     "a": "Dennis Sylvester Hurd",
-     "l": "CC BY 4.0",
-     "lu": "https://creativecommons.org/licenses/by/4.0"
-    },
-    {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/%22Drehort_f%C3%BCr_viele_Filme_und_Serien%22._06.jpg/500px-%22Drehort_f%C3%BCr_viele_Filme_und_Serien%22._06.jpg",
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/%22Breite_Mauern_sch%C3%BCtzen_die_Bev%C3%B6lkerung_von_Essaouira.%22_15.jpg/500px-%22Breite_Mauern_sch%C3%BCtzen_die_Bev%C3%B6lkerung_von_Essaouira.%22_15.jpg",
      "w": 5906,
-     "f": "\"Drehort für viele Filme und Serien\". 06.jpg",
+     "f": "\"Breite Mauern schützen die Bevölkerung von Essaouira.\" 15.jpg",
      "a": "Holger Uwe Schmitt",
      "l": "CC BY-SA 4.0",
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
@@ -808,10 +746,26 @@
    ],
    "g": [
     {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Western_side_of_the_museum_building_-_Kasbah_of_Agadir_Oufella_2.jpg/500px-Western_side_of_the_museum_building_-_Kasbah_of_Agadir_Oufella_2.jpg",
+     "w": 4032,
+     "f": "Western side of the museum building - Kasbah of Agadir Oufella 2.jpg",
+     "a": "Abdeaitali",
+     "l": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/South_view_sea_side_from_Kasbah_of_Agadir_Oufella_%28cropped%29.jpg/500px-South_view_sea_side_from_Kasbah_of_Agadir_Oufella_%28cropped%29.jpg",
      "w": 4002,
      "f": "South view sea side from Kasbah of Agadir Oufella (cropped).jpg",
      "a": "Abdeaitali",
+     "l": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Kasbah_of_Agadir_Oufella_%28cropped%29.jpg/500px-Kasbah_of_Agadir_Oufella_%28cropped%29.jpg",
+     "w": 2917,
+     "f": "Kasbah of Agadir Oufella (cropped).jpg",
+     "a": "Mwintirew",
      "l": "CC BY-SA 4.0",
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     },
@@ -822,22 +776,6 @@
      "a": "Sir James",
      "l": "CC BY 3.0",
      "lu": "https://creativecommons.org/licenses/by/3.0"
-    },
-    {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/A_view_of_the_Belvedere_Park_in_Agadir.jpg/500px-A_view_of_the_Belvedere_Park_in_Agadir.jpg",
-     "w": 4032,
-     "f": "A view of the Belvedere Park in Agadir.jpg",
-     "a": "SkyeyIncrease",
-     "l": "CC0",
-     "lu": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
-    },
-    {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Kasbah_of_Agadir_Oufella_%28cropped%29.jpg/500px-Kasbah_of_Agadir_Oufella_%28cropped%29.jpg",
-     "w": 2917,
-     "f": "Kasbah of Agadir Oufella (cropped).jpg",
-     "a": "Mwintirew",
-     "l": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    ],
    "h": [
@@ -874,14 +812,6 @@
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Borj_Sidi_Mimoun_in_Asilah_city.jpg/500px-Borj_Sidi_Mimoun_in_Asilah_city.jpg",
-     "w": 6000,
-     "f": "Borj Sidi Mimoun in Asilah city.jpg",
-     "a": "OussamaHamama",
-     "l": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
-    },
-    {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Assilah_06.jpg/500px-Assilah_06.jpg",
      "w": 3872,
      "f": "Assilah 06.jpg",
@@ -890,12 +820,12 @@
      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Marokko2018-248_%2842060960034%29.jpg/500px-Marokko2018-248_%2842060960034%29.jpg",
-     "w": 6380,
-     "f": "Marokko2018-248 (42060960034).jpg",
-     "a": "paigeproduction2012",
-     "l": "CC BY-SA 2.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/2.0"
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Borj_Sidi_Mimoun_in_Asilah_city.jpg/500px-Borj_Sidi_Mimoun_in_Asilah_city.jpg",
+     "w": 6000,
+     "f": "Borj Sidi Mimoun in Asilah city.jpg",
+     "a": "OussamaHamama",
+     "l": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    ],
    "h": [
@@ -924,18 +854,10 @@
    ],
    "g": [
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Ouzoud_Waterfall_as_seen_from_above_3.jpg/500px-Ouzoud_Waterfall_as_seen_from_above_3.jpg",
-     "w": 3840,
-     "f": "Ouzoud Waterfall as seen from above 3.jpg",
-     "a": "Salahdin MOUADI",
-     "l": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
-    },
-    {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Cascades_d%27Ouzoud_-_1.jpg/500px-Cascades_d%27Ouzoud_-_1.jpg",
-     "w": 4304,
-     "f": "Cascades d'Ouzoud - 1.jpg",
-     "a": "fr.zil",
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Cascade_dOuzoud_%288162781967%29.jpg/500px-Cascade_dOuzoud_%288162781967%29.jpg",
+     "w": 4703,
+     "f": "Cascade dOuzoud (8162781967).jpg",
+     "a": "Иерей Максим Массалитин from Rabat, Maroc",
      "l": "CC BY-SA 2.0",
      "lu": "https://creativecommons.org/licenses/by-sa/2.0"
     },
@@ -948,10 +870,18 @@
      "lu": "https://creativecommons.org/licenses/by-sa/2.0"
     },
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Cascade_dOuzoud_%288162781967%29.jpg/500px-Cascade_dOuzoud_%288162781967%29.jpg",
-     "w": 4703,
-     "f": "Cascade dOuzoud (8162781967).jpg",
-     "a": "Иерей Максим Массалитин from Rabat, Maroc",
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Ouzoud_Waterfall_as_seen_from_above_3.jpg/500px-Ouzoud_Waterfall_as_seen_from_above_3.jpg",
+     "w": 3840,
+     "f": "Ouzoud Waterfall as seen from above 3.jpg",
+     "a": "Salahdin MOUADI",
+     "l": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Cascades_d%27Ouzoud_-_1.jpg/500px-Cascades_d%27Ouzoud_-_1.jpg",
+     "w": 4304,
+     "f": "Cascades d'Ouzoud - 1.jpg",
+     "a": "fr.zil",
      "l": "CC BY-SA 2.0",
      "lu": "https://creativecommons.org/licenses/by-sa/2.0"
     }
@@ -990,26 +920,18 @@
      "lu": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
     },
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/The_Toubkal_Refuge.jpg/500px-The_Toubkal_Refuge.jpg",
-     "w": 6016,
-     "f": "The Toubkal Refuge.jpg",
-     "a": "Mohamed Ilyas Errami",
-     "l": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
-    },
-    {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/ASNI-_TOUBKAL.jpg/500px-ASNI-_TOUBKAL.jpg",
-     "w": 8112,
-     "f": "ASNI- TOUBKAL.jpg",
-     "a": "Hamza EL GHAZALI",
-     "l": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
-    },
-    {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/At_the_peak_of_Toubkal_4%2C167_m_%282%29.jpg/500px-At_the_peak_of_Toubkal_4%2C167_m_%282%29.jpg",
      "w": 4096,
      "f": "At the peak of Toubkal 4,167 m (2).jpg",
      "a": "Buckerfing",
+     "l": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/The_Toubkal_Refuge.jpg/500px-The_Toubkal_Refuge.jpg",
+     "w": 6016,
+     "f": "The Toubkal Refuge.jpg",
+     "a": "Mohamed Ilyas Errami",
      "l": "CC BY-SA 4.0",
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     }
@@ -1048,6 +970,14 @@
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Gorges_du_Todhra_Hotel.jpg/500px-Gorges_du_Todhra_Hotel.jpg",
+     "w": 1812,
+     "f": "Gorges du Todhra Hotel.jpg",
+     "a": "Alexander Leisser",
+     "l": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Gorge_de_Tinghir.jpg/500px-Gorge_de_Tinghir.jpg",
      "w": 7360,
      "f": "Gorge de Tinghir.jpg",
@@ -1060,14 +990,6 @@
      "w": 2560,
      "f": "Gorges de toudgha.jpg",
      "a": "Hamizou",
-     "l": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
-    },
-    {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Gorges_du_Todhra_Hotel.jpg/500px-Gorges_du_Todhra_Hotel.jpg",
-     "w": 1812,
-     "f": "Gorges du Todhra Hotel.jpg",
-     "a": "Alexander Leisser",
      "l": "CC BY-SA 4.0",
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     }
@@ -1114,20 +1036,20 @@
      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Fes_%285364824554%29.jpg/500px-Fes_%285364824554%29.jpg",
-     "w": 4288,
-     "f": "Fes (5364824554).jpg",
-     "a": "Michal Osmenda from Brussels, Belgium",
-     "l": "CC BY-SA 2.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/2.0"
-    },
-    {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Al-Attarine_Madrasa_YAC_2017.jpg/500px-Al-Attarine_Madrasa_YAC_2017.jpg",
      "w": 5350,
      "f": "Al-Attarine Madrasa YAC 2017.jpg",
      "a": "Alina Chan",
      "l": "Public domain",
      "lu": ""
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Fes_%285364824554%29.jpg/500px-Fes_%285364824554%29.jpg",
+     "w": 4288,
+     "f": "Fes (5364824554).jpg",
+     "a": "Michal Osmenda from Brussels, Belgium",
+     "l": "CC BY-SA 2.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/2.0"
     }
    ],
    "h": [
@@ -1156,6 +1078,14 @@
    ],
    "g": [
     {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Bab_Agnaou%2C_Marrakesh%2C_Morocco%2C_20250125_1255_7243.jpg/500px-Bab_Agnaou%2C_Marrakesh%2C_Morocco%2C_20250125_1255_7243.jpg",
+     "w": 4272,
+     "f": "Bab Agnaou, Marrakesh, Morocco, 20250125 1255 7243.jpg",
+     "a": "Jakub Hałun",
+     "l": "CC BY 4.0",
+     "lu": "https://creativecommons.org/licenses/by/4.0"
+    },
+    {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Lamp_maker%2C_Medina_of_Marrakech.jpg/500px-Lamp_maker%2C_Medina_of_Marrakech.jpg",
      "w": 5184,
      "f": "Lamp maker, Medina of Marrakech.jpg",
@@ -1170,14 +1100,6 @@
      "a": "Holger Uwe Schmitt",
      "l": "CC BY-SA 4.0",
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
-    },
-    {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Bab_Agnaou%2C_Marrakesh%2C_Morocco%2C_20250125_1255_7243.jpg/500px-Bab_Agnaou%2C_Marrakesh%2C_Morocco%2C_20250125_1255_7243.jpg",
-     "w": 4272,
-     "f": "Bab Agnaou, Marrakesh, Morocco, 20250125 1255 7243.jpg",
-     "a": "Jakub Hałun",
-     "l": "CC BY 4.0",
-     "lu": "https://creativecommons.org/licenses/by/4.0"
     },
     {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Marrakesh_%2855056113213%29.jpg/500px-Marrakesh_%2855056113213%29.jpg",
@@ -1214,6 +1136,14 @@
    ],
    "g": [
     {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Rabat_-_Hassan_Tower_-_20170909103739.jpg/500px-Rabat_-_Hassan_Tower_-_20170909103739.jpg",
+     "w": 4128,
+     "f": "Rabat - Hassan Tower - 20170909103739.jpg",
+     "a": "OHamama",
+     "l": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/%22Eine_beeindruckende_Festung%22._09.jpg/500px-%22Eine_beeindruckende_Festung%22._09.jpg",
      "w": 5906,
      "f": "\"Eine beeindruckende Festung\". 09.jpg",
@@ -1222,28 +1152,20 @@
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Hassan_Tower.jpg/500px-Hassan_Tower.jpg",
+     "w": 2275,
+     "f": "Hassan Tower.jpg",
+     "a": "Bernard Gagnon",
+     "l": "CC BY-SA 3.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Andalusian_wall_of_Rabat%2C_Marocco_from_Avenue_Hassan_II_%28%D8%A7%D9%84%D8%B3%D9%88%D8%B1_%D8%A7%D9%84%D8%A3%D9%86%D8%AF%D9%84%D8%B3%D9%8A_%D8%A8%D8%A7%D9%84%D8%B1%D8%A8%D8%A7%D8%B7%29.jpg/500px-Andalusian_wall_of_Rabat%2C_Marocco_from_Avenue_Hassan_II_%28%D8%A7%D9%84%D8%B3%D9%88%D8%B1_%D8%A7%D9%84%D8%A3%D9%86%D8%AF%D9%84%D8%B3%D9%8A_%D8%A8%D8%A7%D9%84%D8%B1%D8%A8%D8%A7%D8%B7%29.jpg",
      "w": 4938,
      "f": "Andalusian wall of Rabat, Marocco from Avenue Hassan II (السور الأندلسي بالرباط).jpg",
      "a": "Petar Milošević",
      "l": "CC BY-SA 4.0",
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
-    },
-    {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Bank_Al-Maghrib_%28Rabat%29_in_2026.02.jpg/500px-Bank_Al-Maghrib_%28Rabat%29_in_2026.02.jpg",
-     "w": 5792,
-     "f": "Bank Al-Maghrib (Rabat) in 2026.02.jpg",
-     "a": "CAPTAIN RAJU",
-     "l": "CC0",
-     "lu": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
-    },
-    {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Boulevard_Rabat.JPG/500px-Boulevard_Rabat.JPG",
-     "w": 4000,
-     "f": "Boulevard Rabat.JPG",
-     "a": "Nawalbennani",
-     "l": "CC BY-SA 3.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/3.0"
     }
    ],
    "h": [
@@ -1259,78 +1181,6 @@
     "Rabat",
     "الرباط"
    ]
-  }
- ],
- "reels": [
-  {
-   "k": "cul",
-   "t": [
-    "The blue lanes of Chefchaouen",
-    "أزقة شفشاون الزرقاء"
-   ],
-   "hd": "https://videos.pexels.com/video-files/34755607/14734083_1920_1080_60fps.mp4",
-   "max": "https://videos.pexels.com/video-files/34755607/14734087_3840_2160_60fps.mp4",
-   "q": "4K",
-   "v": false,
-   "poster": "https://images.pexels.com/videos/34755607/africa-amazigh-chefchaouen-maroc-34755607.jpeg",
-   "a": "Earth Photart",
-   "page": "https://www.pexels.com/video/34755607/"
-  },
-  {
-   "k": "cul",
-   "t": [
-    "Deeper into the blue city",
-    "في عمق المدينة الزرقاء"
-   ],
-   "hd": "https://videos.pexels.com/video-files/34755697/14733989_1920_1080_60fps.mp4",
-   "max": "https://videos.pexels.com/video-files/34755697/14733991_3840_2160_60fps.mp4",
-   "q": "4K",
-   "v": false,
-   "poster": "https://images.pexels.com/videos/34755697/africa-amazigh-chefchaouen-maroc-34755697.jpeg",
-   "a": "Earth Photart",
-   "page": "https://www.pexels.com/video/34755697/"
-  },
-  {
-   "k": "rel",
-   "t": [
-    "Hassan II Mosque from the ocean",
-    "مسجد الحسن الثاني من المحيط"
-   ],
-   "hd": "https://videos.pexels.com/video-files/31946772/13610132_1920_1080_60fps.mp4",
-   "max": "https://videos.pexels.com/video-files/31946772/13610134_3840_2160_60fps.mp4",
-   "q": "4K",
-   "v": false,
-   "poster": "https://images.pexels.com/videos/31946772/african-metropolis-casablanca-tourism-hassan-ii-mosque-moroccan-history-31946772.jpeg",
-   "a": "Earth Photart",
-   "page": "https://www.pexels.com/video/31946772/"
-  },
-  {
-   "k": "arc",
-   "t": [
-    "Hassan Tower, Rabat",
-    "صومعة حسان بالرباط"
-   ],
-   "hd": "https://videos.pexels.com/video-files/34659374/14691024_1920_1080_60fps.mp4",
-   "max": "https://videos.pexels.com/video-files/34659374/14691026_3840_2160_60fps.mp4",
-   "q": "4K",
-   "v": false,
-   "poster": "https://images.pexels.com/videos/34659374/africa-maroc-morocco-mororcco-34659374.jpeg",
-   "a": "Earth Photart",
-   "page": "https://www.pexels.com/video/34659374/"
-  },
-  {
-   "k": "urb",
-   "t": [
-    "A historic courtyard",
-    "فناء تاريخي"
-   ],
-   "hd": "https://videos.pexels.com/video-files/41068929/17578740_1080_1920_120fps.mp4",
-   "max": "https://videos.pexels.com/video-files/41068929/17578742_2160_3840_120fps.mp4",
-   "q": "4K",
-   "v": true,
-   "poster": "https://images.pexels.com/videos/41068929/pexels-photo-41068929.jpeg",
-   "a": "Selim A",
-   "page": "https://www.pexels.com/video/41068929/"
   }
  ]
 }

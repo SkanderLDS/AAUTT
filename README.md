@@ -37,7 +37,7 @@ Films only play when the page is served over http(s); opened from disk, YouTube 
 | `src/data0.js` to `data5.js` | country data, regions and the show reel |
 | `src/data_union.js` | the Union: definition, vision, objectives, President, Board, news (English and Arabic) |
 | `src/data_types.js` | the twenty tourism types (text, countries, examples) |
-| `src/tourism/` | one file per country: tourism introductions, places, descriptions, photos and clips with their credits |
+| `src/tourism/` | one file per country: tourism introductions, places, descriptions and photos with their credits |
 | `tools/` | the site list and the two scripts that collect and write `src/tourism/` |
 | `assets/` | circle flags, d3-geo and the world map data |
 | `assets/media/img/` | the page photographs, 1280 px and 640 px WebP |
@@ -49,11 +49,11 @@ Films only play when the page is served over http(s); opened from disk, YouTube 
 - **Page photographs:** Wikimedia Commons files (CC0, public domain, CC BY or CC BY-SA), resized and compressed into `assets/media/img/`. The author and licence appear beside each photo or on the country page, and in the footer. If you swap one, change the files and its entry in `HC` or `PC` together. `media-catalog/APPLIED.md` lists them all.
 - **Place photos:** fetched from Wikipedia at runtime.
 - **Films:** YouTube videos, loaded only when clicked, through the youtube-nocookie player. The first film for 21 countries is offered in 4K or higher.
-- **Tourism photos:** Wikimedia Commons (free licences only), loaded from Wikimedia at runtime. They are filtered by script and then checked by eye (`tools/overrides.json` `exclude` lists rejected photos). The author and licence are shown on each place and in the full-screen view.
+- **Tourism photos:** Wikimedia Commons (free licences only), loaded from Wikimedia at runtime. They are filtered by script and then checked by eye: `tools/gallery.json` holds the chosen photos of each place, strongest first, and `build_tourism.py` applies it last, so edit it to change a gallery (`tools/overrides.json` `exclude` lists rejected files). The author and licence are shown on each place and in the full-screen view.
 - **Unsplash photos:** hand-picked landmark photos that lead the gallery of their place, loaded from Unsplash with the photographer named and linked. Searches are listed in `tools/unsplash_queries.txt` and the chosen photos in `tools/unsplash.json`. `python tools/fetch_unsplash.py <cache>` searches and `... <cache> track` reports chosen photos as used; both read the access key from the `UNSPLASH_ACCESS_KEY` environment variable. Never put the key in the repository.
-- **Tourism clips:** Pexels (free to use), played directly from Pexels and listed in `tools/reels.json` with their creators. Wide screens get the 4K file; phones and data saver get 1080p with a link to the 4K file. Countries without stock footage show their 4K YouTube film instead.
+- **Tourism film:** each country's Tourism tab opens with its 4K YouTube film, where it has one.
 - **Tourism texts:** written for the site (`tools/copy/`, `tools/intros.txt`). Each place links to its Wikipedia article for further reading.
-- **Credits:** page photographs are listed in the footer under "Credits and sources"; tourism-tab photos, clips and texts are credited on each place.
+- **Credits:** page photographs are listed in the footer under "Credits and sources"; tourism-tab photos and texts are credited on each place.
 - **Licences:** YouTube and Internet Archive licences in `media-catalog/` are the ones the uploaders declared. Check each clip before using it.
 
 ## Status

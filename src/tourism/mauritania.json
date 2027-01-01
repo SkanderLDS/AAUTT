@@ -42,14 +42,6 @@
    ],
    "g": [
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Oualata_03.jpg/500px-Oualata_03.jpg",
-     "w": 2592,
-     "f": "Oualata 03.jpg",
-     "a": "c.hug",
-     "l": "CC BY-SA 2.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/2.0"
-    },
-    {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Oualata_Decorative_Entrance_1.jpg/500px-Oualata_Decorative_Entrance_1.jpg",
      "w": 2592,
      "f": "Oualata Decorative Entrance 1.jpg",
@@ -66,12 +58,12 @@
      "lu": "https://creativecommons.org/licenses/by/3.0"
     },
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/View_of_Oualata_1.jpg/500px-View_of_Oualata_1.jpg",
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Oualata_03.jpg/500px-Oualata_03.jpg",
      "w": 2592,
-     "f": "View of Oualata 1.jpg",
-     "a": "Kurt Dundy at English Wikipedia",
-     "l": "CC BY 3.0",
-     "lu": "https://creativecommons.org/licenses/by/3.0"
+     "f": "Oualata 03.jpg",
+     "a": "c.hug",
+     "l": "CC BY-SA 2.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/2.0"
     }
    ],
    "h": [
@@ -100,14 +92,6 @@
    ],
    "g": [
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Dhar_Tichitt_and_Town.jpg/500px-Dhar_Tichitt_and_Town.jpg",
-     "w": 4898,
-     "f": "Dhar Tichitt and Town.jpg",
-     "a": "Wilson McMakin",
-     "l": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
-    },
-    {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/The_Mosque_of_Tichitt.jpg/500px-The_Mosque_of_Tichitt.jpg",
      "w": 4898,
      "f": "The Mosque of Tichitt.jpg",
@@ -119,6 +103,14 @@
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Tichitt_architecture.jpg/500px-Tichitt_architecture.jpg",
      "w": 4898,
      "f": "Tichitt architecture.jpg",
+     "a": "Wilson McMakin",
+     "l": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Dhar_Tichitt_and_Town.jpg/500px-Dhar_Tichitt_and_Town.jpg",
+     "w": 4898,
+     "f": "Dhar Tichitt and Town.jpg",
      "a": "Wilson McMakin",
      "l": "CC BY-SA 4.0",
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
@@ -158,17 +150,17 @@
    ],
    "g": [
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/%D9%85%D8%B3%D8%AC%D8%AF_%D8%B4%D9%86%D9%82%D9%8A%D8%B7_%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A.jpg/500px-%D9%85%D8%B3%D8%AC%D8%AF_%D8%B4%D9%86%D9%82%D9%8A%D8%B7_%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A.jpg",
-     "w": 4000,
-     "f": "مسجد شنقيط التاريخي.jpg",
-     "a": "Mohamed Natti",
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%B9%D8%AA%D9%8A%D9%82_%D8%A8%D8%B4%D9%86%D9%82%D9%8A%D8%B7.jpg/500px-%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%B9%D8%AA%D9%8A%D9%82_%D8%A8%D8%B4%D9%86%D9%82%D9%8A%D8%B7.jpg",
+     "w": 2016,
+     "f": "مسجد العتيق بشنقيط.jpg",
+     "a": "محمد المين عبدي",
      "l": "CC BY-SA 4.0",
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/%D9%85%D8%B3%D8%AC%D8%AF_%D8%B4%D9%86%D9%82%D9%8A%D8%B7.jpg/500px-%D9%85%D8%B3%D8%AC%D8%AF_%D8%B4%D9%86%D9%82%D9%8A%D8%B7.jpg",
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/%D9%85%D8%B3%D8%AC%D8%AF_%D8%B4%D9%86%D9%82%D9%8A%D8%B7_%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A.jpg/500px-%D9%85%D8%B3%D8%AC%D8%AF_%D8%B4%D9%86%D9%82%D9%8A%D8%B7_%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A.jpg",
      "w": 4000,
-     "f": "مسجد شنقيط.jpg",
+     "f": "مسجد شنقيط التاريخي.jpg",
      "a": "Mohamed Natti",
      "l": "CC BY-SA 4.0",
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
@@ -180,14 +172,6 @@
      "a": "Radosław Botev",
      "l": "CC BY 3.0 pl",
      "lu": "https://creativecommons.org/licenses/by/3.0/pl/deed.en"
-    },
-    {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%B9%D8%AA%D9%8A%D9%82_%D8%A8%D8%B4%D9%86%D9%82%D9%8A%D8%B7.jpg/500px-%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%B9%D8%AA%D9%8A%D9%82_%D8%A8%D8%B4%D9%86%D9%82%D9%8A%D8%B7.jpg",
-     "w": 2016,
-     "f": "مسجد العتيق بشنقيط.jpg",
-     "a": "محمد المين عبدي",
-     "l": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    ],
    "h": [
@@ -222,6 +206,14 @@
      "a": "Jah Abdul",
      "l": "CC BY-SA 4.0",
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Ouadane_%2814979872039%29.jpg/500px-Ouadane_%2814979872039%29.jpg",
+     "w": 4282,
+     "f": "Ouadane (14979872039).jpg",
+     "a": "Ammar Hassan",
+     "l": "CC BY 2.0",
+     "lu": "https://creativecommons.org/licenses/by/2.0"
     }
    ],
    "h": [
@@ -258,14 +250,6 @@
      "lu": "https://creativecommons.org/licenses/by/4.0"
     },
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Mauritania_Railway_at_sunrise.jpg/500px-Mauritania_Railway_at_sunrise.jpg",
-     "w": 4282,
-     "f": "Mauritania Railway at sunrise.jpg",
-     "a": "Ammar Hassan",
-     "l": "CC BY 2.0",
-     "lu": "https://creativecommons.org/licenses/by/2.0"
-    },
-    {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Mauritania_Railway_-_2014.jpg/500px-Mauritania_Railway_-_2014.jpg",
      "w": 4282,
      "f": "Mauritania Railway - 2014.jpg",
@@ -274,12 +258,12 @@
      "lu": "https://creativecommons.org/licenses/by/2.0"
     },
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Bahnhof_Choum_Platform.jpg/500px-Bahnhof_Choum_Platform.jpg",
-     "w": 5577,
-     "f": "Bahnhof Choum Platform.jpg",
-     "a": "Fischersfritzchen",
-     "l": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Mauritania_Railway_at_sunrise.jpg/500px-Mauritania_Railway_at_sunrise.jpg",
+     "w": 4282,
+     "f": "Mauritania Railway at sunrise.jpg",
+     "a": "Ammar Hassan",
+     "l": "CC BY 2.0",
+     "lu": "https://creativecommons.org/licenses/by/2.0"
     }
    ],
    "h": [
@@ -304,25 +288,17 @@
    ],
    "g": [
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Adrar-Reg_%281%29.JPG/500px-Adrar-Reg_%281%29.JPG",
-     "w": 3516,
-     "f": "Adrar-Reg (1).JPG",
-     "a": "Ji-Elle",
-     "l": "CC BY-SA 3.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/3.0"
-    },
-    {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Adrar-Scarecrows.JPG/500px-Adrar-Scarecrows.JPG",
-     "w": 3648,
-     "f": "Adrar-Scarecrows.JPG",
-     "a": "Ji-Elle",
-     "l": "CC BY-SA 3.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/3.0"
-    },
-    {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Adrar_sands.JPG/500px-Adrar_sands.JPG",
      "w": 3648,
      "f": "Adrar sands.JPG",
+     "a": "Ji-Elle",
+     "l": "CC BY-SA 3.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Adrar-Reg_%281%29.JPG/500px-Adrar-Reg_%281%29.JPG",
+     "w": 3516,
+     "f": "Adrar-Reg (1).JPG",
      "a": "Ji-Elle",
      "l": "CC BY-SA 3.0",
      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
@@ -370,14 +346,6 @@
      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Oasis_In_The_Desert_%2815166702115%29.jpg/500px-Oasis_In_The_Desert_%2815166702115%29.jpg",
-     "w": 4282,
-     "f": "Oasis In The Desert (15166702115).jpg",
-     "a": "Ammar Hassan",
-     "l": "CC BY 2.0",
-     "lu": "https://creativecommons.org/licenses/by/2.0"
-    },
-    {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Oasis_of_Tergit_%2809%29.jpg/500px-Oasis_of_Tergit_%2809%29.jpg",
      "w": 3378,
      "f": "Oasis of Tergit (09).jpg",
@@ -418,30 +386,6 @@
      "a": "Kokopelado",
      "l": "CC BY-SA 3.0",
      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
-    },
-    {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Iwik._Village_du_Banc_d%27Arguin_en_Mauritanie.jpg/500px-Iwik._Village_du_Banc_d%27Arguin_en_Mauritanie.jpg",
-     "w": 2916,
-     "f": "Iwik. Village du Banc d'Arguin en Mauritanie.jpg",
-     "a": "Boada549",
-     "l": "CC BY 4.0",
-     "lu": "https://creativecommons.org/licenses/by/4.0"
-    },
-    {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Conchero_Arguin.jpg/500px-Conchero_Arguin.jpg",
-     "w": 2048,
-     "f": "Conchero Arguin.jpg",
-     "a": "Kokopelado",
-     "l": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
-    },
-    {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Cap_Tagarit.jpg/500px-Cap_Tagarit.jpg",
-     "w": 3264,
-     "f": "Cap Tagarit.jpg",
-     "a": "Boada549",
-     "l": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    ],
    "h": [
@@ -470,36 +414,20 @@
    ],
    "g": [
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Layered_Sedimentary_Rock_Nouadhibou_Mauritania.jpg/500px-Layered_Sedimentary_Rock_Nouadhibou_Mauritania.jpg",
-     "w": 3872,
-     "f": "Layered Sedimentary Rock Nouadhibou Mauritania.jpg",
-     "a": "Patrick Fournier http://www.geodiversite.net/auteur185",
-     "l": "CC BY-SA 3.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/3.0"
-    },
-    {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Route_Nouadhibou.jpg/500px-Route_Nouadhibou.jpg",
-     "w": 4608,
-     "f": "Route Nouadhibou.jpg",
-     "a": "Jah Abdul",
-     "l": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
-    },
-    {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Rue_au_lever_du_soleil_Nouadhibou.jpg/500px-Rue_au_lever_du_soleil_Nouadhibou.jpg",
-     "w": 2592,
-     "f": "Rue au lever du soleil Nouadhibou.jpg",
-     "a": "c.hug",
-     "l": "CC BY-SA 2.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/2.0"
-    },
-    {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Ships_graveyard%2C_Nouadhibou%2C_Mauritania-2.jpg/500px-Ships_graveyard%2C_Nouadhibou%2C_Mauritania-2.jpg",
      "w": 2112,
      "f": "Ships graveyard, Nouadhibou, Mauritania-2.jpg",
      "a": "Sebastián Losada",
      "l": "CC BY-SA 2.0",
      "lu": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Layered_Sedimentary_Rock_Nouadhibou_Mauritania.jpg/500px-Layered_Sedimentary_Rock_Nouadhibou_Mauritania.jpg",
+     "w": 3872,
+     "f": "Layered Sedimentary Rock Nouadhibou Mauritania.jpg",
+     "a": "Patrick Fournier http://www.geodiversite.net/auteur185",
+     "l": "CC BY-SA 3.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/3.0"
     }
    ],
    "h": [
@@ -528,6 +456,14 @@
    ],
    "g": [
     {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Eye_of_Africap.jpg/500px-Eye_of_Africap.jpg",
+     "w": 5501,
+     "f": "Eye of Africap.jpg",
+     "a": "DHQ",
+     "l": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Richat_Structure_ISS030-E-12516.jpg/500px-Richat_Structure_ISS030-E-12516.jpg",
      "w": 4288,
      "f": "Richat Structure ISS030-E-12516.jpg",
@@ -542,14 +478,6 @@
      "a": "NASA/JPL/NIMA",
      "l": "Public domain",
      "lu": ""
-    },
-    {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Eye_of_Africap.jpg/500px-Eye_of_Africap.jpg",
-     "w": 5501,
-     "f": "Eye of Africap.jpg",
-     "a": "DHQ",
-     "l": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    ],
    "h": [
@@ -578,6 +506,14 @@
    ],
    "g": [
     {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Fishermen_boat_carrying_sardines_on_Nouakchott_beach_%2831809787767%29.jpg/500px-Fishermen_boat_carrying_sardines_on_Nouakchott_beach_%2831809787767%29.jpg",
+     "w": 6240,
+     "f": "Fishermen boat carrying sardines on Nouakchott beach (31809787767).jpg",
+     "a": "Valerian Guillot from Cambridge, United Kingdom",
+     "l": "CC BY 2.0",
+     "lu": "https://creativecommons.org/licenses/by/2.0"
+    },
+    {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/P%C3%AAcheNouakchott.JPG/500px-P%C3%AAcheNouakchott.JPG",
      "w": 2048,
      "f": "PêcheNouakchott.JPG",
@@ -586,28 +522,12 @@
      "lu": ""
     },
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Grand_Saudi_Mosque_%2815143368306%29.jpg/500px-Grand_Saudi_Mosque_%2815143368306%29.jpg",
-     "w": 4282,
-     "f": "Grand Saudi Mosque (15143368306).jpg",
-     "a": "Ammar Hassan",
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Fishing_boats_stored_on_the_beach_of_Nouakchott_%2846023163104%29.jpg/500px-Fishing_boats_stored_on_the_beach_of_Nouakchott_%2846023163104%29.jpg",
+     "w": 6052,
+     "f": "Fishing boats stored on the beach of Nouakchott (46023163104).jpg",
+     "a": "Valerian Guillot",
      "l": "CC BY 2.0",
      "lu": "https://creativecommons.org/licenses/by/2.0"
-    },
-    {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/%D8%A8%D8%B1%D8%AC_%D8%B3%D9%86%D9%8A%D9%85_%D8%A8%D8%A7%D9%86%D9%88%D8%A7%D9%83%D8%B4%D9%88%D8%B7.jpg/500px-%D8%A8%D8%B1%D8%AC_%D8%B3%D9%86%D9%8A%D9%85_%D8%A8%D8%A7%D9%86%D9%88%D8%A7%D9%83%D8%B4%D9%88%D8%B7.jpg",
-     "w": 4032,
-     "f": "برج سنيم بانواكشوط.jpg",
-     "a": "ليو",
-     "l": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
-    },
-    {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Nouakchott-mosquee.jpg/500px-Nouakchott-mosquee.jpg",
-     "w": 2112,
-     "f": "Nouakchott-mosquee.jpg",
-     "a": "François COLIN",
-     "l": "CC BY-SA 2.5",
-     "lu": "https://creativecommons.org/licenses/by-sa/2.5"
     }
    ],
    "h": [
@@ -644,25 +564,25 @@
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Little_kid_welcoming_a_stranger_with_a_bowl_of_milk.jpg/500px-Little_kid_welcoming_a_stranger_with_a_bowl_of_milk.jpg",
-     "w": 6000,
-     "f": "Little kid welcoming a stranger with a bowl of milk.jpg",
-     "a": "Elycheikh95",
-     "l": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
-    },
-    {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Atar_Market_%281%29.JPG/500px-Atar_Market_%281%29.JPG",
-     "w": 3648,
-     "f": "Atar Market (1).JPG",
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Atar_square.jpg/500px-Atar_square.jpg",
+     "w": 3510,
+     "f": "Atar square.jpg",
      "a": "Ji-Elle",
      "l": "CC BY-SA 3.0",
      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
     },
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Atar_square.jpg/500px-Atar_square.jpg",
-     "w": 3510,
-     "f": "Atar square.jpg",
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Atar_street_%282%29.JPG/500px-Atar_street_%282%29.JPG",
+     "w": 3648,
+     "f": "Atar street (2).JPG",
+     "a": "Ji-Elle",
+     "l": "CC BY-SA 3.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Atar_Batha_%282%29.jpg/500px-Atar_Batha_%282%29.jpg",
+     "w": 3648,
+     "f": "Atar Batha (2).jpg",
      "a": "Ji-Elle",
      "l": "CC BY-SA 3.0",
      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
@@ -681,22 +601,6 @@
     "Atar, Mauritania",
     "أطار"
    ]
-  }
- ],
- "reels": [
-  {
-   "k": "rel",
-   "t": [
-    "An old mosque of Mauritania",
-    "مسجد عتيق في موريتانيا"
-   ],
-   "hd": "https://videos.pexels.com/video-files/27988792/12282628_1920_1080_30fps.mp4",
-   "max": "https://videos.pexels.com/video-files/27988792/12282629_2560_1440_30fps.mp4",
-   "q": "2K",
-   "v": false,
-   "poster": "https://images.pexels.com/videos/27988792/4k-footage-dji-27988792.jpeg",
-   "a": "Ahmed Chadhily",
-   "page": "https://www.pexels.com/video/27988792/"
   }
  ]
 }

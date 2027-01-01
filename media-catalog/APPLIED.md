@@ -73,8 +73,7 @@ Both were confirmed playing in the site's own player when served over http://loc
 
 The stock video montage and tourism-type loops were removed on 2027-01-01.
 
-- Country tourism photos: every file, author and licence is recorded in `src/tourism/` and shown on the page.
-- Unsplash photos: 68 photos (Unsplash licence) on 36 places in 20 countries, listed with photographer and page in `tools/unsplash.json`. Each was looked at before use. Mauritania and Comoros have none: the searches returned nothing usable.
-- Country tourism clips: 36 Pexels clips (Pexels licence), listed with page, creator and file addresses in `tools/reels.json`. Posters were checked by eye. Creator names come from profile handles.
+- Country tourism photos: every file, author and licence is recorded in `src/tourism/` and shown on the page. On 2027-01-01 every gallery was reviewed by eye and reordered; the choices are in `tools/gallery.json`.
+- Unsplash photos: 45 photos (Unsplash licence) on 31 places in 20 countries, listed with photographer and page in `tools/unsplash.json`. Each was looked at before use. Mauritania and Comoros have none: the searches returned nothing usable.
 - Tourism texts are written for the site; places link to Wikipedia for further reading.
 - One 4K (or higher) YouTube film added as the first film for 21 countries (all but Djibouti), each checked as public and embeddable.

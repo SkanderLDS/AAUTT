@@ -38,20 +38,20 @@
    ],
    "g": [
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Mutsamudu.jpg/500px-Mutsamudu.jpg",
-     "w": 3008,
-     "f": "Mutsamudu.jpg",
-     "a": "GeGki",
-     "l": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
-    },
-    {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Mutsamudu_port1.jpg/500px-Mutsamudu_port1.jpg",
      "w": 2592,
      "f": "Mutsamudu port1.jpg",
      "a": "Peioma",
      "l": "CC BY-SA 3.0",
      "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Mutsamudu.jpg/500px-Mutsamudu.jpg",
+     "w": 3008,
+     "f": "Mutsamudu.jpg",
+     "a": "GeGki",
+     "l": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     }
    ],
    "h": [
@@ -79,6 +79,14 @@
     "بيوت من الحجر المرجاني وماضٍ بحري عريق."
    ],
    "g": [
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Anjouan_-_Islands_of_Comoros.jpg/500px-Anjouan_-_Islands_of_Comoros.jpg",
+     "w": 2048,
+     "f": "Anjouan - Islands of Comoros.jpg",
+     "a": "Haryamouji",
+     "l": "CC BY-SA 3.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
     {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Happy_colours.jpg/500px-Happy_colours.jpg",
      "w": 3264,
@@ -120,6 +128,14 @@
      "a": "GeGki",
      "l": "CC BY-SA 4.0",
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Mosque_in_Moroni%2C_Comoros_%283922246919%29.jpg/500px-Mosque_in_Moroni%2C_Comoros_%283922246919%29.jpg",
+     "w": 2592,
+     "f": "Mosque in Moroni, Comoros (3922246919).jpg",
+     "a": "Daryl Wallace from Abu Dhabi, UAE",
+     "l": "CC BY-SA 2.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/2.0"
     }
    ],
    "h": [
@@ -174,6 +190,14 @@
    ],
    "g": [
     {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/%C3%8Elot_de_Nioumachoua.jpg/500px-%C3%8Elot_de_Nioumachoua.jpg",
+     "w": 2032,
+     "f": "Îlot de Nioumachoua.jpg",
+     "a": "Fatima771",
+     "l": "CC BY 3.0",
+     "lu": "https://creativecommons.org/licenses/by/3.0"
+    },
+    {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Mwali_S2_2022.jpg/500px-Mwali_S2_2022.jpg",
      "w": 3565,
      "f": "Mwali S2 2022.jpg",
@@ -204,17 +228,17 @@
    ],
    "g": [
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Mitsamiouli_street.jpg/500px-Mitsamiouli_street.jpg",
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Mitsamiouli_beach_1.jpg/500px-Mitsamiouli_beach_1.jpg",
      "w": 4000,
-     "f": "Mitsamiouli street.jpg",
+     "f": "Mitsamiouli beach 1.jpg",
      "a": "Radosław Botev",
-     "l": "Attribution",
-     "lu": ""
+     "l": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Palm_trees_near_Mitsamiouli_beach_1.jpg/500px-Palm_trees_near_Mitsamiouli_beach_1.jpg",
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Palm_trees_at_Mitsamiouli_beach.jpg/500px-Palm_trees_at_Mitsamiouli_beach.jpg",
      "w": 4000,
-     "f": "Palm trees near Mitsamiouli beach 1.jpg",
+     "f": "Palm trees at Mitsamiouli beach.jpg",
      "a": "Radosław Botev",
      "l": "CC BY-SA 4.0",
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
@@ -223,14 +247,6 @@
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Shores_in_Mitsamiouli.jpg/500px-Shores_in_Mitsamiouli.jpg",
      "w": 4000,
      "f": "Shores in Mitsamiouli.jpg",
-     "a": "Radosław Botev",
-     "l": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
-    },
-    {
-     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Road_to_Mitsamiouli_beach.jpg/500px-Road_to_Mitsamiouli_beach.jpg",
-     "w": 4000,
-     "f": "Road to Mitsamiouli beach.jpg",
      "a": "Radosław Botev",
      "l": "CC BY-SA 4.0",
      "lu": "https://creativecommons.org/licenses/by-sa/4.0"
@@ -310,6 +326,22 @@
      "a": "Woodlouse",
      "l": "CC BY-SA 2.0",
      "lu": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Moroni_harbour_%282%29.jpg/500px-Moroni_harbour_%282%29.jpg",
+     "w": 2816,
+     "f": "Moroni harbour (2).jpg",
+     "a": "Woodlouse",
+     "l": "CC BY-SA 2.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    {
+     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Moroni_rain_2.jpg/500px-Moroni_rain_2.jpg",
+     "w": 5152,
+     "f": "Moroni rain 2.jpg",
+     "a": "Radosław Botev",
+     "l": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
      "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Moroni_beach.jpg/500px-Moroni_beach.jpg",

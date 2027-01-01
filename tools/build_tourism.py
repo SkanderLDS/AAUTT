@@ -4,8 +4,9 @@
 
 Inputs beside this file: sites.txt, intros.txt, curated.json (hand-picked lead photos),
 overrides.json (photos to leave out, replacement names and texts), copy/<country>.txt (the
-travel copy, "name|headline|text|headline_ar|text_ar"), reels.json (hand-picked 4K clips) and
-unsplash.json (hand-picked photos, which lead the gallery of their place).
+travel copy, "name|headline|text|headline_ar|text_ar") and
+unsplash.json (hand-picked photos, which lead the gallery of their place). gallery.json, the
+hand-checked final gallery of each place, is applied last.
 """
 import json, os, re, sys, unicodedata
 from fetch_tourism import read_sites, HERE
@@ -20,7 +21,6 @@ en, ar, info = load(CACHE, 'en.json'), load(CACHE, 'ar.json'), load(CACHE, 'info
 searched = maybe('search.json', {})
 curated = load(HERE, 'curated.json')
 over = load(HERE, 'overrides.json') if os.path.exists(os.path.join(HERE, 'overrides.json')) else {}
-reels = load(HERE, 'reels.json')
 stock = load(HERE, 'unsplash.json') if os.path.exists(os.path.join(HERE, 'unsplash.json')) else {}
 
 BAD_NAME = re.compile(r'map|plan\b|flag|coat of|emblem|logo|seal\b|stamp|banknote|coin|diagram|chart|drawing|engraving|'
@@ -227,21 +227,22 @@ def main():
             items.append(item)
         report += [f'{country}: copy for unknown place {n}' for n in copy]
         report += [f'{country}: photo for unknown place {n}' for n in picked]
-        films = [{k: v for k, v in r.items() if k not in ('c', 'id')} for r in reels if r['c'] == country]
-        kinds = [k for k in ORDER if any(i['k'] == k for i in items) or any(f['k'] == k for f in films)]
+        kinds = [k for k in ORDER if any(i['k'] == k for i in items)]
         missing = [k for k in kinds if k not in words.get(country, {})]
         assert not missing, (country, missing)
         out[country] = {'intro': {k: words[country][k] for k in kinds}, 'sites': items}
-        if films:
-            out[country]['reels'] = films
+    # galleries checked by eye replace the automatic ones
+    chosen = load(HERE, 'gallery.json') if os.path.exists(os.path.join(HERE, 'gallery.json')) else {}
+    for country, data in out.items():
+        for item in data['sites']:
+            item['g'] = chosen.get(country, {}).get(item['n'][0], item['g'])
     os.makedirs(os.path.join(ROOT, 'src', 'tourism'), exist_ok=True)
     for country, data in out.items():
         with open(os.path.join(ROOT, 'src', 'tourism', country + '.json'), 'w', encoding='utf-8', newline='\n') as f:
             json.dump(data, f, ensure_ascii=False, indent=1)
     json.dump(wanted, open(os.path.join(CACHE, 'wanted.json'), 'w', encoding='utf-8'), ensure_ascii=False)
     all_items = [i for d in out.values() for i in d['sites']]
-    print(len(out), 'countries,', len(all_items), 'sites,', sum(len(i['g']) for i in all_items), 'photos,',
-          sum(len(d.get('reels', [])) for d in out.values()), 'clips')
+    print(len(out), 'countries,', len(all_items), 'sites,', sum(len(i['g']) for i in all_items), 'photos')
     print('\n'.join(report))
     print('few photos:', [f"{c}:{i['n'][0]}({len(i['g'])})" for c, d in out.items() for i in d['sites'] if len(i['g']) < 3])
 
