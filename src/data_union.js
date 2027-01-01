@@ -17,6 +17,20 @@ const UNION = {
     [['Permanent headquarters','المقر الرئيسي الدائم'],['Tunis, Republic of Tunisia','تونس العاصمة، الجمهورية التونسية']],
     [['Geographic scope','النطاق الجغرافي'],['Arab and African countries, with a network of international branches and representative offices in states that have diplomatic relations with Tunisia','الدول العربية والأفريقية، مع شبكة فروع ومكاتب تمثيلية دولية في الدول التي تربطها علاقات دبلوماسية مع الجمهورية التونسية']]
   ],
+  // the symbols on the emblem, clockwise from the centre and top; x, y and r are percentages of the image
+  emblem:[
+    {x:50.5,y:47.5,r:19,n:['The globe, wings and aircraft','الكرة الأرضية والجناحان والطائرة'],d:['Travel that links peoples and continents.','السفر الذي يصل بين الشعوب والقارات.']},
+    {x:49,y:21.5,r:17,n:['The pyramids','الأهرامات'],d:['The great civilisations of Africa and the Arab world.','الحضارات العريقة في أفريقيا والعالم العربي.']},
+    {x:71.5,y:29,r:15,n:['The minaret and dome','المئذنة والقبة'],d:['Religious and architectural heritage.','التراث الديني والمعماري.']},
+    {x:81,y:45,r:13,n:['The palm tree','النخلة'],d:['The oases and the generosity of the land.','الواحات وخيرات الأرض.']},
+    {x:63,y:56.5,r:12,n:['The sailing boat','المركب الشراعي'],d:['The seas, the old trade routes and maritime tourism.','البحار وطرق التجارة القديمة والسياحة البحرية.']},
+    {x:80.5,y:61.5,r:13,n:['The gazelles','الغزلان'],d:['Nature and the protection of wildlife.','الطبيعة وحماية الحياة البرية.']},
+    {x:65,y:71,r:15,n:['The camel','الجمل'],d:['The desert, its caravans and Arab hospitality.','الصحراء وقوافلها وكرم الضيافة العربية.']},
+    {x:23.5,y:66.5,r:13,n:['The ancient amphitheatre','المدرج الأثري'],d:['Archaeological sites and the layers of history, as at El Jem in Tunisia.','المواقع الأثرية وتعاقب الحضارات، كما في مسرح الجم بتونس.']},
+    {x:22,y:52.5,r:14,n:['The elephant and acacia','الفيل وشجرة السنط'],d:['Africa’s wildlife and savannah.','الحياة البرية والسافانا في أفريقيا.']},
+    {x:29,y:28,r:15,n:['The wind tower','البرجيل'],d:['The traditional architecture of the Gulf and the Arab East.','العمارة التقليدية في الخليج والمشرق العربي.']},
+    {x:8.5,y:43,r:15,n:['The olive branches','أغصان الزيتون'],d:['Peace and cooperation between peoples.','السلام والتعاون بين الشعوب.']},
+  ],
   vision:['The Union seeks to establish tourism and cultural diplomacy from the Republic of Tunisia, and to build a bridge of tourism and economic integration between Africa and the Arab world, by uniting professional efforts, developing human skills, and linking travel agencies and tourism organizations through sustainable regional and international partnerships.',
     'يسعى الاتحاد إلى ترسيخ مفهوم الدبلوماسية السياحية والثقافية انطلاقاً من الجمهورية التونسية، وبناء جسر للتكامل السياحي والاقتصادي بين الفضاءين الأفريقي والعربي، عبر توحيد الجهود المهنية، وتطوير الكفاءات البشرية، وربط وكالات الأسفار والمنظمات السياحية بشراكات إقليمية ودولية مستدامة.'],
   objectives:[

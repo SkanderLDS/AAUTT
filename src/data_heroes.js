@@ -52,7 +52,6 @@ const HC={
 };
 /* page and tourism-type photos */
 const PC={
-  about:{f:'Medina old Town of Tunis.jpeg',a:'IssamBarhoumi',l:'CC BY-SA 3.0',u:'https://creativecommons.org/licenses/by-sa/3.0',w:7546,r:'https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Medina_old_Town_of_Tunis.jpeg/1280px-Medina_old_Town_of_Tunis.jpeg'},
   tunis2027:{f:'La Kasbah, Tunis, 16 janvier 2016.jpg',a:'Habib M\'henni',l:'CC BY-SA 4.0',u:'https://creativecommons.org/licenses/by-sa/4.0',w:3872,r:'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/La_Kasbah%2C_Tunis%2C_16_janvier_2016.jpg/1280px-La_Kasbah%2C_Tunis%2C_16_janvier_2016.jpg'},
   't-leisure':{f:'Plage agir djerba 2.jpg',a:'Noomen9',l:'CC BY-SA 4.0',u:'https://creativecommons.org/licenses/by-sa/4.0',w:6000,r:'https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Plage_agir_djerba_2.jpg/1280px-Plage_agir_djerba_2.jpg'},
   't-cultural':{f:'Templo funerario de Hatshepsut, Valle de las Reyes, Luxor, Egipto, 2022-04-03, DD 118.jpg',a:'Diego Delso',l:'CC BY-SA 4.0',u:'https://creativecommons.org/licenses/by-sa/4.0',w:8119,r:'https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Templo_funerario_de_Hatshepsut%2C_Valle_de_las_Reyes%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_118.jpg/1280px-Templo_funerario_de_Hatshepsut%2C_Valle_de_las_Reyes%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_118.jpg'},

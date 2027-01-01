@@ -35,12 +35,12 @@ Films only play when the page is served over http(s); opened from disk, YouTube 
 | `src/app.js` | English and Arabic interface strings, the Union and tourism-type sections, country panel, globe, photo loading, search |
 | `src/data_heroes.js` | the 22 country banners (`H`, `HC`) and the other page photographs (`PC`), with their credits |
 | `src/data0.js` to `data5.js` | country data, regions and the show reel |
-| `src/data_union.js` | the Union: definition, vision, objectives, President, Board, news (English and Arabic) |
+| `src/data_union.js` | the Union: definition, emblem symbols, vision, objectives, President, Board, news (English and Arabic) |
 | `src/data_types.js` | the twenty tourism types (text, countries, examples) |
 | `src/tourism/` | one file per country: tourism introductions, places, descriptions and photos with their credits |
 | `tools/` | the site list and the two scripts that collect and write `src/tourism/` |
 | `assets/` | circle flags, d3-geo and the world map data |
-| `assets/media/img/` | the page photographs, 1280 px and 640 px WebP |
+| `assets/media/img/` | the emblem and the page photographs, as WebP |
 | `media-catalog/` | licence-checked banner and clip candidates for all 22 countries (links and metadata only), plus `APPLIED.md` listing what is live |
 | `dist/` | the built site |
 

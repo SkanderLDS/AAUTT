@@ -4,8 +4,8 @@ const STORE = 'aaj-v1';
 
 /* ---------- strings ---------- */
 const STR = {
-en:{navAbout:'The Union',navObjectives:'Objectives',navNews:'Tunis 2027',navBoard:'Leadership',navCountries:'Countries',navThemes:'Tourism types',navFilms:'Films',heroKicker:'International non-governmental organization · Tunis',heroTitle:'Afro-Arab Union for Tourism and Travel',heroMotto:'Tourism, a bridge of civilisational and human solidarity',heroSub:'Working for tourism and cultural diplomacy, and for tourism and economic integration between Africa and the Arab world.',heroCta:'About the Union',heroCta2:'Our objectives',aboutTitle:'About the Union',visionTitle:'Vision and mission',objTitle:'Objectives of the Union',objSub:'Nine pillars in the service of tourism, travel and hospitality across Africa and the Arab world.',newsTitle:'Events and partnerships',tunisTitle:'Tunis, Capital of Arab Tourism 2027',tunisText:'The Union mobilizes all its capacities, branch offices and vice-presidents to make the year a success and to organize major accompanying events.',boardTitle:'Leadership and Board of Directors',boardSub:'Tourism, diplomatic, legal and administrative figures and experts from across the Arab world and Africa.',altTunis:'The old city of Tunis seen from above',altKasbah:'Kasbah Square in Tunis at dusk',cTitle:'Arab countries',tTitle:'Tourism types',tSub:'Twenty forms of tourism across the Arab world. Choose one to see examples and the countries concerned.',tPlaces:'Examples',tCountries:'Countries',alsoTitle:'Other forms of tourism',fTitle:'22 countries on film',fSub:'Films about each country. Videos play from YouTube.',fBig:'Afro-Arab Union for Tourism and Travel',fAbout:'An international non-governmental organization. Permanent headquarters: Tunis, Republic of Tunisia.',banners:'Country photographs, resized from Wikimedia Commons: ',pagePhotos:'Other page photographs, resized from Wikimedia Commons: ',tourPhotos:'Tourism tab: photos from Wikimedia Commons, with author and licence shown beside each, and from Unsplash, with the photographer named. “Read more” links go to Wikipedia.',facts:[['Established','17 November 2026'],['Permanent headquarters','Tunis'],['Geographic scope','Arab and African countries'],['Legal status','International NGO']],tGroups:['By purpose','By nature and activities'],
-brand:'AAUTT',brandSub:'Afro-Arab Union for Tourism and Travel',
+en:{navAbout:'The Union',navObjectives:'Objectives',navNews:'Tunis 2027',navBoard:'Leadership',navCountries:'Countries',navThemes:'Tourism types',navFilms:'Films',heroKicker:'International non-governmental organization · Tunis',heroTitle:'Afro-Arab Union for Tourism and Travel',heroMotto:'Tourism, a bridge of civilisational and human solidarity',heroSub:'Working for tourism and cultural diplomacy, and for tourism and economic integration between Africa and the Arab world.',heroCta:'About the Union',heroCta2:'Our objectives',aboutTitle:'About the Union',visionTitle:'Vision and mission',objTitle:'Objectives of the Union',objSub:'Nine pillars in the service of tourism, travel and hospitality across Africa and the Arab world.',newsTitle:'Events and partnerships',tunisTitle:'Tunis, Capital of Arab Tourism 2027',tunisText:'The Union mobilizes all its capacities, branch offices and vice-presidents to make the year a success and to organize major accompanying events.',boardTitle:'Leadership and Board of Directors',boardSub:'Tourism, diplomatic, legal and administrative figures and experts from across the Arab world and Africa.',altKasbah:'Kasbah Square in Tunis at dusk',cTitle:'Arab countries',tTitle:'Tourism types',tSub:'Twenty forms of tourism across the Arab world. Choose one to see examples and the countries concerned.',tPlaces:'Examples',tCountries:'Countries',alsoTitle:'Other forms of tourism',fTitle:'22 countries on film',fSub:'Films about each country. Videos play from YouTube.',fBig:'Afro-Arab Union for Tourism and Travel',fAbout:'An international non-governmental organization. Permanent headquarters: Tunis, Republic of Tunisia.',banners:'Country photographs, resized from Wikimedia Commons: ',pagePhotos:'Other page photographs, resized from Wikimedia Commons: ',tourPhotos:'Tourism tab: photos from Wikimedia Commons, with author and licence shown beside each, and from Unsplash, with the photographer named. “Read more” links go to Wikipedia.',facts:[['Established','17 November 2026'],['Permanent headquarters','Tunis'],['Geographic scope','Arab and African countries'],['Legal status','International NGO']],tGroups:['By purpose','By nature and activities'],
+brand:'AAUTT',brandSub:'Afro-Arab Union for Tourism and Travel',emblemAlt:'Emblem of the Afro-Arab Union for Tourism and Travel',emblemTitle:'The emblem of the Union',emblemHint:'Select a point on the emblem to read what it stands for.',emblemPrev:'Previous symbol',emblemNext:'Next symbol',
 searchLabel:'Search countries and places',searchPh:'Search a country or place',
 
 heroHint:'Hover to pause the ring, tap a flag to open.',heroHintTouch:'Tap a flag to open.',
@@ -21,8 +21,8 @@ tabs:['Overview','Tourism','History','Places','Culture','Film'],next:['See the t
 step:(a,b)=>`Section ${a} of ${b}`,
 noRes:'No match. Try “Sahara”, “Cairo” or “Djerba”.',watch:'Watch on YouTube',unesco:'UNESCO World Heritage',noPhoto:'Photo to come',
 credTitle:'Credits and sources',photos:'Photographs from Wikimedia Commons: ',film:'Film',by:'By',open:'Open',close:'Close',orbitAria:n=>`Open ${n}`},
-ar:{navAbout:'التعريف بالاتحاد',navObjectives:'الأهداف',navNews:'تونس 2027',navBoard:'الهيئة الإدارية',navCountries:'الدول',navThemes:'أنواع السياحة',navFilms:'الأفلام',heroKicker:'منظمة دولية غير حكومية · تونس',heroTitle:'الاتحاد الأفريقي العربي للسياحة والأسفار',heroMotto:'السياحة جسراً للتضامن الحضاري والإنساني',heroSub:'من أجل دبلوماسية سياحية وثقافية، وتكامل سياحي واقتصادي بين أفريقيا والعالم العربي.',heroCta:'التعريف بالاتحاد',heroCta2:'أهداف الاتحاد',aboutTitle:'التعريف بالاتحاد',visionTitle:'الرؤية والرسالة',objTitle:'أهداف الاتحاد',objSub:'تسعة محاور لخدمة قطاعات السياحة والأسفار والضيافة في أفريقيا والعالم العربي.',newsTitle:'تظاهرات وشراكات',tunisTitle:'تونس عاصمة السياحة العربية 2027',tunisText:'يسخّر الاتحاد كافة طاقاته وفروعه ونواب رئيسه لإنجاح هذه التظاهرة وتنظيم كبرى الفعاليات المصاحبة لها.',boardTitle:'رئاسة الاتحاد ومجلس الإدارة',boardSub:'قامات وخبرات سياحية ودبلوماسية وقانونية وإدارية من العالمين العربي والأفريقي.',altTunis:'المدينة العتيقة بتونس من الأعلى',altKasbah:'ساحة القصبة بتونس عند الغروب',cTitle:'الدول العربية',tTitle:'أنواع السياحة',tSub:'عشرون نوعاً من السياحة في العالم العربي. اختر نوعاً لتتعرف على نماذجه والدول المعنية.',tPlaces:'نماذج',tCountries:'الدول',alsoTitle:'أنواع أخرى من السياحة',fTitle:'22 دولة في أفلام',fSub:'أفلام عن كل دولة. تُعرض الفيديوهات من يوتيوب.',fBig:'الاتحاد الأفريقي العربي للسياحة والأسفار',fAbout:'منظمة دولية غير حكومية. المقر الرئيسي الدائم: تونس العاصمة، الجمهورية التونسية.',banners:'صور الدول، مصغّرة من ويكيميديا كومنز: ',pagePhotos:'صور الصفحة الأخرى، مصغّرة من ويكيميديا كومنز: ',tourPhotos:'تبويب السياحة: صور من ويكيميديا كومنز مع اسم المصوّر والرخصة بجانب كل صورة، ومن Unsplash مع اسم المصوّر. روابط «اقرأ المزيد» تفتح ويكيبيديا.',facts:[['تاريخ التأسيس','17 نوفمبر 2026'],['المقر الرئيسي الدائم','تونس العاصمة'],['النطاق الجغرافي','الدول العربية والأفريقية'],['الصفة القانونية','منظمة دولية غير حكومية']],tGroups:['حسب الغرض','حسب الطبيعة والأنشطة'],
-brand:'AAUTT',brandSub:'الاتحاد الأفريقي العربي للسياحة والأسفار',
+ar:{navAbout:'التعريف بالاتحاد',navObjectives:'الأهداف',navNews:'تونس 2027',navBoard:'الهيئة الإدارية',navCountries:'الدول',navThemes:'أنواع السياحة',navFilms:'الأفلام',heroKicker:'منظمة دولية غير حكومية · تونس',heroTitle:'الاتحاد الأفريقي العربي للسياحة والأسفار',heroMotto:'السياحة جسراً للتضامن الحضاري والإنساني',heroSub:'من أجل دبلوماسية سياحية وثقافية، وتكامل سياحي واقتصادي بين أفريقيا والعالم العربي.',heroCta:'التعريف بالاتحاد',heroCta2:'أهداف الاتحاد',aboutTitle:'التعريف بالاتحاد',visionTitle:'الرؤية والرسالة',objTitle:'أهداف الاتحاد',objSub:'تسعة محاور لخدمة قطاعات السياحة والأسفار والضيافة في أفريقيا والعالم العربي.',newsTitle:'تظاهرات وشراكات',tunisTitle:'تونس عاصمة السياحة العربية 2027',tunisText:'يسخّر الاتحاد كافة طاقاته وفروعه ونواب رئيسه لإنجاح هذه التظاهرة وتنظيم كبرى الفعاليات المصاحبة لها.',boardTitle:'رئاسة الاتحاد ومجلس الإدارة',boardSub:'قامات وخبرات سياحية ودبلوماسية وقانونية وإدارية من العالمين العربي والأفريقي.',altKasbah:'ساحة القصبة بتونس عند الغروب',cTitle:'الدول العربية',tTitle:'أنواع السياحة',tSub:'عشرون نوعاً من السياحة في العالم العربي. اختر نوعاً لتتعرف على نماذجه والدول المعنية.',tPlaces:'نماذج',tCountries:'الدول',alsoTitle:'أنواع أخرى من السياحة',fTitle:'22 دولة في أفلام',fSub:'أفلام عن كل دولة. تُعرض الفيديوهات من يوتيوب.',fBig:'الاتحاد الأفريقي العربي للسياحة والأسفار',fAbout:'منظمة دولية غير حكومية. المقر الرئيسي الدائم: تونس العاصمة، الجمهورية التونسية.',banners:'صور الدول، مصغّرة من ويكيميديا كومنز: ',pagePhotos:'صور الصفحة الأخرى، مصغّرة من ويكيميديا كومنز: ',tourPhotos:'تبويب السياحة: صور من ويكيميديا كومنز مع اسم المصوّر والرخصة بجانب كل صورة، ومن Unsplash مع اسم المصوّر. روابط «اقرأ المزيد» تفتح ويكيبيديا.',facts:[['تاريخ التأسيس','17 نوفمبر 2026'],['المقر الرئيسي الدائم','تونس العاصمة'],['النطاق الجغرافي','الدول العربية والأفريقية'],['الصفة القانونية','منظمة دولية غير حكومية']],tGroups:['حسب الغرض','حسب الطبيعة والأنشطة'],
+brand:'AAUTT',brandSub:'الاتحاد الأفريقي العربي للسياحة والأسفار',emblemAlt:'شعار الاتحاد الأفريقي العربي للسياحة والأسفار',emblemTitle:'شعار الاتحاد',emblemHint:'اختر نقطة على الشعار لمعرفة دلالتها.',emblemPrev:'الرمز السابق',emblemNext:'الرمز التالي',
 searchLabel:'ابحث عن دولة أو مكان',searchPh:'ابحث عن دولة أو مكان',
 
 heroHint:'مرّر المؤشر لإيقاف الدائرة، والمس علماً للفتح.',heroHintTouch:'المس علماً للفتح.',
@@ -70,6 +70,8 @@ const settle=root=>root.querySelectorAll('.ph').forEach(ph=>{const i=ph.querySel
 function applyLang(){
   const s=S();document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'?'rtl':'ltr';
   $$('[data-i]').forEach(el=>{const v=s[el.dataset.i];if(typeof v==='string')el.textContent=v});
+  // the official name in the other language, beside the current one
+  const other=lang==='ar'?'en':'ar';$$('[data-other]').forEach(el=>{el.textContent=STR[other].brandSub;el.lang=other;el.dir=other==='ar'?'rtl':'ltr'});
   $$('[data-ip]').forEach(el=>el.placeholder=s[el.dataset.ip]);
   if(matchMedia('(hover: none)').matches)$('.hero .hint').textContent=s.heroHintTouch;
   $('#langTgl').setAttribute('aria-checked',lang==='ar');$('#lEn').classList.toggle('on',lang==='en');$('#lAr').classList.toggle('on',lang==='ar');
@@ -182,13 +184,46 @@ const extA=(u,t)=>`<a href="${esc(u)}" target="_blank" rel="noopener noreferrer"
 // one of the page's own photos, with its credit
 const figHTML=(key,alt)=>{const k=PC[key];return`<img src="${IMG}${key}.webp"${sizesOf(IMG+key+'.webp')} alt="${esc(alt)}" loading="lazy" decoding="async"><figcaption>${esc(S().photoBy)}: ${extA(commonsUrl(k.f),k.a)} · ${licLink(k.l,k.u)}</figcaption>`};
 
+/* ---------- the emblem: pick a symbol to read what it stands for ---------- */
+const emblem=$('#emblem'),emStage=$('#emStage'),emDisc=$('#emDisc');
+let emSel=-1;
+function paintEmblem(){
+  const s=S(),m=UNION.emblem[emSel];
+  emblem.classList.toggle('on',!!m);
+  if(m)for(const [k,v] of [['--x',m.x],['--y',m.y],['--r',m.r]])emDisc.style.setProperty(k,v+'%');
+  $$('#emDots button').forEach((b,i)=>b.setAttribute('aria-pressed',i===emSel));
+  $('#emName').textContent=m?tx(m.n):s.emblemTitle;
+  $('#emText').textContent=m?tx(m.d):s.emblemHint;
+}
+function renderEmblem(){
+  const s=S();
+  $('#emDots').innerHTML=UNION.emblem.map((m,i)=>`<button type="button" class="em-dot" data-em="${i}" style="--x:${m.x}%;--y:${m.y}%" aria-label="${esc(tx(m.n))}"></button>`).join('');
+  emDisc.querySelector('img').alt=s.emblemAlt;
+  $$('.em-nav').forEach(b=>b.setAttribute('aria-label',+b.dataset.step<0?s.emblemPrev:s.emblemNext));
+  paintEmblem();
+}
+emblem.addEventListener('click',e=>{
+  const dot=e.target.closest('[data-em]'),nav=e.target.closest('[data-step]'),n=UNION.emblem.length;
+  if(dot)emSel=+dot.dataset.em===emSel?-1:+dot.dataset.em;
+  else if(nav)emSel=emSel<0?(+nav.dataset.step>0?0:n-1):(emSel+ +nav.dataset.step+n)%n;
+  else if(e.target.closest('#emDisc'))emSel=-1;
+  else return;
+  paintEmblem();
+});
+if(matchMedia('(hover:hover) and (pointer:fine)').matches&&!reduce){
+  emStage.addEventListener('pointermove',e=>{const r=emStage.getBoundingClientRect(),px=(e.clientX-r.left)/r.width,py=(e.clientY-r.top)/r.height;
+    for(const [k,v] of [['--rx',(.5-py)*12+'deg'],['--ry',(px-.5)*12+'deg'],['--gx',px*100+'%'],['--gy',py*100+'%']])emDisc.style.setProperty(k,v);
+    emStage.classList.add('tilt')});
+  emStage.addEventListener('pointerleave',()=>{emDisc.style.removeProperty('--rx');emDisc.style.removeProperty('--ry');emStage.classList.remove('tilt')});
+}
+
 /* ---------- the Union ---------- */
 function renderUnion(){
   const U=UNION,s=S(),p=U.president,n=U.news;
   $('#keyfacts').innerHTML=s.facts.map(([k,v])=>`<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('');
   $('#aboutText').innerHTML=U.about.map(x=>`<p>${esc(tx(x))}</p>`).join('');
   $('#identity').innerHTML=U.identity.map(([k,v])=>`<div><dt>${esc(tx(k))}</dt><dd>${esc(tx(v))}</dd></div>`).join('');
-  $('#aboutFig').innerHTML=figHTML('about',s.altTunis);
+  renderEmblem();
   $('#tunisFig').innerHTML=figHTML('tunis2027',s.altKasbah);
   $('#vision').textContent=tx(U.vision);
   $('#objs').innerHTML=U.objectives.map(o=>`<li><h3>${esc(tx(o.t))}</h3><p>${esc(tx(o.d))}</p></li>`).join('');

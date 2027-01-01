@@ -35,7 +35,6 @@ Each was chosen by looking at contact sheets, preferring landmarks, heritage and
 
 | Used for | Commons file | Author | Licence |
 |---|---|---|---|
-| about | Medina old Town of Tunis.jpeg | IssamBarhoumi | CC BY-SA 3.0 |
 | tunis2027 | La Kasbah, Tunis, 16 janvier 2016.jpg | Habib M'henni | CC BY-SA 4.0 |
 | t-leisure | Plage agir djerba 2.jpg | Noomen9 | CC BY-SA 4.0 |
 | t-cultural | Templo funerario de Hatshepsut, Valle de las Reyes, Luxor, Egipto, 2022-04-03, DD 118.jpg | Diego Delso | CC BY-SA 4.0 |
@@ -57,6 +56,8 @@ Each was chosen by looking at contact sheets, preferring landmarks, heritage and
 | t-sports | Bahrain International Circuit.jpg | United Autosports | CC BY-SA 2.0 |
 | t-rural | Step Gardens of Jebel Akhdar - Oman.jpg | Ketan Mehta | CC BY-SA 3.0 |
 | t-cruise | Costa Victoria in Port Sultan Qaboos, Muscat, Oman 20120408 1.jpg | DXR | CC BY-SA 3.0 |
+
+`emblem-900.webp`, `emblem-480.webp` and `emblem-128.webp` are the Union's emblem, cut out of the file the Union supplied.
 
 `president.webp` is cropped from the Union's own leaflet. It is small (164 px); replace it with an original photo when one is available.
 
